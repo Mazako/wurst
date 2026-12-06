@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "id": "skad-jestes",
+  "title": "Skąd jesteś?",
+  "objectivePl": "Pytam o pochodzenie, podaję swój kraj i przedstawiam inną osobę, mówiąc, w jakim języku mówi.",
+  "slides": [
+    {
+      "id": "pytanie-o-pochodzenie",
+      "type": "note",
+      "title": "Zasada · jak zapytać, skąd ktoś jest?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Woher znaczy „skąd”. Gdy pytasz osobę, z którą jesteś na ty, zacznij od woher, potem użyj kommst, a na końcu du. Gdy mówisz o sobie, zacznij od Ich komme aus … i dodaj nazwę kraju."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Woher kommst du? — Skąd jesteś?",
+            "Ich komme aus Polen. — Jestem z Polski.",
+            "Ich komme aus Deutschland. — Jestem z Niemiec."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W tych dwóch przykładach po aus od razu pojawia się nazwa kraju. Mówimy aus Polen i aus Deutschland. Rodzajnik das podany na fiszkach w nawiasie wskazuje rodzaj gramatyczny obu nazw."
+        }
+      ]
+    },
+    {
+      "id": "woher",
+      "type": "flashcard",
+      "front": {
+        "pl": "skąd",
+        "image": {
+          "path": "media/woher.jpg",
+          "altPl": "Dwoje uczestników kursu rozmawia nad mapą Europy."
+        }
+      },
+      "back": {
+        "de": "woher",
+        "partOfSpeech": "adverb",
+        "example": {
+          "de": "Woher kommst du?",
+          "pl": "Skąd jesteś?"
+        }
+      }
+    },
+    {
+      "id": "kommen",
+      "type": "flashcard",
+      "front": {
+        "pl": "przychodzić, przyjeżdżać, z aus także pochodzić",
+        "image": {
+          "path": "media/kommen.jpg",
+          "altPl": "Podróżna wysiada z pociągu z walizką."
+        }
+      },
+      "back": {
+        "de": "kommen",
+        "partOfSpeech": "verb",
+        "forms": {
+          "exampleForm": "komme"
+        },
+        "example": {
+          "de": "Ich komme aus Polen.",
+          "pl": "Jestem z Polski."
+        }
+      }
+    },
+    {
+      "id": "aus",
+      "type": "flashcard",
+      "front": {
+        "pl": "z, gdy mowa o pochodzeniu",
+        "image": {
+          "path": "media/aus.jpg",
+          "altPl": "Podróżna trzyma paszport na lotnisku."
+        }
+      },
+      "back": {
+        "de": "aus",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Ich komme aus Deutschland.",
+          "pl": "Jestem z Niemiec."
+        }
+      }
+    },
+    {
+      "id": "polen",
+      "type": "flashcard",
+      "front": {
+        "pl": "Polska",
+        "image": {
+          "path": "media/polen.jpg",
+          "altPl": "Biało-czerwona flaga na krakowskim Rynku Głównym."
+        }
+      },
+      "back": {
+        "de": "(das) Polen",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ich komme aus Polen.",
+          "pl": "Jestem z Polski."
+        }
+      }
+    },
+    {
+      "id": "deutschland",
+      "type": "flashcard",
+      "front": {
+        "pl": "Niemcy",
+        "image": {
+          "path": "media/deutschland.jpg",
+          "altPl": "Niemiecka flaga przed Bramą Brandenburską w Berlinie."
+        }
+      },
+      "back": {
+        "de": "(das) Deutschland",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ich komme aus Deutschland.",
+          "pl": "Jestem z Niemiec."
+        }
+      }
+    },
+    {
+      "id": "woher_kommst_du",
+      "type": "flashcard",
+      "front": {
+        "pl": "Skąd jesteś?",
+        "image": {
+          "path": "media/woher_kommst_du.jpg",
+          "altPl": "Dwie osoby poznają się przed zajęciami."
+        }
+      },
+      "back": {
+        "de": "Woher kommst du?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Woher kommst du? Ich komme aus Polen.",
+          "pl": "Skąd jesteś? Jestem z Polski."
+        }
+      }
+    },
+    {
+      "id": "kraj-z-dialogu",
+      "type": "listening",
+      "mode": "extract",
+      "utterances": [
+        {
+          "role": "uczestnik",
+          "textDe": "Woher kommst du?",
+          "textPl": "Skąd jesteś?"
+        },
+        {
+          "role": "uczestniczka",
+          "textDe": "Ich komme aus Deutschland.",
+          "textPl": "Jestem z Niemiec."
+        }
+      ],
+      "promptPl": "Posłuchaj rozmowy na kursie. Z jakiego kraju jest osoba, która odpowiada? Wpisz po polsku.",
+      "answers": [
+        "Niemcy",
+        "z Niemiec",
+        "Niemiec"
+      ],
+      "explanationPl": "W odpowiedzi słychać aus Deutschland, czyli „z Niemiec”."
+    },
+    {
+      "id": "zapytaj-o-pochodzenie",
+      "type": "translation",
+      "promptPl": "Zapytaj kolegę z kursu „Skąd jesteś?”. Jesteście na ty. Użyj czasownika kommen.",
+      "answersDe": [
+        "Woher kommst du?"
+      ],
+      "explanationPl": "Ułóż pytanie w kolejności woher, kommst, du."
+    },
+    {
+      "id": "jestem-z-polski",
+      "type": "translation",
+      "promptPl": "Przetłumacz „Jestem z Polski”. Użyj czasownika kommen.",
+      "answersDe": [
+        "Ich komme aus Polen."
+      ],
+      "explanationPl": "Zacznij od Ich komme aus i dodaj Polen."
+    },
+    {
+      "id": "przedstawienie-kogos",
+      "type": "note",
+      "title": "Zasada · jak przedstawić kogoś?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gdy przedstawiasz Annę, zacznij od Das ist i dodaj jej imię. Das ist Anna. — To jest Anna."
+        },
+        {
+          "type": "text",
+          "text": "Gdy dalej mówisz o Annie, użyj sie („ona”). Żeby powiedzieć, w jakim języku mówi, dodaj spricht i nazwę języka."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Sie spricht Deutsch. — Ona mówi po niemiecku.",
+            "Sie spricht Polnisch. — Ona mówi po polsku."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W tych zdaniach Sie znaczy „ona”, bo mówimy o Annie. Wielkie S wynika z początku zdania. Z grzecznościowym Sie („pan/pani”) używamy formy sprechen."
+        },
+        {
+          "type": "text",
+          "text": "Nazwy języków Deutsch i Polnisch piszemy wielką literą. W słowie spricht początkowe sp brzmi mniej więcej jak polskie „szp”."
+        }
+      ]
+    },
+    {
+      "id": "das_ist",
+      "type": "flashcard",
+      "front": {
+        "pl": "To jest …",
+        "image": {
+          "path": "media/das_ist.jpg",
+          "altPl": "Uczestnik kursu przedstawia koleżankę innej osobie."
+        }
+      },
+      "back": {
+        "de": "Das ist",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Das ist Anna.",
+          "pl": "To jest Anna."
+        }
+      }
+    },
+    {
+      "id": "sprechen",
+      "type": "flashcard",
+      "front": {
+        "pl": "mówić",
+        "image": {
+          "path": "media/sprechen.jpg",
+          "altPl": "Kobieta mówi do rozmówcy, który jej słucha."
+        }
+      },
+      "back": {
+        "de": "sprechen",
+        "partOfSpeech": "verb",
+        "forms": {
+          "exampleForm": "spricht"
+        },
+        "example": {
+          "de": "Sie spricht Deutsch.",
+          "pl": "Ona mówi po niemiecku."
+        }
+      }
+    },
+    {
+      "id": "deutsch",
+      "type": "flashcard",
+      "front": {
+        "pl": "język niemiecki",
+        "image": {
+          "path": "media/deutsch.jpg",
+          "altPl": "Dwie osoby rozmawiają przy stoliku z niemiecką flagą."
+        }
+      },
+      "back": {
+        "de": "das Deutsch",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Sie spricht Deutsch.",
+          "pl": "Ona mówi po niemiecku."
+        }
+      }
+    },
+    {
+      "id": "polnisch",
+      "type": "flashcard",
+      "front": {
+        "pl": "język polski",
+        "image": {
+          "path": "media/polnisch.jpg",
+          "altPl": "Dwie osoby rozmawiają przy stoliku z polską flagą."
+        }
+      },
+      "back": {
+        "de": "das Polnisch",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Sie spricht Polnisch.",
+          "pl": "Ona mówi po polsku."
+        }
+      }
+    },
+    {
+      "id": "rozpoznaj-jezyk",
+      "type": "listening",
+      "mode": "recognize",
+      "textDe": "Das ist Mia. Sie spricht Polnisch.",
+      "textPl": "To jest Mia. Ona mówi po polsku.",
+      "promptPl": "Posłuchaj, jak ktoś przedstawia drugą osobę. W jakim języku mówi przedstawiana osoba?",
+      "choices": [
+        {
+          "id": "niemiecki",
+          "text": "Po niemiecku",
+          "textDe": "Deutsch"
+        },
+        {
+          "id": "polski",
+          "text": "Po polsku",
+          "textDe": "Polnisch"
+        }
+      ],
+      "correctChoiceId": "polski",
+      "explanationPl": "Słychać Polnisch, czyli „po polsku”."
+    },
+    {
+      "id": "przedstaw-anne",
+      "type": "translation",
+      "promptPl": "Przedstaw Annę osobie z kursu. Przetłumacz „To jest Anna”, używając czasownika sein.",
+      "answersDe": [
+        "Das ist Anna."
+      ],
+      "explanationPl": "W zwrocie Das ist używasz formy ist od sein."
+    },
+    {
+      "id": "powiedz-jak-mowi",
+      "type": "translation",
+      "promptPl": "Dopowiedz „Ona mówi po niemiecku”. Użyj zaimka oznaczającego „ona” i czasownika sprechen.",
+      "answersDe": [
+        "Sie spricht Deutsch."
+      ],
+      "explanationPl": "Z sie („ona”) użyj formy spricht."
+    },
+    {
+      "id": "powiedz-skad-jestes",
+      "type": "pronunciation",
+      "targetDe": "Ich komme aus Polen."
+    }
+  ]
+}

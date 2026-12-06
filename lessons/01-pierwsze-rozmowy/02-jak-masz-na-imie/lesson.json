@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "id": "jak-masz-na-imie",
+  "title": "Jak masz na imię?",
+  "objectivePl": "Podaję swoje imię i pytam o imię osobę, do której zwracam się na ty albo na pan/pani.",
+  "slides": [
+    {
+      "id": "du-i-sie",
+      "type": "note",
+      "title": "Zasada · kiedy użyć „du”, a kiedy „Sie”?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gdy jesteście na ty, użyj du. W oficjalnej rozmowie z nieznajomą dorosłą osobą użyj Sie. Grzecznościowe Sie piszemy wielką literą."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Do koleżanki z kursu, z którą jesteś na ty, powiedz „Wie heißt du?” (Jak masz na imię?).",
+            "Do osoby w recepcji powiedz „Wie heißen Sie?” (Jak się pan/pani nazywa?)."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Zapamiętaj pary heißt du i heißen Sie. W obu sytuacjach możesz przedstawić się na dwa sposoby."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ich heiße Anna. — Mam na imię Anna.",
+            "Ich bin Anna. — Jestem Anna."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heissen",
+      "type": "flashcard",
+      "front": {
+        "pl": "nazywać się, mieć na imię",
+        "image": {
+          "path": "media/heissen.jpg",
+          "altPl": "Kobieta z identyfikatorem „Anna” przedstawia się w recepcji."
+        }
+      },
+      "back": {
+        "de": "heißen",
+        "partOfSpeech": "verb",
+        "forms": {
+          "exampleForm": "heiße"
+        },
+        "example": {
+          "de": "Ich heiße Anna.",
+          "pl": "Mam na imię Anna."
+        }
+      }
+    },
+    {
+      "id": "sein",
+      "type": "flashcard",
+      "front": {
+        "pl": "być",
+        "image": {
+          "path": "media/sein.jpg",
+          "altPl": "Kobieta wskazuje na siebie, przedstawiając się osobom z kursu."
+        }
+      },
+      "back": {
+        "de": "sein",
+        "partOfSpeech": "verb",
+        "forms": {
+          "exampleForm": "bin"
+        },
+        "example": {
+          "de": "Ich bin Anna.",
+          "pl": "Jestem Anna."
+        }
+      }
+    },
+    {
+      "id": "wymowa-ei-i-eszett",
+      "type": "note",
+      "title": "Wymowa · „ei” i „ß”",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W słowach heiße, heißt i heißen litery ei razem brzmią mniej więcej jak polskie „aj”. Litera ß brzmi w nich jak polskie „s”."
+        },
+        {
+          "type": "text",
+          "text": "Ich heiße Anna. — Mam na imię Anna."
+        }
+      ]
+    },
+    {
+      "id": "rozpoznaj-forme",
+      "type": "listening",
+      "mode": "recognize",
+      "textDe": "Guten Tag! Wie heißen Sie?",
+      "textPl": "Dzień dobry! Jak się pan/pani nazywa?",
+      "promptPl": "Posłuchaj pytania. Jak mówiący zwraca się do drugiej osoby?",
+      "choices": [
+        {
+          "id": "na-ty",
+          "text": "Na ty",
+          "textDe": "Wie heißt du?",
+          "textPl": "Jak masz na imię?"
+        },
+        {
+          "id": "na-pan-pani",
+          "text": "Na pan/pani",
+          "textDe": "Wie heißen Sie?",
+          "textPl": "Jak się pan/pani nazywa?"
+        }
+      ],
+      "correctChoiceId": "na-pan-pani",
+      "explanationPl": "W pytaniu słychać „heißen Sie”. To forma na pan/pani."
+    },
+    {
+      "id": "imie-z-dialogu",
+      "type": "listening",
+      "mode": "extract",
+      "utterances": [
+        {
+          "role": "recepcja",
+          "textDe": "Guten Tag! Wie heißen Sie?",
+          "textPl": "Dzień dobry! Jak się pani nazywa?"
+        },
+        {
+          "role": "uczestniczka",
+          "textDe": "Ich heiße Mia Weber.",
+          "textPl": "Nazywam się Mia Weber."
+        }
+      ],
+      "promptPl": "Posłuchaj rozmowy w recepcji. Wpisz tylko imię uczestniczki.",
+      "answers": ["Mia"],
+      "explanationPl": "Po „Ich heiße” słyszysz najpierw imię Mia, a potem nazwisko Weber."
+    },
+    {
+      "id": "zapytaj-na-ty",
+      "type": "translation",
+      "promptPl": "Zapytaj kolegę z kursu „Jak masz na imię?”. Jesteście na ty. Użyj czasownika heißen.",
+      "answersDe": ["Wie heißt du?"],
+      "explanationPl": "Z du użyj formy heißt."
+    },
+    {
+      "id": "zapytaj-na-pan-pani",
+      "type": "translation",
+      "promptPl": "Zapytaj osobę w recepcji „Jak się pan/pani nazywa?”. Użyj czasownika heißen.",
+      "answersDe": ["Wie heißen Sie?"],
+      "explanationPl": "Z grzecznościowym Sie użyj formy heißen."
+    },
+    {
+      "id": "podaj-imie",
+      "type": "translation",
+      "promptPl": "Przetłumacz „Mam na imię Anna”. Użyj czasownika heißen.",
+      "answersDe": ["Ich heiße Anna."],
+      "explanationPl": "Po Ich heiße podaj imię."
+    },
+    {
+      "id": "przedstaw-sie",
+      "type": "translation",
+      "promptPl": "Przetłumacz „Jestem Anna”. Użyj czasownika sein.",
+      "answersDe": ["Ich bin Anna."],
+      "explanationPl": "Dla ich czasownik sein ma formę bin."
+    },
+    {
+      "id": "powiedz-jak-sie-nazywasz",
+      "type": "pronunciation",
+      "targetDe": "Ich heiße Anna."
+    }
+  ]
+}
