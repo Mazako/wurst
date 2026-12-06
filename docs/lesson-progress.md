@@ -1,6 +1,6 @@
 # Rejestr lekcji Wurst
 
-Zapisano 1 z 32 lekcji ujętych w [planie A1](syllabus.md). Rejestr opisuje materiały dostępne w repozytorium. Indywidualny postęp ucznia zapisuje aplikacja w `.wurst/data.json`.
+Zapisano 1 z 36 lekcji ujętych w [planie A1](syllabus.md). Rejestr opisuje materiały dostępne w repozytorium. Indywidualny postęp ucznia zapisuje aplikacja w `.wurst/data.json`.
 
 | Numer | Moduł | Lekcja | Stałe ID |
 | --- | --- | --- | --- |
