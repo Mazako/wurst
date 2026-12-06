@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "id": "w-bistro",
+  "title": "W bistro · pierwsze zamówienie",
+  "objectivePl": "Witam się, rozumiem proste zamówienie i proszę o zupę.",
+  "slides": [
+    {
+      "id": "rozmowa",
+      "type": "note",
+      "title": "Pierwsze zamówienie",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Wchodzisz do bistro. Mówisz „Guten Tag!” (Dzień dobry!), a przy ladzie „Eine Suppe, bitte.” (Poproszę zupę.). Na koniec: „Danke!” (Dziękuję!)."
+        }
+      ]
+    },
+    {
+      "id": "regula",
+      "type": "note",
+      "title": "Zasada · rzeczownik zapamiętaj z rodzajnikiem",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rzeczownik zapisujemy wielką literą. Ucz się całej pary: die Suppe (zupa). Gdy zamawiasz jedną porcję, powiedz „Eine Suppe, bitte.” Przy żeńskim rzeczowniku Suppe używasz tu eine."
+        },
+        {
+          "type": "text",
+          "text": "W Suppe samogłoska u jest krótka. Podwójne p wskazuje tę krótkość. W bitte krótko brzmi i przed tt."
+        }
+      ]
+    },
+    {
+      "id": "zupa",
+      "type": "flashcard",
+      "front": {
+        "pl": "zupa",
+        "image": {
+          "path": "media/zupa.jpg",
+          "altPl": "Miska zupy z warzywami i ziołami.",
+          "credit": "THOR, Soup Bowl. Kadrowanie: David Levy, Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:Soup_Bowl_(cropped).jpg · https://creativecommons.org/licenses/by/2.0/"
+        }
+      },
+      "back": {
+        "de": "die Suppe",
+        "partOfSpeech": "noun",
+        "forms": {
+          "plural": "die Suppen"
+        },
+        "example": {
+          "de": "Eine Suppe, bitte.",
+          "pl": "Poproszę zupę."
+        }
+      }
+    },
+    {
+      "id": "sluchanie",
+      "type": "listening",
+      "mode": "extract",
+      "utterances": [
+        {
+          "role": "obsługa",
+          "textDe": "Guten Tag!",
+          "textPl": "Dzień dobry!"
+        },
+        {
+          "role": "gość",
+          "textDe": "Eine Suppe, bitte.",
+          "textPl": "Poproszę zupę."
+        }
+      ],
+      "promptPl": "Co zamawia gość? Wpisz po polsku.",
+      "answers": [
+        "zupę",
+        "zupa"
+      ]
+    },
+    {
+      "id": "zamowienie",
+      "type": "translation",
+      "promptPl": "Poproś o zupę poznanym krótkim zwrotem.",
+      "answersDe": [
+        "Eine Suppe, bitte.",
+        "Eine Suppe bitte."
+      ]
+    },
+    {
+      "id": "mowienie",
+      "type": "pronunciation",
+      "targetDe": "Eine Suppe, bitte.",
+      "acceptedTranscripts": [
+        "Eine Suppe bitte"
+      ]
+    }
+  ]
+}

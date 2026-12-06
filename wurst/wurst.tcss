@@ -1,0 +1,157 @@
+Screen {
+    background: #151e27;
+    color: #f6ece0;
+}
+
+MenuScreen, LoadingScreen, LessonScreen, FreestyleScreen {
+    padding: 1 3 0 3;
+}
+
+#wordmark {
+    height: 5;
+    margin-bottom: 1;
+    color: #f4c987;
+    text-style: bold;
+}
+
+#subtitle, #objective, #position, .muted {
+    color: #b7c6c9;
+}
+
+#subtitle, #objective {
+    margin-bottom: 1;
+    height: auto;
+}
+
+#lesson-title {
+    text-style: bold;
+    color: #f4c987;
+    height: auto;
+}
+
+#position {
+    margin-bottom: 1;
+}
+
+#lessons, #slide-content {
+    height: 1fr;
+    border: round #526776;
+    background: #20303c;
+    padding: 0 1;
+}
+
+#lessons:focus {
+    border: round #f4c987;
+}
+
+LessonItem {
+    height: auto;
+    padding: 1 2;
+}
+
+.module-label {
+    color: #f4c987;
+    text-style: bold;
+    margin: 1 0 0 0;
+}
+
+#empty {
+    color: #b7c6c9;
+    height: 1fr;
+}
+
+#menu-errors {
+    max-height: 7;
+    height: auto;
+}
+
+SlideView {
+    height: auto;
+    padding: 1;
+}
+
+SlideView Static {
+    height: auto;
+    margin-bottom: 1;
+}
+
+SlideView Button, SlideView Input {
+    margin-bottom: 1;
+}
+
+.slide-title {
+    text-style: bold;
+    color: #f4c987;
+}
+
+.example {
+    color: #a6d9ca;
+}
+
+#card-image {
+    width: auto;
+    max-width: 100%;
+    height: 12;
+    margin-bottom: 1;
+}
+
+DataTable {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#feedback {
+    min-height: 1;
+    height: auto;
+    color: #a6d9ca;
+}
+
+#lesson-feedback {
+    height: auto;
+    max-height: 30%;
+}
+
+.error, #feedback.error {
+    color: #ff9a91;
+}
+
+#navigation {
+    height: auto;
+}
+
+#navigation Button {
+    margin-right: 1;
+}
+
+Footer {
+    margin-top: 1;
+}
+
+#lessons > LessonItem.-highlight {
+    background: #344959;
+    color: #fff1cf;
+    border-left: thick #f4c987;
+    text-style: bold;
+}
+
+.answer-choice:focus {
+    background: #f4c987;
+    color: #17232e;
+    text-style: bold;
+}
+
+#transcript {
+    background: #283d46;
+    border-left: thick #95d4bf;
+    padding: 0 1;
+}
+
+#position {
+    color: #f4c987;
+    text-style: bold;
+}
+
+#loading {
+    color: #95d4bf;
+    margin-top: 1;
+}
