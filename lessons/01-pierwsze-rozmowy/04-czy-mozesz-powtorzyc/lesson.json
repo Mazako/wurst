@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "id": "czy-mozesz-powtorzyc",
+  "title": "Czy możesz powtórzyć?",
+  "objectivePl": "Proszę o powtórzenie lub wolniejsze tempo i zadaję pytanie, na które można odpowiedzieć „tak” albo „nie”.",
+  "slides": [
+    {
+      "id": "prosba-o-powtorzenie",
+      "type": "note",
+      "title": "Jak poprosić o powtórzenie?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jeśli nie dosłyszysz pytania, możesz krótko dopytać Wie bitte? Gdy chcesz wprost poprosić o powtórzenie, powiedz Noch einmal, bitte."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Wie bitte? — Słucham?",
+            "Noch einmal, bitte. — Jeszcze raz, proszę."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Wie heißen Sie? — Jak się pan/pani nazywa?",
+            "Wie bitte? — Słucham?",
+            "Wie heißen Sie? — Jak się pan/pani nazywa?"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Gdy rozmówca mówi za szybko, powiedz Langsamer, bitte. — Wolniej, proszę."
+        },
+        {
+          "type": "text",
+          "text": "W słowie einmal litery ei razem brzmią mniej więcej jak polskie „aj”, tak jak w poznanym już heißen."
+        }
+      ]
+    },
+    {
+      "id": "wie-bitte",
+      "type": "flashcard",
+      "front": {
+        "pl": "Słucham? (gdy nie dosłyszysz)",
+        "image": {
+          "path": "media/wie-bitte.jpg",
+          "altPl": "Kobieta przy recepcji pochyla się ku rozmówczyni i unosi dłoń do ucha."
+        }
+      },
+      "back": {
+        "de": "Wie bitte?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie heißen Sie? — Wie bitte?",
+          "pl": "Jak się pan/pani nazywa? — Słucham?"
+        }
+      }
+    },
+    {
+      "id": "noch-einmal",
+      "type": "flashcard",
+      "front": {
+        "pl": "Jeszcze raz, proszę.",
+        "image": {
+          "path": "media/noch-einmal.jpg",
+          "altPl": "Osoba rozmawia przez telefon i gestem prosi o powtórzenie."
+        }
+      },
+      "back": {
+        "de": "Noch einmal, bitte.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie heißen Sie? — Noch einmal, bitte.",
+          "pl": "Jak się pan/pani nazywa? — Jeszcze raz, proszę."
+        }
+      }
+    },
+    {
+      "id": "langsamer",
+      "type": "flashcard",
+      "front": {
+        "pl": "Wolniej, proszę.",
+        "image": {
+          "path": "media/langsamer.jpg",
+          "altPl": "Uczestniczka kursu spokojnym gestem prosi rozmówcę, żeby zwolnił."
+        }
+      },
+      "back": {
+        "de": "Langsamer, bitte.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie heißen Sie? — Langsamer, bitte. — Wie heißen Sie?",
+          "pl": "Jak się pan/pani nazywa? — Wolniej, proszę. — Jak się pan/pani nazywa?"
+        }
+      }
+    },
+    {
+      "id": "krotka-prosba",
+      "type": "translation",
+      "promptPl": "Nie udało Ci się dosłyszeć pytania. Napisz po niemiecku „Słucham?”, zaczynając od Wie.",
+      "answersDe": [
+        "Wie bitte?"
+      ],
+      "explanationPl": "Użyj krótkiego zwrotu Wie bitte?"
+    },
+    {
+      "id": "popros-o-powtorzenie",
+      "type": "translation",
+      "promptPl": "Nie udało Ci się dosłyszeć pytania. Napisz po niemiecku „Jeszcze raz, proszę”. Użyj poznanego zwrotu z einmal.",
+      "answersDe": [
+        "Noch einmal, bitte.",
+        "Noch einmal bitte."
+      ],
+      "explanationPl": "Noch einmal znaczy „jeszcze raz”."
+    },
+    {
+      "id": "pytanie-tak-nie",
+      "type": "note",
+      "title": "Zasada · pytanie z odpowiedzią „tak” lub „nie”",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Wohnen znaczy „mieszkać”, a in Berlin — „w Berlinie”."
+        },
+        {
+          "type": "text",
+          "text": "W prostym pytaniu, na które można odpowiedzieć ja („tak”) albo nein („nie”), zacznij od odmienionego czasownika. Jeśli zwracasz się do kogoś na pan/pani, wstaw Sie zaraz po czasowniku."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Sie wohnen in Berlin. — Mieszka pan/pani w Berlinie.",
+            "Wohnen Sie in Berlin? — Czy mieszka pan/pani w Berlinie?"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W pytaniu wohnen i Sie zamieniają się miejscami. Gdy pytanie zaczyna się od słowa pytającego, jak w Wie heißen Sie? („Jak się pan/pani nazywa?”), czasownik pojawia się po nim."
+        }
+      ]
+    },
+    {
+      "id": "wohnen",
+      "type": "flashcard",
+      "front": {
+        "pl": "mieszkać",
+        "image": {
+          "path": "media/wohnen.jpg",
+          "altPl": "Osoba czyta na kanapie w swoim mieszkaniu."
+        }
+      },
+      "back": {
+        "de": "wohnen",
+        "partOfSpeech": "verb",
+        "forms": {
+          "exampleForm": "wohnen"
+        },
+        "example": {
+          "de": "Wohnen Sie in Berlin?",
+          "pl": "Czy mieszka pan/pani w Berlinie?"
+        }
+      }
+    },
+    {
+      "id": "in",
+      "type": "flashcard",
+      "front": {
+        "pl": "w, gdy mowa o miejscu",
+        "image": {
+          "path": "media/in.jpg",
+          "altPl": "Kobieta stoi wewnątrz mieszkania, widoczna przez okno."
+        }
+      },
+      "back": {
+        "de": "in",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Sie wohnen in Berlin.",
+          "pl": "Mieszka pan/pani w Berlinie."
+        }
+      }
+    },
+    {
+      "id": "temat-pytania",
+      "type": "listening",
+      "mode": "recognize",
+      "textDe": "Guten Tag! Wohnen Sie in Berlin?",
+      "textPl": "Dzień dobry! Czy mieszka pan/pani w Berlinie?",
+      "promptPl": "Posłuchaj pytania. O co pyta mówiący?",
+      "choices": [
+        {
+          "id": "zamieszkanie",
+          "text": "O miejsce zamieszkania rozmówcy",
+          "textDe": "Wohnen Sie in Berlin?"
+        },
+        {
+          "id": "imie",
+          "text": "O imię i nazwisko rozmówcy",
+          "textDe": "Wie heißen Sie?"
+        }
+      ],
+      "correctChoiceId": "zamieszkanie",
+      "explanationPl": "W pytaniu słychać wohnen, czyli „mieszkać”."
+    },
+    {
+      "id": "odpowiedz-o-polsce",
+      "type": "listening",
+      "mode": "extract",
+      "utterances": [
+        {
+          "role": "osoba pytająca",
+          "textDe": "Kommen Sie aus Polen?",
+          "textPl": "Czy jest pan/pani z Polski?"
+        },
+        {
+          "role": "osoba odpowiadająca",
+          "textDe": "Noch einmal, bitte.",
+          "textPl": "Jeszcze raz, proszę."
+        },
+        {
+          "role": "osoba pytająca",
+          "textDe": "Kommen Sie aus Polen?",
+          "textPl": "Czy jest pan/pani z Polski?"
+        },
+        {
+          "role": "osoba odpowiadająca",
+          "textDe": "Nein, ich komme aus Deutschland.",
+          "textPl": "Nie, jestem z Niemiec."
+        }
+      ],
+      "promptPl": "Posłuchaj rozmowy. Czy osoba, która odpowiada, jest z Polski? Wpisz po polsku „tak” albo „nie”.",
+      "answers": [
+        "nie"
+      ],
+      "explanationPl": "Pada odpowiedź Nein, a potem informacja, że ta osoba jest z Niemiec."
+    },
+    {
+      "id": "zapytaj-o-berlin",
+      "type": "translation",
+      "promptPl": "Zapytaj po niemiecku „Czy mieszka pan/pani w Berlinie?”. Użyj wohnen i Sie.",
+      "answersDe": [
+        "Wohnen Sie in Berlin?"
+      ],
+      "explanationPl": "Zacznij od wohnen, a zaraz po nim wstaw Sie."
+    },
+    {
+      "id": "zapytaj-o-polske",
+      "type": "translation",
+      "promptPl": "Zapytaj po niemiecku „Czy jest pan/pani z Polski?”. Użyj kommen i Sie.",
+      "answersDe": [
+        "Kommen Sie aus Polen?"
+      ],
+      "explanationPl": "Najpierw kommen, potem Sie i aus Polen."
+    },
+    {
+      "id": "powiedz-jeszcze-raz",
+      "type": "pronunciation",
+      "targetDe": "Noch einmal, bitte.",
+      "acceptedTranscripts": [
+        "Noch einmal bitte."
+      ]
+    }
+  ]
+}

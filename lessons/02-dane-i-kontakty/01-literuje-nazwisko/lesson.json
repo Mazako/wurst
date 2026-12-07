@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "id": "literuje-nazwisko",
+  "title": "Literuję nazwisko",
+  "objectivePl": "Proszę o przeliterowanie nazwiska, zapisuję usłyszane litery i literuję przykładowe nazwisko na głos.",
+  "slides": [
+    {
+      "id": "zasada-literowania",
+      "type": "note",
+      "title": "Zasada · jak literować po niemiecku?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gdy literujesz, wypowiadaj niemiecką nazwę każdej litery osobno, w kolejności zapisu. Gdy litera występuje dwa razy, powiedz jej nazwę dwa razy."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Imię Anna zapisujesz A – N – N – A, a literujesz A – En – En – A.",
+            "Nazwisko Roth zapisujesz R – O – T – H, a literujesz Er – O – Te – Ha."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Litera",
+            "Niemiecka nazwa",
+            "Litera",
+            "Niemiecka nazwa",
+            "Litera",
+            "Niemiecka nazwa"
+          ],
+          "rows": [
+            [
+              "A",
+              "A",
+              "J",
+              "Jot",
+              "S",
+              "Es"
+            ],
+            [
+              "B",
+              "Be",
+              "K",
+              "Ka",
+              "T",
+              "Te"
+            ],
+            [
+              "C",
+              "Ce",
+              "L",
+              "El",
+              "U",
+              "U"
+            ],
+            [
+              "D",
+              "De",
+              "M",
+              "Em",
+              "V",
+              "Vau"
+            ],
+            [
+              "E",
+              "E",
+              "N",
+              "En",
+              "W",
+              "We"
+            ],
+            [
+              "F",
+              "Ef",
+              "O",
+              "O",
+              "X",
+              "Ix"
+            ],
+            [
+              "G",
+              "Ge",
+              "P",
+              "Pe",
+              "Y",
+              "Ypsilon"
+            ],
+            [
+              "H",
+              "Ha",
+              "Q",
+              "Qu",
+              "Z",
+              "Zett"
+            ],
+            [
+              "I",
+              "I",
+              "R",
+              "Er",
+              "—",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Zwróć uwagę na cztery nazwy, które mogą Cię zaskoczyć. Ce brzmi mniej więcej jak „ce”, Qu jak „ku”, Vau jak „fau”, a We jak „we”."
+        }
+      ]
+    },
+    {
+      "id": "grupa-a-i",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "A, De, Ef, Ce, E, I, Ha, Ge, Be.",
+      "textPl": "A – D – F – C – E – I – H – G – B",
+      "promptPl": "Posłuchaj grupy liter. Wpisz trzy ostatnie w tej samej kolejności, bez spacji.",
+      "answers": [
+        "HGB"
+      ],
+      "explanationPl": "Ostatnie trzy litery to H – G – B."
+    },
+    {
+      "id": "grupa-j-r",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "J, M, O, L, N, P, R, K, Q.",
+      "textPl": "J – M – O – L – N – P – R – K – Q",
+      "promptPl": "Posłuchaj grupy liter. Wpisz trzy ostatnie w tej samej kolejności, bez spacji.",
+      "answers": [
+        "RKQ"
+      ],
+      "explanationPl": "Ostatnie trzy litery to R – K – Q."
+    },
+    {
+      "id": "grupa-s-z",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Te, Ix, U, Es, Vau, Ypsilon, Zett, We.",
+      "textPl": "T – X – U – S – V – Y – Z – W",
+      "promptPl": "Posłuchaj grupy liter. Wpisz trzy ostatnie w tej samej kolejności, bez spacji.",
+      "answers": [
+        "YZW"
+      ],
+      "explanationPl": "Ostatnie trzy litery to Y – Z – W."
+    },
+    {
+      "id": "nachname",
+      "type": "flashcard",
+      "front": {
+        "pl": "nazwisko",
+        "image": {
+          "path": "media/nachname.jpg",
+          "altPl": "Identyfikator z imieniem Anna i wyróżnionym nazwiskiem Roth."
+        }
+      },
+      "back": {
+        "de": "der Nachname",
+        "partOfSpeech": "noun",
+        "forms": {
+          "plural": "die Nachnamen"
+        },
+        "example": {
+          "de": "Nachname, bitte.",
+          "pl": "Nazwisko, proszę."
+        }
+      }
+    },
+    {
+      "id": "buchstabieren",
+      "type": "flashcard",
+      "front": {
+        "pl": "literować, przeliterować",
+        "image": {
+          "path": "media/buchstabieren.jpg",
+          "altPl": "Kobieta rozmawia przez telefon i wskazuje litery R – O – T – H w zeszycie."
+        }
+      },
+      "back": {
+        "de": "buchstabieren",
+        "partOfSpeech": "verb",
+        "forms": {
+          "exampleForm": "buchstabieren"
+        },
+        "example": {
+          "de": "Buchstabieren Sie bitte.",
+          "pl": "Proszę przeliterować."
+        }
+      }
+    },
+    {
+      "id": "buchstabieren-sie-bitte",
+      "type": "flashcard",
+      "front": {
+        "pl": "Proszę przeliterować.",
+        "image": {
+          "path": "media/buchstabieren-sie-bitte.jpg",
+          "altPl": "Recepcjonistka prosi o przeliterowanie nazwiska, trzymając długopis nad formularzem."
+        }
+      },
+      "back": {
+        "de": "Buchstabieren Sie bitte.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Buchstabieren Sie bitte. — Er, O, Te, Ha.",
+          "pl": "Proszę przeliterować. — R, O, T, H."
+        }
+      }
+    },
+    {
+      "id": "znaki-szczegolne",
+      "type": "note",
+      "title": "Zasada · jak zapisać ä, ö, ü i ß?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gdy usłyszysz A-Umlaut, chodzi o ä. O-Umlaut to ö, a U-Umlaut to ü. Eszett to nazwa litery ß. Nazwisko zacznij wielką literą."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Litera",
+            "Jak może zabrzmieć przy literowaniu",
+            "Przykład nazwiska"
+          ],
+          "rows": [
+            [
+              "Ä / ä",
+              "A-Umlaut",
+              "Jäger"
+            ],
+            [
+              "Ö / ö",
+              "O-Umlaut",
+              "Schröder"
+            ],
+            [
+              "Ü / ü",
+              "U-Umlaut",
+              "Grün"
+            ],
+            [
+              "ẞ / ß",
+              "Eszett",
+              "Groß"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Jeśli usłyszysz Ge – Er – O – Eszett, zapisz Groß. Eszett oznacza jeden znak ß. Dwa s możesz usłyszeć jako Es – Es."
+        }
+      ]
+    },
+    {
+      "id": "zapisz-a-umlaut",
+      "type": "listening",
+      "mode": "extract",
+      "utterances": [
+        {
+          "role": "osoba pytająca",
+          "textDe": "Buchstabieren Sie bitte.",
+          "textPl": "Proszę przeliterować."
+        },
+        {
+          "role": "osoba literująca",
+          "textDe": "B, A-Umlaut, R.",
+          "textPl": "B – Ä – R"
+        }
+      ],
+      "promptPl": "Zapisz nazwisko, które słyszysz litera po literze.",
+      "answers": [
+        "Bär"
+      ],
+      "explanationPl": "Po złożeniu liter powstaje nazwisko Bär."
+    },
+    {
+      "id": "zapisz-o-umlaut",
+      "type": "listening",
+      "mode": "extract",
+      "utterances": [
+        {
+          "role": "osoba pytająca",
+          "textDe": "Buchstabieren Sie bitte.",
+          "textPl": "Proszę przeliterować."
+        },
+        {
+          "role": "osoba literująca",
+          "textDe": "Ka, O-Umlaut, Ha, El, E, Er.",
+          "textPl": "K – Ö – H – L – E – R"
+        }
+      ],
+      "promptPl": "Zapisz nazwisko, które słyszysz litera po literze.",
+      "answers": [
+        "Köhler"
+      ],
+      "explanationPl": "Po złożeniu liter powstaje nazwisko Köhler."
+    },
+    {
+      "id": "zapisz-u-umlaut",
+      "type": "listening",
+      "mode": "extract",
+      "utterances": [
+        {
+          "role": "osoba pytająca",
+          "textDe": "Buchstabieren Sie bitte.",
+          "textPl": "Proszę przeliterować."
+        },
+        {
+          "role": "osoba literująca",
+          "textDe": "Em, U-Umlaut, El, El, E, Er.",
+          "textPl": "M – Ü – L – L – E – R"
+        }
+      ],
+      "promptPl": "Zapisz nazwisko, które słyszysz litera po literze.",
+      "answers": [
+        "Müller"
+      ],
+      "explanationPl": "Po złożeniu liter powstaje nazwisko Müller."
+    },
+    {
+      "id": "eszett-czy-ss",
+      "type": "listening",
+      "mode": "recognize",
+      "textDe": "We, E, I, Eszett.",
+      "textPl": "W – E – I – ß",
+      "promptPl": "Który zapis nazwiska odpowiada usłyszanym literom?",
+      "choices": [
+        {
+          "id": "podwojne-s",
+          "text": "Weiss",
+          "textDe": "We, E, I, Es, Es."
+        },
+        {
+          "id": "eszett",
+          "text": "Weiß",
+          "textDe": "We, E, I, Eszett."
+        }
+      ],
+      "correctChoiceId": "eszett",
+      "explanationPl": "Słychać Eszett, więc na końcu zapisz ß."
+    },
+    {
+      "id": "popros-o-przeliterowanie",
+      "type": "translation",
+      "promptPl": "Przetłumacz „Proszę przeliterować”. Zwróć się do rozmówcy na Sie i użyj buchstabieren.",
+      "answersDe": [
+        "Buchstabieren Sie bitte.",
+        "Bitte buchstabieren Sie.",
+        "Buchstabieren Sie, bitte.",
+        "Bitte, buchstabieren Sie."
+      ],
+      "explanationPl": "Bitte możesz wstawić po Sie lub na początku prośby."
+    },
+    {
+      "id": "przeliteruj-mueller",
+      "type": "pronunciation",
+      "targetDe": "Em, U-Umlaut, El, El, E, Er.",
+      "acceptedTranscripts": [
+        "M Ü L L E R",
+        "Em U Umlaut El El E Er",
+        "M U-Umlaut L L E R",
+        "M U Umlaut L L E R"
+      ]
+    }
+  ]
+}
