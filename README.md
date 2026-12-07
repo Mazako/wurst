@@ -4,9 +4,33 @@ Terminalowy kurs niemieckiego A1 z polskimi objaśnieniami. Pierwsza lekcja rozg
 
 ![Menu niemieckiego kursu Wurst](docs/assets/menu.svg)
 
-W [pierwszej lekcji](lessons/01-pierwsze-rozmowy/01-w-bistro/lesson.json) czytasz notatkę, odwracasz fiszkę *die Suppe*, słuchasz rozmowy, wpisujesz zamówienie i nagrywasz je po niemiecku.
+## Pierwsza lekcja · W bistro
 
-Ekrany lekcji w kolejności przechodzenia: [rozmowa](docs/assets/rozmowa.svg), [reguła](docs/assets/notatka.svg), [przód fiszki](docs/assets/fiszka.svg), [dialog ze słuchu](docs/assets/sluchanie.svg), [tłumaczenie](docs/assets/tlumaczenie.svg) i [nagranie wypowiedzi](docs/assets/wymowa.svg).
+Wybierz w menu [lekcję „W bistro · pierwsze zamówienie”](lessons/01-pierwsze-rozmowy/01-w-bistro/lesson.json).
+
+1. Przeczytaj, jak się przywitać i poprosić o zupę.
+
+   ![Pierwsze zamówienie w bistro](docs/assets/rozmowa.svg)
+
+2. Przeczytaj regułę i zapamiętaj rzeczownik razem z rodzajnikiem *die*.
+
+   ![Notatka o rodzajniku i wymowie](docs/assets/notatka.svg)
+
+3. Przypomnij sobie niemieckie słowo oznaczające zupę. Odwróć fiszkę, aby sprawdzić odpowiedź i odsłuchać wymowę.
+
+   ![Przód fiszki ze słowem „zupa”](docs/assets/fiszka.svg)
+
+4. Posłuchaj dialogu i wpisz po polsku, co zamawia gość.
+
+   ![Ćwiczenie ze słuchania](docs/assets/sluchanie.svg)
+
+5. Wpisz po niemiecku, jak poprosisz o zupę.
+
+   ![Ćwiczenie z tłumaczenia zamówienia](docs/assets/tlumaczenie.svg)
+
+6. Włącz nagrywanie i powiedz „Eine Suppe, bitte”.
+
+   ![Ćwiczenie z nagrywaniem wypowiedzi](docs/assets/wymowa.svg)
 
 ## Tryby freestyle i fiszki
 
