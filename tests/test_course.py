@@ -279,17 +279,17 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
             (other / "cup.png").write_bytes((path.parent / "cup.png").read_bytes())
             card = document["slides"][1]
             card["front"]["pl"] = "herbata"
-            card["back"]["de"] = "un thé"
+            card["back"]["de"] = "«un thé»"
             (other / "lesson.json").write_text(json.dumps(document | {"id": "herbata", "slides": [card]}))
             async with Wurst(root, kitty=False).run_test() as pilot:
                 with patch("wurst.screens.flashcard_game.shuffle", side_effect=list.reverse) as shuffle_deck:
                     await pilot.press("down", "down", "down", "enter")
                     shuffle_deck.assert_called_once()
                 screen = pilot.app.screen
-                for prompt, progress, answer in [
-                    ("herbata", "0 / 2", "błąd"),
-                    ("kawa", "0 / 2", " UN CAFÉ! "),
-                    ("herbata", "1 / 2", "un thé"),
+                for prompt, progress, answer, incorrect in [
+                    ("herbata", "0 / 2", "unthé", True),
+                    ("kawa", "0 / 2", " «UN, CAFÉ!» ", False),
+                    ("herbata", "1 / 2", "un thé", False),
                 ]:
                     self.assertIn(prompt, str(screen.query_one(".slide-title", Static).render()))
                     self.assertIn(progress, str(screen.query_one("#position", Static).render()))
@@ -297,7 +297,7 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
                     assert isinstance(field, Input)
                     field.value = answer
                     await pilot.press("enter")
-                    self.assertEqual(screen.query_one("#feedback").has_class("error"), answer == "błąd")
+                    self.assertEqual(screen.query_one("#feedback").has_class("error"), incorrect)
                 self.assertIn("2 / 2", str(screen.query_one("#position", Static).render()))
                 await pilot.press("enter")
                 self.assertIsInstance(pilot.app.screen.query_one("#lessons"), ListView)

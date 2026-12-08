@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "id": "podaje-numer-telefonu",
+  "title": "Podaję numer telefonu",
+  "objectivePl": "Potrafię formalnie zapytać o numer telefonu, podyktować go w grupach cyfr i zapisać numer ze słuchu.",
+  "slides": [
+    {
+      "id": "jak-dyktowac",
+      "type": "note",
+      "title": "Jak dyktować numer telefonu?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W tych ćwiczeniach czytaj cyfry od lewej do prawej, każdą osobno. Podziel je na grupy po dwie lub trzy i zrób krótką pauzę między grupami. Cyfrę 1 wypowiedz jako eins."
+        },
+        {
+          "type": "text",
+          "text": "Numer 01 42 powiesz: null eins | vier zwei („zero jeden | cztery dwa”). Pionowa kreska oznacza pauzę po eins."
+        },
+        {
+          "type": "text",
+          "text": "Gdy zapisujesz numer ze słuchu, zachowaj kolejność cyfr i początkowe zero. Jeśli cyfra się powtarza, wypowiedz ją i zapisz za każdym razem."
+        }
+      ]
+    },
+    {
+      "id": "cyfra-0",
+      "type": "flashcard",
+      "front": {
+        "pl": "zero (0)",
+        "image": {
+          "path": "media/cyfra-0.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 0."
+        }
+      },
+      "back": {
+        "de": "null",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Null null.",
+          "pl": "Zero zero."
+        }
+      }
+    },
+    {
+      "id": "cyfra-1",
+      "type": "flashcard",
+      "front": {
+        "pl": "jeden (1)",
+        "image": {
+          "path": "media/cyfra-1.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 1."
+        }
+      },
+      "back": {
+        "de": "eins",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Eins null eins.",
+          "pl": "Jeden zero jeden."
+        }
+      }
+    },
+    {
+      "id": "cyfra-2",
+      "type": "flashcard",
+      "front": {
+        "pl": "dwa (2)",
+        "image": {
+          "path": "media/cyfra-2.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 2."
+        }
+      },
+      "back": {
+        "de": "zwei",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Zwei null eins.",
+          "pl": "Dwa zero jeden."
+        }
+      }
+    },
+    {
+      "id": "cyfra-3",
+      "type": "flashcard",
+      "front": {
+        "pl": "trzy (3)",
+        "image": {
+          "path": "media/cyfra-3.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 3."
+        }
+      },
+      "back": {
+        "de": "drei",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Drei null zwei.",
+          "pl": "Trzy zero dwa."
+        }
+      }
+    },
+    {
+      "id": "cyfra-4",
+      "type": "flashcard",
+      "front": {
+        "pl": "cztery (4)",
+        "image": {
+          "path": "media/cyfra-4.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 4."
+        }
+      },
+      "back": {
+        "de": "vier",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Vier eins drei.",
+          "pl": "Cztery jeden trzy."
+        }
+      }
+    },
+    {
+      "id": "cyfra-5",
+      "type": "flashcard",
+      "front": {
+        "pl": "pięć (5)",
+        "image": {
+          "path": "media/cyfra-5.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 5."
+        }
+      },
+      "back": {
+        "de": "fünf",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Fünf zwei null.",
+          "pl": "Pięć dwa zero."
+        }
+      }
+    },
+    {
+      "id": "cyfra-6",
+      "type": "flashcard",
+      "front": {
+        "pl": "sześć (6)",
+        "image": {
+          "path": "media/cyfra-6.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 6."
+        }
+      },
+      "back": {
+        "de": "sechs",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Sechs drei vier.",
+          "pl": "Sześć trzy cztery."
+        }
+      }
+    },
+    {
+      "id": "cyfra-7",
+      "type": "flashcard",
+      "front": {
+        "pl": "siedem (7)",
+        "image": {
+          "path": "media/cyfra-7.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 7."
+        }
+      },
+      "back": {
+        "de": "sieben",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Sieben null eins.",
+          "pl": "Siedem zero jeden."
+        }
+      }
+    },
+    {
+      "id": "cyfra-8",
+      "type": "flashcard",
+      "front": {
+        "pl": "osiem (8)",
+        "image": {
+          "path": "media/cyfra-8.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 8."
+        }
+      },
+      "back": {
+        "de": "acht",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Acht drei acht.",
+          "pl": "Osiem trzy osiem."
+        }
+      }
+    },
+    {
+      "id": "cyfra-9",
+      "type": "flashcard",
+      "front": {
+        "pl": "dziewięć (9)",
+        "image": {
+          "path": "media/cyfra-9.png",
+          "altPl": "Klawiatura telefonu z wyróżnionym klawiszem 9."
+        }
+      },
+      "back": {
+        "de": "neun",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Neun sieben vier.",
+          "pl": "Dziewięć siedem cztery."
+        }
+      }
+    },
+    {
+      "id": "telefonnummer",
+      "type": "flashcard",
+      "front": {
+        "pl": "numer telefonu",
+        "image": {
+          "path": "media/telefonnummer.png",
+          "altPl": "Telefon i karta z polem na numer kontaktowy."
+        }
+      },
+      "back": {
+        "de": "die Telefonnummer",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Wie ist Ihre Telefonnummer?",
+          "pl": "Jaki jest Pana/Pani numer telefonu?"
+        },
+        "forms": {
+          "plural": "die Telefonnummern"
+        }
+      }
+    },
+    {
+      "id": "ihre",
+      "type": "flashcard",
+      "front": {
+        "pl": "Pana/Pani (o numerze telefonu)",
+        "image": {
+          "path": "media/ihre.png",
+          "altPl": "Osoba przy biurku wskazuje pole telefonu na formularzu rozmówcy."
+        }
+      },
+      "back": {
+        "de": "Ihre",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Wie ist Ihre Telefonnummer?",
+          "pl": "Jaki jest Pana/Pani numer telefonu?"
+        }
+      }
+    },
+    {
+      "id": "meine",
+      "type": "flashcard",
+      "front": {
+        "pl": "mój (o numerze telefonu)",
+        "image": {
+          "path": "media/meine.png",
+          "altPl": "Rozmówca pokazuje swój numer na ekranie telefonu."
+        }
+      },
+      "back": {
+        "de": "meine",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Meine Telefonnummer ist null drei, acht eins.",
+          "pl": "Mój numer telefonu to zero trzy, osiem jeden."
+        }
+      }
+    },
+    {
+      "id": "wie-ist-ihre-telefonnummer",
+      "type": "flashcard",
+      "front": {
+        "pl": "Jaki jest Pana/Pani numer telefonu?",
+        "image": {
+          "path": "media/wie-ist-ihre-telefonnummer.png",
+          "altPl": "Osoba przy biurku pyta rozmówcę o numer telefonu."
+        }
+      },
+      "back": {
+        "de": "Wie ist Ihre Telefonnummer?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Guten Tag! Wie ist Ihre Telefonnummer?",
+          "pl": "Dzień dobry! Jaki jest Pana/Pani numer telefonu?"
+        }
+      }
+    },
+    {
+      "id": "meine-telefonnummer-ist",
+      "type": "flashcard",
+      "front": {
+        "pl": "Mój numer telefonu to…",
+        "image": {
+          "path": "media/meine-telefonnummer-ist.png",
+          "altPl": "Rozmówca podaje numer telefonu w rozmowie przy biurku."
+        }
+      },
+      "back": {
+        "de": "Meine Telefonnummer ist …",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Meine Telefonnummer ist null zwei, vier drei.",
+          "pl": "Mój numer telefonu to zero dwa, cztery trzy."
+        }
+      }
+    },
+    {
+      "id": "pytanie-i-odpowiedz",
+      "type": "note",
+      "title": "Jak zapytać o numer i go podać?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Kiedy zwracasz się do rozmówcy na Sie, użyj Ihre w pytaniu o jego numer. Ihre Telefonnummer znaczy „Pana/Pani numer telefonu”. Grzecznościowe Ihre pisz wielką literą. Gdy podajesz swój numer, użyj meine. Meine Telefonnummer znaczy „mój numer telefonu”."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Wie ist Ihre Telefonnummer? — Jaki jest Pana/Pani numer telefonu?",
+            "Meine Telefonnummer ist null fünf, drei neun. — Mój numer telefonu to zero pięć, trzy dziewięć."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Jeśli potrzebujesz powtórki, powiedz Noch einmal, bitte. („Jeszcze raz, proszę.”)"
+        }
+      ]
+    },
+    {
+      "id": "rozpoznaj-trzy-cyfry",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Które trzy cyfry słyszysz w tej kolejności?",
+      "textDe": "Sechs zwei sieben.",
+      "textPl": "Sześć dwa siedem.",
+      "choices": [
+        {
+          "id": "cyfry-672",
+          "text": "672",
+          "textDe": "Sechs sieben zwei."
+        },
+        {
+          "id": "cyfry-267",
+          "text": "267",
+          "textDe": "Zwei sechs sieben."
+        },
+        {
+          "id": "cyfry-627",
+          "text": "627",
+          "textDe": "Sechs zwei sieben."
+        }
+      ],
+      "correctChoiceId": "cyfry-627",
+      "explanationPl": "Przy kolejnym odsłuchu zwróć uwagę na kolejność drugiej i trzeciej cyfry."
+    },
+    {
+      "id": "zapisz-grupy-cyfr",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Posłuchaj trzech grup cyfr. Wpisz cyfry bez spacji.",
+      "textDe": "Null acht, drei eins, eins sechs.",
+      "textPl": "Zero osiem, trzy jeden, jeden sześć.",
+      "answers": [
+        "083116"
+      ],
+      "explanationPl": "Sprawdź początek numeru oraz ostatnią cyfrę drugiej grupy i pierwszą cyfrę trzeciej."
+    },
+    {
+      "id": "wybierz-odpowiedz-na-pytanie",
+      "type": "listening",
+      "mode": "respond",
+      "promptPl": "Posłuchaj pytania i dobierz odpowiedź.",
+      "textDe": "Wie ist Ihre Telefonnummer?",
+      "textPl": "Jaki jest Pana/Pani numer telefonu?",
+      "choices": [
+        {
+          "id": "imie",
+          "text": "Ich heiße Mia Weber.",
+          "textPl": "Nazywam się Mia Weber."
+        },
+        {
+          "id": "telefon",
+          "text": "Meine Telefonnummer ist null sechs, zwei vier.",
+          "textPl": "Mój numer telefonu to zero sześć, dwa cztery."
+        },
+        {
+          "id": "kraj",
+          "text": "Ich komme aus Polen.",
+          "textPl": "Pochodzę z Polski."
+        }
+      ],
+      "correctChoiceId": "telefon",
+      "explanationPl": "Przy kolejnym odsłuchu zwróć uwagę na to, o którą informację pyta rozmówca."
+    },
+    {
+      "id": "zapisz-numer-z-rozmowy",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Posłuchaj rozmowy przy zapisie na kurs. Wpisz usłyszany numer bez spacji.",
+      "utterances": [
+        {
+          "role": "osoba zapisująca na kurs",
+          "textDe": "Wie ist Ihre Telefonnummer?",
+          "textPl": "Jaki jest Pana/Pani numer telefonu?"
+        },
+        {
+          "role": "osoba podająca numer",
+          "textDe": "Meine Telefonnummer ist null vier neun, zwei fünf acht.",
+          "textPl": "Mój numer telefonu to zero cztery dziewięć, dwa pięć osiem."
+        },
+        {
+          "role": "osoba zapisująca na kurs",
+          "textDe": "Noch einmal, bitte.",
+          "textPl": "Jeszcze raz, proszę."
+        },
+        {
+          "role": "osoba podająca numer",
+          "textDe": "Null vier neun, zwei fünf acht.",
+          "textPl": "Zero cztery dziewięć, dwa pięć osiem."
+        }
+      ],
+      "answers": [
+        "049258"
+      ],
+      "explanationPl": "Porównaj oba dyktowania. Krótkie pauzy pomagają oddzielić grupy cyfr."
+    },
+    {
+      "id": "zapytaj-o-numer",
+      "type": "translation",
+      "promptPl": "Przy zapisie na kurs zapytaj „Jaki jest Pana/Pani numer telefonu?”. Użyj wie i Telefonnummer. Najpierw powiedz pytanie na głos, a potem je wpisz.",
+      "answersDe": [
+        "Wie ist Ihre Telefonnummer?",
+        "Wie ist bitte Ihre Telefonnummer?",
+        "Wie ist Ihre Telefonnummer, bitte?"
+      ],
+      "explanationPl": "W formalnym pytaniu użyj Ihre Telefonnummer."
+    },
+    {
+      "id": "uloz-odpowiedz-z-numerem",
+      "type": "translation",
+      "promptPl": "Powiedz „Mój numer telefonu to 07 93 46”. Wpisz całe zdanie po niemiecku. Zapisz każdą cyfrę osobnym słowem. Przecinek między grupami jest opcjonalny.",
+      "answersDe": [
+        "Meine Telefonnummer ist null sieben neun drei vier sechs.",
+        "Meine Telefonnummer ist null sieben, neun drei vier sechs.",
+        "Meine Telefonnummer ist null sieben neun drei, vier sechs.",
+        "Meine Telefonnummer ist null sieben, neun drei, vier sechs."
+      ],
+      "explanationPl": "Podziel numer na trzy grupy: null sieben, neun drei, vier sechs."
+    },
+    {
+      "id": "podyktuj-numer",
+      "type": "pronunciation",
+      "targetDe": "Meine Telefonnummer ist null sieben, neun drei, vier sechs.",
+      "acceptedTranscripts": [
+        "Meine Telefonnummer ist 07 93 46",
+        "Meine Telefonnummer ist 079346",
+        "Meine Telefonnummer ist 0 7 9 3 4 6"
+      ]
+    }
+  ]
+}

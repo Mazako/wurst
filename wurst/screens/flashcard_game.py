@@ -9,10 +9,15 @@ from textual.containers import VerticalScroll
 from textual.screen import Screen
 from textual.widgets import Button, Footer, Input, Static
 
-from ..answers import matches_answer
+from ..answers import normalize_text
 from ..course_app import CourseApp
 from ..lessons import CourseEntry, Flashcard
 from ..slides import flashcard_front
+
+
+def _normalize_answer(text: str) -> str:
+    letters_and_spaces = "".join(char for char in normalize_text(text) if char.isalpha() or char == " ")
+    return " ".join(letters_and_spaces.split())
 
 
 class FlashcardGame(Screen):
@@ -47,7 +52,8 @@ class FlashcardGame(Screen):
         if not event.value.strip():
             return
         entry, card = self.cards.popleft()
-        correct = matches_answer(event.value, [card.back.de])
+        value = _normalize_answer(event.value)
+        correct = bool(value) and value == _normalize_answer(card.back.de)
         if correct:
             self.feedback = "Dobrze!"
         else:

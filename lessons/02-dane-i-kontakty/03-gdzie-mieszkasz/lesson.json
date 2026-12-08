@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "id": "gdzie-mieszkasz",
+  "title": "Gdzie mieszkasz?",
+  "objectivePl": "Pytam o miejsce zamieszkania, podaję adres i rozumiem numer domu oraz kod pocztowy ze słuchu.",
+  "slides": [
+    {
+      "id": "pytanie-o-miejsce",
+      "type": "note",
+      "title": "Gdzie mieszkasz, a skąd pochodzisz?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Wo? znaczy „gdzie?”. Użyj go z czasownikiem wohnen („mieszkać”), gdy pytasz o miejsce zamieszkania. Znasz już podobnie brzmiące woher? („skąd?”). Posłuchaj w myślach obu pytań i dobierz do każdego odpowiedź."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pytanie",
+            "Przykładowa odpowiedź"
+          ],
+          "rows": [
+            [
+              "Wo wohnst du? — Gdzie mieszkasz?",
+              "Ich wohne in Berlin. — Mieszkam w Berlinie."
+            ],
+            [
+              "Woher kommst du? — Skąd pochodzisz?",
+              "Ich komme aus Polen. — Pochodzę z Polski."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W pytaniu o miejsce zamieszkania zacznij od wo, a zaraz po nim umieść odmieniony czasownik. Do kolegi powiesz Wo wohnst du? Do osoby, do której zwracasz się na pan lub pani, powiesz Wo wohnen Sie? — „Gdzie pan/pani mieszka?”."
+        }
+      ]
+    },
+    {
+      "id": "wo",
+      "type": "flashcard",
+      "front": {
+        "pl": "gdzie",
+        "image": {
+          "path": "media/wo.png",
+          "altPl": "Pinezka na planie miasta."
+        }
+      },
+      "back": {
+        "de": "wo",
+        "partOfSpeech": "adverb",
+        "example": {
+          "de": "Wo wohnst du?",
+          "pl": "Gdzie mieszkasz?"
+        }
+      }
+    },
+    {
+      "id": "pytanie-do-kolegi",
+      "type": "flashcard",
+      "front": {
+        "pl": "Gdzie mieszkasz? (do kolegi)",
+        "image": {
+          "path": "media/pytanie-do-kolegi.png",
+          "altPl": "Dwie osoby rozmawiają o miejscu na mapie."
+        }
+      },
+      "back": {
+        "de": "Wo wohnst du?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wo wohnst du? — Ich wohne in Berlin.",
+          "pl": "Gdzie mieszkasz? — Mieszkam w Berlinie."
+        }
+      }
+    },
+    {
+      "id": "pytanie-grzecznosciowe",
+      "type": "flashcard",
+      "front": {
+        "pl": "Gdzie pan/pani mieszka?",
+        "image": {
+          "path": "media/pytanie-grzecznosciowe.png",
+          "altPl": "Rozmowa o miejscu zamieszkania przy ladzie."
+        }
+      },
+      "back": {
+        "de": "Wo wohnen Sie?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wo wohnen Sie? — Ich wohne in Dresden.",
+          "pl": "Gdzie pan/pani mieszka? — Mieszkam w Dreźnie."
+        }
+      }
+    },
+    {
+      "id": "skad-czy-gdzie",
+      "type": "listening",
+      "mode": "respond",
+      "promptPl": "Posłuchaj pytania i wybierz odpowiedź.",
+      "textDe": "Woher kommst du?",
+      "textPl": "Skąd pochodzisz?",
+      "choices": [
+        {
+          "id": "mieszkam",
+          "text": "Ich wohne in Berlin.",
+          "textPl": "Mieszkam w Berlinie."
+        },
+        {
+          "id": "pochodze",
+          "text": "Ich komme aus Berlin.",
+          "textPl": "Pochodzę z Berlina."
+        }
+      ],
+      "correctChoiceId": "pochodze"
+    },
+    {
+      "id": "adres-w-dwoch-wierszach",
+      "type": "note",
+      "title": "Jak podać adres?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Wie ist Ihre Adresse? znaczy „Jaki jest pana/pani adres?”. Możesz odpowiedzieć samym adresem. Spójrz, jak wygląda przykładowy zapis."
+        },
+        {
+          "type": "text",
+          "text": "Rosenstraße 8\n01067 Dresden"
+        },
+        {
+          "type": "text",
+          "text": "W pierwszym wierszu Rosenstraße to nazwa ulicy, a 8 to numer domu. W drugim 01067 to kod pocztowy, a Dresden to niemiecka nazwa Drezna. Nazwę ulicy podajesz przed numerem domu, a kod przed miastem."
+        },
+        {
+          "type": "text",
+          "text": "Wie ist Ihre Postleitzahl? znaczy „Jaki jest pana/pani kod pocztowy?”. Wtedy wystarczy podać pięć cyfr. Kod 01067 możesz podyktować po jednej cyfrze: null, eins, null, sechs, sieben. Zapisz także pierwsze zero."
+        }
+      ]
+    },
+    {
+      "id": "adresse",
+      "type": "flashcard",
+      "front": {
+        "pl": "adres",
+        "image": {
+          "path": "media/adresse.png",
+          "altPl": "Koperta z wyróżnionym miejscem na adres."
+        }
+      },
+      "back": {
+        "de": "die Adresse",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Wie ist Ihre Adresse?",
+          "pl": "Jaki jest pana/pani adres?"
+        },
+        "forms": {
+          "plural": "die Adressen"
+        }
+      }
+    },
+    {
+      "id": "strasse",
+      "type": "flashcard",
+      "front": {
+        "pl": "ulica",
+        "image": {
+          "path": "media/strasse.png",
+          "altPl": "Ulica między dwoma rzędami domów."
+        }
+      },
+      "back": {
+        "de": "die Straße",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Wie heißt Ihre Straße? — Rosenstraße.",
+          "pl": "Jak nazywa się pana/pani ulica? — Rosenstraße."
+        },
+        "forms": {
+          "plural": "die Straßen"
+        }
+      }
+    },
+    {
+      "id": "hausnummer",
+      "type": "flashcard",
+      "front": {
+        "pl": "numer domu",
+        "image": {
+          "path": "media/hausnummer.png",
+          "altPl": "Tabliczka z numerem przy drzwiach domu."
+        }
+      },
+      "back": {
+        "de": "die Hausnummer",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Meine Hausnummer ist acht.",
+          "pl": "Mój numer domu to osiem."
+        },
+        "forms": {
+          "plural": "die Hausnummern"
+        }
+      }
+    },
+    {
+      "id": "postleitzahl",
+      "type": "flashcard",
+      "front": {
+        "pl": "kod pocztowy",
+        "image": {
+          "path": "media/postleitzahl.png",
+          "altPl": "Pięć wyróżnionych kratek w adresie na kopercie."
+        }
+      },
+      "back": {
+        "de": "die Postleitzahl",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Wie ist Ihre Postleitzahl?",
+          "pl": "Jaki jest pana/pani kod pocztowy?"
+        },
+        "forms": {
+          "plural": "die Postleitzahlen"
+        }
+      }
+    },
+    {
+      "id": "frage-adresse",
+      "type": "flashcard",
+      "front": {
+        "pl": "Jaki jest pana/pani adres?",
+        "image": {
+          "path": "media/frage-adresse.png",
+          "altPl": "Osoba przy ladzie wskazuje oba wiersze adresu."
+        }
+      },
+      "back": {
+        "de": "Wie ist Ihre Adresse?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie ist Ihre Adresse? — Rosenstraße acht, 01067 Dresden.",
+          "pl": "Jaki jest pana/pani adres? — Rosenstraße 8, 01067 Dresden."
+        }
+      }
+    },
+    {
+      "id": "frage-postleitzahl",
+      "type": "flashcard",
+      "front": {
+        "pl": "Jaki jest pana/pani kod pocztowy?",
+        "image": {
+          "path": "media/frage-postleitzahl.png",
+          "altPl": "Osoba przy ladzie wskazuje pięć kratek na kod."
+        }
+      },
+      "back": {
+        "de": "Wie ist Ihre Postleitzahl?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie ist Ihre Postleitzahl? — Null, eins, null, sechs, sieben.",
+          "pl": "Jaki jest pana/pani kod pocztowy? — Zero, jeden, zero, sześć, siedem."
+        }
+      }
+    },
+    {
+      "id": "numer-domu-ze-sluchu",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Posłuchaj adresu. Wpisz tylko numer domu.",
+      "textDe": "Rosenstraße drei. Eins, null, eins, eins, fünf. Berlin.",
+      "textPl": "Rosenstraße 3, 10115 Berlin.",
+      "answers": [
+        "3",
+        "drei"
+      ]
+    },
+    {
+      "id": "kod-ze-sluchu",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Wpisz usłyszany kod pocztowy cyframi.",
+      "textDe": "Meine Postleitzahl ist null, eins, zwei, fünf, sieben.",
+      "textPl": "Mój kod pocztowy to 01257.",
+      "answers": [
+        "01257",
+        "0 1 2 5 7"
+      ]
+    },
+    {
+      "id": "zapytaj-kolege",
+      "type": "translation",
+      "promptPl": "Zapytaj kolegę po niemiecku „Gdzie mieszkasz?”.",
+      "answersDe": [
+        "Wo wohnst du?",
+        "Wo lebst du?"
+      ]
+    },
+    {
+      "id": "w-recepcji",
+      "type": "translation",
+      "promptPl": "W recepcji słyszysz „Wie ist Ihre Adresse?”. Podaj sam adres w jednym wierszu, numer domu i kod zapisz cyframi. Miasto — Berlin. Numer domu — 7. Kod pocztowy — 10115. Ulica — Rosenstraße.",
+      "answersDe": [
+        "Rosenstraße 7, 10115 Berlin",
+        "Rosenstraße 7 10115 Berlin"
+      ]
+    }
+  ]
+}
