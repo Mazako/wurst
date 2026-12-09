@@ -1,0 +1,463 @@
+{
+  "version": 1,
+  "id": "wypelniam-formularz",
+  "title": "Wypełniam formularz",
+  "objectivePl": "Odczytuję i uzupełniam pola z imieniem, nazwiskiem, datą urodzenia i miejscowością zamieszkania. Podaję wiek i mówię, że mam dokument tożsamości.",
+  "slides": [
+    {
+      "id": "pola-formularza",
+      "type": "note",
+      "title": "Jak odczytać pola formularza?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Każde pole formularza ma etykietę. Etykieta mówi, jaką informację wpisać."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pole",
+            "Co wpisać",
+            "Przykład"
+          ],
+          "rows": [
+            [
+              "Vorname",
+              "imię",
+              "Anna"
+            ],
+            [
+              "Nachname",
+              "nazwisko",
+              "Roth"
+            ],
+            [
+              "Geburtsdatum",
+              "data urodzenia",
+              "03.05.2006"
+            ],
+            [
+              "Wohnort",
+              "miejscowość zamieszkania",
+              "Berlin"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W zapisie 03.05.2006 pierwsza liczba to dzień, druga to miesiąc, a ostatnia to rok. To 3 maja 2006."
+        },
+        {
+          "type": "text",
+          "text": "W polu Wohnort wpisz miejscowość, w której mieszkasz, np. Berlin."
+        }
+      ]
+    },
+    {
+      "id": "formularz",
+      "type": "flashcard",
+      "front": {
+        "pl": "formularz",
+        "image": {
+          "path": "media/formularz.png",
+          "altPl": "Kartka z polami do uzupełnienia i długopis."
+        }
+      },
+      "back": {
+        "de": "das Formular",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Das ist das Formular.",
+          "pl": "To jest formularz."
+        },
+        "forms": {
+          "plural": "die Formulare"
+        }
+      }
+    },
+    {
+      "id": "imie",
+      "type": "flashcard",
+      "front": {
+        "pl": "imię",
+        "image": {
+          "path": "media/imie.png",
+          "altPl": "Wizytówka z imieniem Anna."
+        }
+      },
+      "back": {
+        "de": "der Vorname",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Vorname: Anna",
+          "pl": "Imię: Anna"
+        },
+        "forms": {
+          "plural": "die Vornamen"
+        }
+      }
+    },
+    {
+      "id": "data-urodzenia",
+      "type": "flashcard",
+      "front": {
+        "pl": "data urodzenia",
+        "image": {
+          "path": "media/data-urodzenia.png",
+          "altPl": "Niemowlę obok karty z datą 03.05.2006."
+        }
+      },
+      "back": {
+        "de": "das Geburtsdatum",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Geburtsdatum: 03.05.2006",
+          "pl": "Data urodzenia: 3 maja 2006"
+        },
+        "forms": {
+          "plural": "die Geburtsdaten"
+        }
+      }
+    },
+    {
+      "id": "miejscowosc",
+      "type": "flashcard",
+      "front": {
+        "pl": "miejscowość zamieszkania",
+        "image": {
+          "path": "media/miejscowosc.png",
+          "altPl": "Pinezka umieszczona nad domem na mapie miasta."
+        }
+      },
+      "back": {
+        "de": "der Wohnort",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Wohnort: Berlin",
+          "pl": "Miejscowość zamieszkania: Berlin"
+        },
+        "forms": {
+          "plural": "die Wohnorte"
+        }
+      }
+    },
+    {
+      "id": "odczytaj-formularz",
+      "type": "translation",
+      "promptPl": "Vorname: Lena\nNachname: Weber\nGeburtsdatum: 12.06.2002\nWohnort: Bonn\n\nWpisz miejscowość zamieszkania tej osoby.",
+      "answersDe": [
+        "Bonn"
+      ],
+      "explanationPl": "Szukaj wiersza Wohnort."
+    },
+    {
+      "id": "zasada-wiek",
+      "type": "note",
+      "title": "Zasada · Jak powiedzieć, ile masz lat?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Po niemiecku wiek podajesz z czasownikiem sein („być”). Kiedy mówisz o sobie, zacznij od Ich bin, potem podaj liczbę i dodaj Jahre alt. W tym zwrocie Jahre znaczy „lat”, a alt służy do określenia wieku."
+        },
+        {
+          "type": "text",
+          "text": "Ich bin zwanzig Jahre alt. — Mam dwadzieścia lat."
+        },
+        {
+          "type": "text",
+          "text": "Gdy zwracasz się do kogoś na pan lub pani, możesz zapytać Wie alt sind Sie? — Ile ma pan/pani lat?"
+        }
+      ]
+    },
+    {
+      "id": "rok",
+      "type": "flashcard",
+      "front": {
+        "pl": "rok",
+        "image": {
+          "path": "media/rok.png",
+          "altPl": "Kalendarz z dwunastoma kartami ułożonymi wokół okręgu."
+        }
+      },
+      "back": {
+        "de": "das Jahr",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ich bin zwanzig Jahre alt.",
+          "pl": "Mam dwadzieścia lat."
+        },
+        "forms": {
+          "plural": "die Jahre"
+        }
+      }
+    },
+    {
+      "id": "alt",
+      "type": "flashcard",
+      "front": {
+        "pl": "stary (przy podawaniu wieku)",
+        "image": {
+          "path": "media/alt.png",
+          "altPl": "Dwie sylwetki w różnym wieku i tort."
+        }
+      },
+      "back": {
+        "de": "alt",
+        "partOfSpeech": "adjective",
+        "example": {
+          "de": "Wie alt sind Sie?",
+          "pl": "Ile ma pan/pani lat?"
+        },
+        "forms": {
+          "degrees": {
+            "comparative": "älter",
+            "superlative": "am ältesten"
+          }
+        }
+      }
+    },
+    {
+      "id": "dwadziescia",
+      "type": "flashcard",
+      "front": {
+        "pl": "dwadzieścia",
+        "image": {
+          "path": "media/dwadziescia.png",
+          "altPl": "Liczba 20."
+        }
+      },
+      "back": {
+        "de": "zwanzig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Ich bin zwanzig Jahre alt.",
+          "pl": "Mam dwadzieścia lat."
+        }
+      }
+    },
+    {
+      "id": "trzydziesci",
+      "type": "flashcard",
+      "front": {
+        "pl": "trzydzieści",
+        "image": {
+          "path": "media/trzydziesci.png",
+          "altPl": "Liczba 30."
+        }
+      },
+      "back": {
+        "de": "dreißig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Ich bin dreißig.",
+          "pl": "Mam trzydzieści lat."
+        }
+      }
+    },
+    {
+      "id": "pytanie-o-wiek",
+      "type": "flashcard",
+      "front": {
+        "pl": "Ile ma pan/pani lat?",
+        "image": {
+          "path": "media/pytanie-o-wiek.png",
+          "altPl": "Dwie osoby rozmawiają przy biurku, a nad nimi jest dymek z tortem."
+        }
+      },
+      "back": {
+        "de": "Wie alt sind Sie?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie alt sind Sie? — Ich bin zwanzig Jahre alt.",
+          "pl": "Ile ma pan/pani lat? — Mam dwadzieścia lat."
+        }
+      }
+    },
+    {
+      "id": "wiek-ze-sluchu",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Ile lat ma rozmówca? Wpisz usłyszany wiek cyframi.",
+      "textDe": "Ich bin dreißig Jahre alt.",
+      "textPl": "Mam trzydzieści lat.",
+      "answers": [
+        "30"
+      ],
+      "explanationPl": "Wsłuchaj się w liczbę między Ich bin a Jahre alt."
+    },
+    {
+      "id": "powiedz-wiek",
+      "type": "pronunciation",
+      "targetDe": "Ich bin zwanzig Jahre alt.",
+      "acceptedTranscripts": [
+        "Ich bin 20 Jahre alt."
+      ]
+    },
+    {
+      "id": "podaj-wiek",
+      "type": "translation",
+      "promptPl": "Przetłumacz „Mam trzydzieści lat”. Użyj Jahre alt i zapisz liczbę słownie.",
+      "answersDe": [
+        "Ich bin dreißig Jahre alt."
+      ],
+      "explanationPl": "Przypomnij sobie, jak zaczynasz zdanie, gdy podajesz wiek."
+    },
+    {
+      "id": "zasada-posiadanie",
+      "type": "note",
+      "title": "Zasada · Jak powiedzieć, co masz?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gdy mówisz, że coś masz, zacznij od Ich habe („Mam”). Habe to forma czasownika haben („mieć”), której używasz z ich."
+        },
+        {
+          "type": "text",
+          "text": "Ich habe einen Ausweis. — Mam dokument tożsamości."
+        },
+        {
+          "type": "text",
+          "text": "Der Ausweis to rzeczownik rodzaju męskiego. W zdaniu Ich habe einen Ausweis dokument odpowiada na pytanie „Co mam?”. Rzeczownik jest tu w bierniku. Przy rzeczowniku rodzaju męskiego rodzajnik nieokreślony ein przyjmuje w bierniku formę einen."
+        },
+        {
+          "type": "text",
+          "text": "Gdy pytasz na pan lub pani, czy ktoś coś ma, zacznij od Haben Sie."
+        },
+        {
+          "type": "text",
+          "text": "Haben Sie einen Ausweis? — Czy ma pan/pani dokument tożsamości?"
+        }
+      ]
+    },
+    {
+      "id": "miec",
+      "type": "flashcard",
+      "front": {
+        "pl": "mieć",
+        "image": {
+          "path": "media/miec.png",
+          "altPl": "Osoba trzyma w dłoni kartę."
+        }
+      },
+      "back": {
+        "de": "haben",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Ich habe Ihre Telefonnummer.",
+          "pl": "Mam pana/pani numer telefonu."
+        },
+        "forms": {
+          "exampleForm": "ich habe"
+        }
+      }
+    },
+    {
+      "id": "dokument",
+      "type": "flashcard",
+      "front": {
+        "pl": "dokument tożsamości",
+        "image": {
+          "path": "media/dokument.png",
+          "altPl": "Karta z portretem i liniami bez napisów."
+        }
+      },
+      "back": {
+        "de": "der Ausweis",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Das ist der Ausweis.",
+          "pl": "To jest dokument tożsamości."
+        },
+        "forms": {
+          "plural": "die Ausweise"
+        }
+      }
+    },
+    {
+      "id": "pytanie-o-dokument",
+      "type": "flashcard",
+      "front": {
+        "pl": "Czy ma pan/pani dokument tożsamości?",
+        "image": {
+          "path": "media/pytanie-o-dokument.png",
+          "altPl": "Osoba przy biurku wskazuje kartę z portretem."
+        }
+      },
+      "back": {
+        "de": "Haben Sie einen Ausweis?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Haben Sie einen Ausweis? — Ja, ich habe einen Ausweis.",
+          "pl": "Czy ma pan/pani dokument tożsamości? — Tak, mam dokument tożsamości."
+        }
+      }
+    },
+    {
+      "id": "pytanie-ze-sluchu",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Posłuchaj osoby przy rejestracji. O co pyta?",
+      "textDe": "Guten Tag! Haben Sie einen Ausweis?",
+      "textPl": "Dzień dobry! Czy ma pan/pani dokument tożsamości?",
+      "choices": [
+        {
+          "id": "wiek",
+          "text": "Ile ma pan/pani lat?",
+          "textDe": "Wie alt sind Sie?"
+        },
+        {
+          "id": "dokument",
+          "text": "Czy ma pan/pani dokument tożsamości?",
+          "textDe": "Haben Sie einen Ausweis?"
+        }
+      ],
+      "correctChoiceId": "dokument",
+      "explanationPl": "Posłuchaj pytania po powitaniu."
+    },
+    {
+      "id": "podaj-dokument",
+      "type": "translation",
+      "promptPl": "Przetłumacz „Mam dokument tożsamości”. Użyj słowa Ausweis.",
+      "answersDe": [
+        "Ich habe einen Ausweis."
+      ],
+      "explanationPl": "Po Ich habe zwróć uwagę na formę męskiego rodzajnika w bierniku."
+    },
+    {
+      "id": "wpisz-imie",
+      "type": "translation",
+      "promptPl": "Marta Klein urodziła się 5 marca 2001 roku i mieszka w Hamburgu.\n\nUzupełnij pole Vorname.",
+      "answersDe": [
+        "Marta"
+      ]
+    },
+    {
+      "id": "wpisz-nazwisko",
+      "type": "translation",
+      "promptPl": "Marta Klein urodziła się 5 marca 2001 roku i mieszka w Hamburgu.\n\nUzupełnij pole Nachname.",
+      "answersDe": [
+        "Klein"
+      ]
+    },
+    {
+      "id": "wpisz-date",
+      "type": "translation",
+      "promptPl": "Marta Klein urodziła się 5 marca 2001 roku i mieszka w Hamburgu.\n\nUzupełnij pole Geburtsdatum.",
+      "answersDe": [
+        "05.03.2001",
+        "5.03.2001",
+        "05.3.2001",
+        "5.3.2001"
+      ],
+      "explanationPl": "Użyj cyfr i kropek. Zacznij od dnia, potem podaj miesiąc i rok."
+    },
+    {
+      "id": "wpisz-miejscowosc",
+      "type": "translation",
+      "promptPl": "Marta Klein urodziła się 5 marca 2001 roku i mieszka w Hamburgu.\n\nUzupełnij pole Wohnort.",
+      "answersDe": [
+        "Hamburg"
+      ]
+    }
+  ]
+}

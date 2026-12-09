@@ -6,7 +6,7 @@ Terminalowy kurs niemieckiego A1 z polskimi objaśnieniami. Pierwsza lekcja rozg
 
 ## Pierwsza lekcja · W bistro
 
-Wybierz w menu [lekcję „W bistro · pierwsze zamówienie”](lessons/01-pierwsze-rozmowy/01-w-bistro/lesson.json).
+W menu wybierz **A1 → Pierwsze rozmowy → W bistro · pierwsze zamówienie**. Klawisze `↑` i `↓` zmieniają wybór, `→` lub `Enter` otwiera pozycję, a `←` lub `Esc` wraca o jeden poziom. Skrót `f` otwiera fiszki z podświetlonej lekcji. [Plik pierwszej lekcji](lessons/A1/01-pierwsze-rozmowy/01-w-bistro/lesson.json)
 
 1. Przeczytaj, jak się przywitać i poprosić o zupę.
 
@@ -55,7 +55,7 @@ Przy pierwszym uruchomieniu przygotuj środowisko i modele głosowe.
 ./run.sh
 ```
 
-Przy kolejnych uruchomieniach wystarczy `./run.sh`. Menu wczytuje lekcje z `lessons/*/*/lesson.json`. Stan materiałów znajdziesz w [rejestrze lekcji](docs/lesson-progress.md). Postęp ucznia zapisuje się lokalnie w `.wurst/data.json`.
+Przy kolejnych uruchomieniach wystarczy `./run.sh`. Menu wczytuje lekcje z `lessons/<poziom>/<moduł>/<lekcja>/lesson.json`. Stan materiałów znajdziesz w [rejestrze lekcji](docs/lesson-progress.md). Postęp ucznia zapisuje się lokalnie w `.wurst/data.json`.
 
 Konfiguracja pobiera kilka GB wag i generuje próbki głosów w `.wurst/`. Po przygotowaniu modeli synteza i rozpoznawanie działają lokalnie. Przy pierwszym nagraniu macOS może poprosić o dostęp do mikrofonu dla terminala.
 

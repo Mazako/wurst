@@ -24,6 +24,6 @@ Zaplanuj obszerny zestaw fiszek. Zbierz niemieckie słownictwo z całej lekcji, 
 
 ## Zapis
 
-Po akceptacji zapisz `lesson.json` i jego obrazy w `lessons/<moduł>/<lekcja>/`, zgodnie z numeracją i układem z dokumentacji. Zachowaj stabilny identyfikator istniejącej lekcji przy aktualizacji. Upewnij się, że po przeniesieniu JSON się parsuje, a ścieżki względne prowadzą do obrazów. Dodaj albo zaktualizuj wpis w `docs/lesson-progress.md` dopiero po skutecznym zapisie. Raportuj użytkownikowi ścieżkę do gotowej lekcji.
+Po akceptacji zapisz `lesson.json` i jego obrazy w `lessons/<poziom>/<moduł>/<lekcja>/`, zgodnie z numeracją i układem z dokumentacji. Zachowaj stabilny identyfikator istniejącej lekcji przy aktualizacji. Upewnij się, że po przeniesieniu JSON się parsuje, a ścieżki względne prowadzą do obrazów. Dodaj albo zaktualizuj wpis w `docs/lesson-progress.md` dopiero po skutecznym zapisie. Raportuj użytkownikowi ścieżkę do gotowej lekcji.
 
 Zweryfikuj roboczy katalog lekcji oraz miejsce docelowe przez `wurst.lessons.discover_lessons`. Sprawdź, czy wynik zawiera oczekiwaną lekcję i pustą listę błędów.

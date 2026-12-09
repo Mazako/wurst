@@ -91,7 +91,7 @@ Obraz to obiekt z polem `path`, zawierającym ścieżkę względną wobec pliku 
 
 ## Przykłady
 
-[Kompletna lekcja „W bistro” z ilustracją](../lessons/01-pierwsze-rozmowy/01-w-bistro/lesson.json) pokazuje wszystkie pięć typów slajdów. Poniższe dwa slajdy uzupełniają przykład o pozostałe tryby słuchania.
+[Kompletna lekcja „W bistro” z ilustracją](../lessons/A1/01-pierwsze-rozmowy/01-w-bistro/lesson.json) pokazuje wszystkie pięć typów slajdów. Poniższe dwa slajdy uzupełniają przykład o pozostałe tryby słuchania.
 
 ```json
 [

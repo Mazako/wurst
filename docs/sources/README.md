@@ -18,7 +18,7 @@ Zsuzsanna Abrams (główna autorka) i współautorzy, red. Karen Kelton, *Deutsc
 
 Dobór materiału do kursu A1 jest autorski. Z rozdziałów o podróżach i zdrowiu wybieramy krótkie sytuacje użytkowe. Rozbudowane dyskusje o polityce, historii i hipotetycznej przyszłości odkładamy na dalsze poziomy.
 
-Źródło i licencję każdej ilustracji zapisuj w polu `credit` przy fiszce. Przykład zawiera [lekcja w bistro](../../lessons/01-pierwsze-rozmowy/01-w-bistro/lesson.json).
+Źródło i licencję każdej ilustracji zapisuj w polu `credit` przy fiszce. Przykład zawiera [lekcja w bistro](../../lessons/A1/01-pierwsze-rozmowy/01-w-bistro/lesson.json).
 
 ## Archiwum materiałów francuskich
 

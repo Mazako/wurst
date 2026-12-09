@@ -16,11 +16,11 @@ Wurst to aplikacja terminalowa w Pythonie do nauki niemieckiego od zera do A1. U
 4. **Niezależne review gotowej lekcji.** Drugi recenzent w osobnym kontekście dostaje plan, JSON, format i źródła. Sprawdza niemiecki, naturalność przykładów, poprawne warianty odpowiedzi, zgodność z poziomem oraz to, czy słuchanie nie zdradza wcześniej treści zadania. Codex sprawdza też strukturę danych i dostępność zasobów, poprawia wykryte problemy i pokazuje użytkownikowi gotową lekcję do akceptacji.
 5. **Zapis po akceptacji.** Codex zapisuje zaakceptowany JSON wraz z obrazami w katalogu danej lekcji. Po zmianach merytorycznych skontrolowanych w review użytkownik akceptuje aktualną wersję przed zapisem.
 
-Proponowany układ to `lessons/01-pierwsze-rozmowy/01-w-bistro/lesson.json`, z obrazami w `media/` obok pliku lekcji. Numery katalogów ustalają kolejność menu, a stałe `id` z JSON-a identyfikują lekcję w postępach.
+Układ katalogów to `lessons/<poziom>/<moduł>/<lekcja>/lesson.json`, np. `lessons/A1/01-pierwsze-rozmowy/01-w-bistro/lesson.json`. Obrazy w `media/` są obok pliku lekcji. Numery katalogów ustalają kolejność modułów i lekcji, a stałe `id` z JSON-a identyfikują lekcję w postępach. Lekcje ze starszego układu bez katalogu poziomu są wczytywane jako A1.
 
 ## Aplikacja i nawigacja
 
-- **Menu główne.** Po uruchomieniu Wurst pokazuje moduły i listę lekcji w kolejności kursu. Strzałki góra/dół wybierają lekcję, a Enter ją otwiera. Przy ukończonych lekcjach widać oznaczenie. Do każdej lekcji można wrócić.
+- **Menu główne.** Wurst pokazuje dostępne poziomy, tryby fiszek i narzędzia freestyle. Po wyborze poziomu wyświetla jego moduły, a po wyborze modułu jego lekcje. Klawisze ↑ i ↓ zmieniają wybór, → lub Enter otwiera pozycję, a ← lub Esc wraca do poprzedniego widoku. Ukończone lekcje mają oznaczenie ✓. Klawisz R odświeża lekcje z dysku.
 - **Lekcja.** Aplikacja waliduje JSON i wczytuje slajdy w kolejności z tablicy `slides`. Pokazuje numer slajdu, tytuł lekcji i dostępne akcje. Można wrócić do wcześniejszego slajdu albo wyjść do menu. Naprzód można przejść po przeczytaniu notatki, obejrzeniu obu stron fiszki lub zaliczeniu ćwiczenia.
 - **Błędy danych.** Komunikat wskazuje nazwę pliku i problem. Wadliwa lekcja nie blokuje otwierania pozostałych.
 

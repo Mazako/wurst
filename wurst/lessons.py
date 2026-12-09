@@ -195,11 +195,11 @@ class Lesson(Content):
 class CourseEntry:
     path: Path
     lesson: Lesson
+    level: str = "A1"
 
     @property
-    def module(self) -> str:
-        number, _, name = self.path.parent.parent.name.partition("-")
-        return f"{number.lstrip('0') or number} · {name.replace('-', ' ').capitalize()}" if name else number
+    def folders(self) -> tuple[str, str]:
+        return self.level, self.path.parent.parent.name
 
     def image_path(self, image: Image) -> Path:
         relative_path = Path(image.path)
@@ -217,18 +217,24 @@ def order_key(path: Path) -> tuple[int, str]:
     return (int(prefix) if prefix.isascii() and prefix.isdecimal() else 9999, path.name)
 
 
+def module_title(directory_name: str) -> str:
+    number, _, name = directory_name.partition("-")
+    if not number.isdecimal() or not name:
+        return directory_name.replace("-", " ").capitalize()
+    return f"{int(number)} · {name.replace('-', ' ').capitalize()}"
+
+
 def discover_lessons(directory: Path) -> tuple[list[CourseEntry], list[str]]:
-    paths = sorted(
-        directory.glob("*/*/lesson.json"),
-        key=lambda path: (order_key(path.parent.parent), order_key(path.parent)),
-    )
+    paths = [(path.parent.parent.parent.name, path) for path in directory.glob("*/*/*/lesson.json")]
+    paths.extend(("A1", path) for path in directory.glob("*/*/lesson.json"))
+    paths.sort(key=lambda item: (item[0], order_key(item[1].parent.parent), order_key(item[1].parent)))
     entries: dict[str, CourseEntry] = {}
     errors = []
-    for path in paths:
+    for level, path in paths:
         relative = path.relative_to(directory)
         try:
             lesson = Lesson.model_validate_json(path.read_bytes())
-            entry = CourseEntry(path, lesson)
+            entry = CourseEntry(path, lesson, level)
             for slide in lesson.slides:
                 if isinstance(slide, Flashcard):
                     entry.image_path(slide.front.image)

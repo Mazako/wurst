@@ -49,10 +49,8 @@ LessonItem {
     padding: 1 2;
 }
 
-.module-label {
-    color: #f4c987;
-    text-style: bold;
-    margin: 1 0 0 0;
+FolderItem {
+    padding: 0 2;
 }
 
 #empty {
@@ -127,7 +125,7 @@ Footer {
     margin-top: 1;
 }
 
-#lessons > LessonItem.-highlight {
+#lessons > LessonItem.-highlight, #lessons > FolderItem.-highlight {
     background: #344959;
     color: #fff1cf;
     border-left: thick #f4c987;

@@ -56,8 +56,8 @@ class FakeAudio:
         return next(self.results)
 
 
-def create_lesson(root):
-    directory = root / "lessons/01-wymowa/01-proba"
+def create_lesson(root, *, course_path="A1/01-wymowa"):
+    directory = root / "lessons" / course_path / "01-proba"
     directory.mkdir(parents=True)
     Image.new("RGB", (32, 24)).save(directory / "cup.png")
     document = {
@@ -108,13 +108,36 @@ def create_lesson(root):
 
 
 class CourseTests(unittest.IsolatedAsyncioTestCase):
+    async def test_menu_filters_levels_and_modules_and_restores_selection(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            create_lesson(root)
+            for course_path, lesson_id in [("A1/02-rozmowy", "rozmowa"), ("A2/01-wymowa", "powtorka")]:
+                path, document = create_lesson(root, course_path=course_path)
+                document["slides"] = document["slides"][:1]
+                path.write_text(json.dumps(document | {"id": lesson_id}), encoding="utf-8")
+
+            async with Wurst(root, kitty=False).run_test() as pilot:
+                await pilot.press("left", "down", "right", "right")
+                self.assertEqual(pilot.app.screen.query_one(LessonItem).entry.lesson.id, "powtorka")
+
+                await pilot.press("left", "left", "up", "right", "down", "right")
+                self.assertEqual(pilot.app.screen.query_one(LessonItem).entry.lesson.id, "rozmowa")
+
+                await pilot.press("left", "right")
+                self.assertEqual(pilot.app.screen.query_one(LessonItem).entry.lesson.id, "rozmowa")
+                await pilot.press("right")
+                screen = pilot.app.screen
+                assert isinstance(screen, LessonScreen)
+                self.assertEqual(screen.entry.lesson.id, "rozmowa")
+
     async def test_long_recognitions_scroll_without_hiding_navigation(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
             create_lesson(root)
             audio = Mock(spec=Audio, wraps=FakeAudio())
             async with Wurst(root, audio=audio, kitty=False).run_test(size=(80, 24)) as pilot:
-                await pilot.press("enter")
+                await pilot.press("enter", "enter", "enter")
                 screen = pilot.app.screen
                 assert isinstance(screen, LessonScreen)
                 await screen.move_to(5)
@@ -146,13 +169,14 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
                 await self.run_lesson(root, audio, send_image)
             self.assertEqual(Progress(root / ".wurst" / "data.json").read(), {"proba"})
             async with Wurst(root, kitty=False).run_test() as pilot:
+                await pilot.press("enter", "enter")
                 item = pilot.app.screen.query_one(LessonItem)
                 self.assertIn("✓", str(item.title_label.render()))
 
     async def run_lesson(self, root, audio, send_image):
         app = Wurst(root, audio=Mock(spec=Audio, wraps=audio), kitty=True)
         async with app.run_test(size=(100, 40)) as pilot:
-            await pilot.press("enter")
+            await pilot.press("enter", "enter", "enter")
             screen = pilot.app.screen
             assert isinstance(screen, LessonScreen)
             await pilot.press("right")
@@ -241,6 +265,32 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(audio.ipa_calls, [False, True, True])
             self.assertIsInstance(pilot.app.screen.query_one("#lessons"), ListView)
 
+    async def test_refresh_reloads_lessons_and_flashcards_from_disk(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            path, document = create_lesson(root)
+            Progress(root / ".wurst" / "data.json").complete("proba")
+            app = Wurst(root, audio=Mock(spec=Audio, wraps=FakeAudio()), kitty=False)
+            async with app.run_test() as pilot:
+                await pilot.press("enter", "enter")
+                other = path.parent.with_name("00-nowa")
+                other.mkdir()
+                (other / "cup.png").write_bytes((path.parent / "cup.png").read_bytes())
+                (other / "lesson.json").write_text(json.dumps(document | {"id": "nowa", "title": "Nowa lekcja"}))
+                path.write_text(json.dumps(document | {"title": "Zmieniona lekcja"}))
+
+                await pilot.press("r")
+                menu = app.screen.query_one("#lessons", ListView)
+                items = list(menu.query(LessonItem))
+                self.assertEqual([item.entry.lesson.title for item in items], ["Nowa lekcja", "Zmieniona lekcja"])
+                self.assertIs(menu.highlighted_child, items[1])
+                self.assertIn("✓", str(items[1].title_label.render()))
+
+                await pilot.press("escape", "escape", "down", "enter")
+                screen = app.screen
+                assert isinstance(screen, LessonScreen)
+                self.assertEqual([entry.lesson.id for entry, _ in screen.session.slides], ["nowa", "proba"])
+
     async def test_flashcard_mode_uses_cards_from_each_lesson(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -253,7 +303,7 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
             audio = FakeAudio()
             app = Wurst(root, audio=Mock(spec=Audio, wraps=audio), kitty=False)
             async with app.run_test() as pilot:
-                await pilot.press("down", "down", "enter")
+                await pilot.press("down", "enter")
                 screen = pilot.app.screen
                 assert isinstance(screen, LessonScreen)
                 self.assertEqual(screen.session.title, "Tryb fiszek")
@@ -270,6 +320,38 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
                 self.assertIsInstance(pilot.app.screen.query_one("#lessons"), ListView)
                 self.assertFalse((root / ".wurst" / "data.json").exists())
 
+    async def test_lesson_flashcard_shortcut_reviews_only_highlighted_lesson(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            path, document = create_lesson(root)
+            other = path.parent.with_name("02-powtorka")
+            other.mkdir()
+            (other / "cup.png").write_bytes((path.parent / "cup.png").read_bytes())
+            (other / "lesson.json").write_text(json.dumps(document | {"id": "powtorka", "title": "Powtórka"}))
+            audio = FakeAudio()
+            app = Wurst(root, audio=Mock(spec=Audio, wraps=audio), kitty=False)
+            async with app.run_test() as pilot:
+                root_menu = app.screen.query_one("#lessons", ListView)
+                await pilot.press("down", "f")
+                self.assertIs(app.screen.query_one("#lessons", ListView), root_menu)
+
+                await pilot.press("up", "enter", "enter")
+                menu = app.screen.query_one("#lessons", ListView)
+                await pilot.press("down", "f")
+                screen = app.screen
+                assert isinstance(screen, LessonScreen)
+                self.assertEqual(screen.session.title, "Powtórka")
+                self.assertEqual([(entry.lesson.id, card.id) for entry, card in screen.session.slides], [
+                    ("powtorka", "card"),
+                ])
+                await pilot.press("enter")
+                await pilot.click("#listen")
+                await screen.workers.wait_for_complete()
+                self.assertEqual(len(audio.played), 1)
+                await pilot.press("right")
+                self.assertIs(app.screen.query_one("#lessons", ListView), menu)
+                self.assertFalse((root / ".wurst" / "data.json").exists())
+
     async def test_flashcard_game_retries_and_counts_only_mastered_cards(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -283,7 +365,7 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
             (other / "lesson.json").write_text(json.dumps(document | {"id": "herbata", "slides": [card]}))
             async with Wurst(root, kitty=False).run_test() as pilot:
                 with patch("wurst.screens.flashcard_game.shuffle", side_effect=list.reverse) as shuffle_deck:
-                    await pilot.press("down", "down", "down", "enter")
+                    await pilot.press("down", "down", "enter")
                     shuffle_deck.assert_called_once()
                 screen = pilot.app.screen
                 for prompt, progress, answer, incorrect in [
@@ -319,7 +401,7 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
     def test_invalid_lesson_does_not_hide_the_valid_one(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
-            path, document = create_lesson(root)
+            path, document = create_lesson(root, course_path="01-wymowa")
             bad = path.parent.with_name("02-bledna") / "lesson.json"
             bad.parent.mkdir()
             document["slides"] = [document["slides"][3] | {"correctChoiceId": "brak"}]
@@ -327,6 +409,7 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
             with self.assertLogs("wurst.lessons", level="ERROR") as logs:
                 entries, errors = discover_lessons(root / "lessons")
             self.assertEqual([entry.lesson.id for entry in entries], ["proba"])
+            self.assertEqual(entries[0].level, "A1")
             self.assertIn("Niepoprawna lekcja", errors[0])
             self.assertIn("correctChoiceId must refer to one of the choices.", logs.output[0])
 
