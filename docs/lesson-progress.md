@@ -1,6 +1,6 @@
 # Rejestr lekcji Wurst
 
-Zapisano 8 z 36 lekcji ujętych w [planie A1](syllabus.md). Rejestr opisuje materiały dostępne w repozytorium. Indywidualny postęp ucznia zapisuje aplikacja w `.wurst/data.json`.
+Zapisano 9 z 36 lekcji ujętych w [planie A1](syllabus.md). Rejestr opisuje materiały dostępne w repozytorium. Indywidualny postęp ucznia zapisuje aplikacja w `.wurst/data.json`.
 
 | Numer | Moduł | Lekcja | Stałe ID |
 | --- | --- | --- | --- |
@@ -12,5 +12,6 @@ Zapisano 8 z 36 lekcji ujętych w [planie A1](syllabus.md). Rejestr opisuje mate
 | 2.2 | Dane i kontakty | [Podaję numer telefonu](../lessons/A1/02-dane-i-kontakty/02-podaje-numer-telefonu/lesson.json) | `podaje-numer-telefonu` |
 | 2.3 | Dane i kontakty | [Gdzie mieszkasz?](../lessons/A1/02-dane-i-kontakty/03-gdzie-mieszkasz/lesson.json) | `gdzie-mieszkasz` |
 | 2.4 | Dane i kontakty | [Wypełniam formularz](../lessons/A1/02-dane-i-kontakty/04-wypelniam-formularz/lesson.json) | `wypelniam-formularz` |
+| 3.1 | Jedzenie i zakupy | [Czytam kartę dań](../lessons/A1/03-jedzenie-i-zakupy/01-czytam-karte-dan/lesson.json) | `czytam-karte-dan` |
 
 Po zapisaniu lekcji sprawdź ją w katalogu docelowym, dodaj jej numer i ścieżkę do tabeli oraz zaktualizuj licznik.

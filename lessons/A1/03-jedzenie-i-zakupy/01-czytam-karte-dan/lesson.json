@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "id": "czytam-karte-dan",
+  "title": "Czytam kartę dań",
+  "objectivePl": "Odczytuję z menu nazwę i cenę dania dnia, rozpoznaję potrawę i pełną kwotę ze słuchu oraz podaję poznane nazwy z rodzajnikiem i formą liczby mnogiej.",
+  "slides": [
+    {
+      "id": "rodzajnik-i-liczba-mnoga",
+      "type": "note",
+      "title": "Rodzajnik i liczba mnoga",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Na fiszce ucz się niemieckiego rzeczownika razem z rodzajnikiem określonym der, die albo das. Obok zapisz liczbę mnogą. W podstawowej formie, czyli w mianowniku, rodzajnik określony liczby mnogiej to die, także wtedy, gdy w liczbie pojedynczej widzisz der lub das."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Liczba pojedyncza",
+            "Liczba mnoga"
+          ],
+          "rows": [
+            [
+              "die Suppe — zupa",
+              "die Suppen — zupy"
+            ],
+            [
+              "die Bratwurst — kiełbasa do smażenia",
+              "die Bratwürste — kiełbasy do smażenia"
+            ],
+            [
+              "das Schnitzel — sznycel",
+              "die Schnitzel — sznycle"
+            ],
+            [
+              "der Apfelkuchen — ciasto jabłkowe",
+              "die Apfelkuchen — ciasta jabłkowe"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Porównaj Suppe → Suppen, Bratwurst → Bratwürste i Schnitzel → Schnitzel. Rzeczownik może dostać końcówkę, zmienić samogłoskę albo zachować tę samą postać. Dlatego warto uczyć się obu form razem."
+        },
+        {
+          "type": "text",
+          "text": "W karcie dań często zobaczysz samą nazwę potrawy. Schnitzel w menu oznacza „sznycel”. Na fiszce zapiszesz das Schnitzel."
+        }
+      ]
+    },
+    {
+      "id": "speisekarte",
+      "type": "flashcard",
+      "front": {
+        "pl": "karta dań, menu",
+        "image": {
+          "path": "media/speisekarte.jpg",
+          "altPl": "Otwarta karta dań na stoliku"
+        }
+      },
+      "back": {
+        "de": "die Speisekarte",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Die Speisekarte, bitte.",
+          "pl": "Poproszę kartę dań."
+        },
+        "forms": {
+          "plural": "die Speisekarten"
+        }
+      }
+    },
+    {
+      "id": "tagesgericht",
+      "type": "flashcard",
+      "front": {
+        "pl": "danie dnia",
+        "image": {
+          "path": "media/tagesgericht.jpg",
+          "altPl": "Tablica z rysunkiem dania na sztaludze"
+        }
+      },
+      "back": {
+        "de": "das Tagesgericht",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Das Tagesgericht kostet sechs Euro.",
+          "pl": "Danie dnia kosztuje sześć euro."
+        },
+        "forms": {
+          "plural": "die Tagesgerichte"
+        }
+      }
+    },
+    {
+      "id": "preis",
+      "type": "flashcard",
+      "front": {
+        "pl": "cena",
+        "image": {
+          "path": "media/preis.jpg",
+          "altPl": "Cenówka obok talerza"
+        }
+      },
+      "back": {
+        "de": "der Preis",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Der Preis ist fünf Euro.",
+          "pl": "Cena to pięć euro."
+        },
+        "forms": {
+          "plural": "die Preise"
+        }
+      }
+    },
+    {
+      "id": "euro",
+      "type": "flashcard",
+      "front": {
+        "pl": "euro",
+        "image": {
+          "path": "media/euro.jpg",
+          "altPl": "Monety euro"
+        }
+      },
+      "back": {
+        "de": "der Euro",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Drei Euro, bitte.",
+          "pl": "Trzy euro, proszę."
+        }
+      }
+    },
+    {
+      "id": "kosten",
+      "type": "flashcard",
+      "front": {
+        "pl": "kosztować",
+        "image": {
+          "path": "media/kosten.jpg",
+          "altPl": "Obsługa wskazuje klientowi tabliczkę z ceną przy ladzie"
+        }
+      },
+      "back": {
+        "de": "kosten",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Die Suppe kostet vier Euro.",
+          "pl": "Zupa kosztuje cztery euro."
+        },
+        "forms": {
+          "exampleForm": "kostet"
+        }
+      }
+    },
+    {
+      "id": "bratwurst",
+      "type": "flashcard",
+      "front": {
+        "pl": "kiełbasa do smażenia lub grillowania",
+        "image": {
+          "path": "media/bratwurst.jpg",
+          "altPl": "Grillowana kiełbasa na talerzu"
+        }
+      },
+      "back": {
+        "de": "die Bratwurst",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Eine Bratwurst, bitte.",
+          "pl": "Poproszę kiełbasę."
+        },
+        "forms": {
+          "plural": "die Bratwürste"
+        }
+      }
+    },
+    {
+      "id": "schnitzel",
+      "type": "flashcard",
+      "front": {
+        "pl": "sznycel",
+        "image": {
+          "path": "media/schnitzel.jpg",
+          "altPl": "Panierowany sznycel z cząstką cytryny"
+        }
+      },
+      "back": {
+        "de": "das Schnitzel",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Das Schnitzel kostet neun Euro.",
+          "pl": "Sznycel kosztuje dziewięć euro."
+        },
+        "forms": {
+          "plural": "die Schnitzel"
+        }
+      }
+    },
+    {
+      "id": "apfelkuchen",
+      "type": "flashcard",
+      "front": {
+        "pl": "ciasto jabłkowe",
+        "image": {
+          "path": "media/apfelkuchen.jpg",
+          "altPl": "Kawałek ciasta z jabłkami"
+        }
+      },
+      "back": {
+        "de": "der Apfelkuchen",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Apfelkuchen, bitte.",
+          "pl": "Poproszę ciasto jabłkowe."
+        },
+        "forms": {
+          "plural": "die Apfelkuchen"
+        }
+      }
+    },
+    {
+      "id": "danie-dnia-i-cena",
+      "type": "note",
+      "title": "Jak odczytać danie dnia i cenę",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Szukaj w menu słowa Tagesgericht, czyli „danie dnia”. Obok znajdziesz nazwę potrawy i jej cenę."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "W karcie",
+            "Cena"
+          ],
+          "rows": [
+            [
+              "Tagesgericht: Suppe",
+              "4,00 €"
+            ],
+            [
+              "Apfelkuchen",
+              "3,50 €"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Daniem dnia jest zupa. Das Tagesgericht kostet vier Euro. — Danie dnia kosztuje cztery euro. Przy podawaniu kwoty po liczbie mówimy Euro, na przykład vier Euro."
+        },
+        {
+          "type": "text",
+          "text": "W zapisie 3,50 € przed przecinkiem jest liczba euro, a po przecinku liczba centów. Ciasto jabłkowe kosztuje trzy euro i pięćdziesiąt centów."
+        }
+      ]
+    },
+    {
+      "id": "rozpoznaj-danie-dnia",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Posłuchaj, jak obsługa odczytuje kartę. Co jest daniem dnia?",
+      "textDe": "Tagesgericht: Bratwurst. Apfelkuchen, drei Euro.",
+      "textPl": "Danie dnia to kiełbasa. Ciasto jabłkowe kosztuje trzy euro.",
+      "choices": [
+        {
+          "id": "schnitzel",
+          "text": "Sznycel",
+          "textDe": "Schnitzel"
+        },
+        {
+          "id": "apfelkuchen",
+          "text": "Ciasto jabłkowe",
+          "textDe": "Apfelkuchen"
+        },
+        {
+          "id": "bratwurst",
+          "text": "Kiełbasa",
+          "textDe": "Bratwurst"
+        }
+      ],
+      "correctChoiceId": "bratwurst",
+      "explanationPl": "Zwróć uwagę na nazwę, która pada tuż po Tagesgericht."
+    },
+    {
+      "id": "uslysz-cene",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Ile kosztuje potrawa? Wpisz kwotę cyframi. Jednostkę możesz pominąć.",
+      "textDe": "Das Schnitzel kostet acht Euro.",
+      "textPl": "Sznycel kosztuje osiem euro.",
+      "answers": [
+        "8",
+        "8 €",
+        "8€",
+        "8 euro",
+        "8,00",
+        "8,00 €",
+        "8,00€",
+        "8,00 euro"
+      ],
+      "explanationPl": "Kwota pada po słowie kostet."
+    },
+    {
+      "id": "rodzajnik-schnitzel",
+      "type": "translation",
+      "promptPl": "Wpisz po niemiecku „sznycel” z rodzajnikiem określonym.",
+      "answersDe": [
+        "das Schnitzel"
+      ],
+      "explanationPl": "Podaj rodzajnik określony oraz nazwę potrawy, tak jak na fiszce."
+    },
+    {
+      "id": "liczba-mnoga-bratwurst",
+      "type": "translation",
+      "promptPl": "Podaj liczbę mnogą die Bratwurst z rodzajnikiem określonym.",
+      "answersDe": [
+        "die Bratwürste"
+      ],
+      "explanationPl": "W liczbie mnogiej u zmienia się w ü, a na końcu pojawia się -e."
+    },
+    {
+      "id": "odczytaj-danie-dnia",
+      "type": "translation",
+      "promptPl": "Przepisz niemiecką nazwę dania dnia tak, jak widnieje w karcie.\n\nSuppe · 4,50 €\nTagesgericht: Schnitzel · 8,30 €\nApfelkuchen · 3,50 €",
+      "answersDe": [
+        "Schnitzel"
+      ],
+      "explanationPl": "Wiersz z oznaczeniem Tagesgericht zawiera nazwę dania dnia."
+    },
+    {
+      "id": "odczytaj-cene-z-karty",
+      "type": "translation",
+      "promptPl": "Przepisz cenę dania dnia cyframi, bez symbolu €.\n\nSuppe · 4,50 €\nTagesgericht: Schnitzel · 8,30 €\nApfelkuchen · 3,50 €",
+      "answersDe": [
+        "8,30"
+      ],
+      "explanationPl": "Sprawdź kwotę w wierszu oznaczonym Tagesgericht. Zapisz też centy po przecinku."
+    }
+  ]
+}
