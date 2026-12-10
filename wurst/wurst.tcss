@@ -44,13 +44,9 @@ MenuScreen, LoadingScreen, LessonScreen, FreestyleScreen {
     border: round #f4c987;
 }
 
-LessonItem {
+LessonItem, FolderItem {
     height: auto;
     padding: 1 2;
-}
-
-FolderItem {
-    padding: 0 2;
 }
 
 #empty {

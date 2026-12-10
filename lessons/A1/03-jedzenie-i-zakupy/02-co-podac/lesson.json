@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "id": "co-podac",
+  "title": "Co podać?",
+  "objectivePl": "Rozumiem pytanie obsługi i krótkie zamówienie. Zamawiam danie i napój, używając ich möchte oraz odpowiednich rodzajników w bierniku.",
+  "slides": [
+    {
+      "id": "jak-zamowic",
+      "type": "note",
+      "title": "Jak uprzejmie zamówić",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W bistro możesz usłyszeć pytanie Was möchten Sie? — „Co podać?”. Sie to forma grzecznościowa, której obsługa używa, zwracając się do gościa."
+        },
+        {
+          "type": "text",
+          "text": "Zamówienie możesz zacząć od Ich möchte … — „Chciałbym…” lub „Chciałabym…”. Przy zamawianiu po polsku naturalnie mówimy „Poproszę…”. Na końcu możesz dodać bitte, czyli „proszę”."
+        },
+        {
+          "type": "text",
+          "text": "Ich möchte eine Suppe, bitte. — Poproszę zupę."
+        },
+        {
+          "type": "text",
+          "text": "Gdy zamawiasz dwie rzeczy, możesz połączyć ich nazwy słowem und, czyli „i”."
+        }
+      ]
+    },
+    {
+      "id": "biernik-po-ich-moechte",
+      "type": "note",
+      "title": "Biernik po ich möchte",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W zdaniu Ich möchte einen Salat — „Poproszę sałatkę” — einen Salat odpowiada na pytanie „Co chcę zamówić?”. Nazwa zamawianej rzeczy jest tu w bierniku."
+        },
+        {
+          "type": "text",
+          "text": "Z lekcji o formularzu znasz Ich habe einen Ausweis — „Mam dokument tożsamości”. Przy zamawianiu działa ta sama reguła. W liczbie pojedynczej, gdy używasz rodzajnika nieokreślonego, przy rzeczowniku rodzaju męskiego ein zmienia się w einen. Przy rodzaju żeńskim zostaje eine, a przy nijakim ein."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hasło na fiszce",
+            "W mianowniku",
+            "W zamówieniu"
+          ],
+          "rows": [
+            [
+              "der Salat — sałatka",
+              "ein Salat",
+              "einen Salat — sałatkę"
+            ],
+            [
+              "die Suppe — zupa",
+              "eine Suppe",
+              "eine Suppe — zupę"
+            ],
+            [
+              "das Schnitzel — sznycel",
+              "ein Schnitzel",
+              "ein Schnitzel — sznycel"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Porównaj Das ist ein Salat. — „To jest sałatka” oraz Ich möchte einen Salat. — „Poproszę sałatkę”. W obu zdaniach nazwa potrawy brzmi Salat. Zmienia się rodzajnik."
+        }
+      ]
+    },
+    {
+      "id": "moechte",
+      "type": "flashcard",
+      "front": {
+        "pl": "poproszę…, chciałbym… / chciałabym…",
+        "image": {
+          "path": "media/moechte.jpg",
+          "altPl": "Gość składa zamówienie przy ladzie"
+        }
+      },
+      "back": {
+        "de": "ich möchte …",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Ich möchte eine Suppe, bitte.",
+          "pl": "Poproszę zupę."
+        }
+      }
+    },
+    {
+      "id": "was",
+      "type": "flashcard",
+      "front": {
+        "pl": "co (w pytaniu)",
+        "image": {
+          "path": "media/was.jpg",
+          "altPl": "Gość z kartą dań zadaje pytanie"
+        }
+      },
+      "back": {
+        "de": "was",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Was kostet die Suppe?",
+          "pl": "Ile kosztuje zupa?"
+        }
+      }
+    },
+    {
+      "id": "was-moechten-sie",
+      "type": "flashcard",
+      "front": {
+        "pl": "Co podać?",
+        "image": {
+          "path": "media/was-moechten-sie.jpg",
+          "altPl": "Kelner z notesem przy stoliku gościa"
+        }
+      },
+      "back": {
+        "de": "Was möchten Sie?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Guten Tag! Was möchten Sie?",
+          "pl": "Dzień dobry! Co podać?"
+        }
+      }
+    },
+    {
+      "id": "salat",
+      "type": "flashcard",
+      "front": {
+        "pl": "sałatka",
+        "image": {
+          "path": "media/salat.jpg",
+          "altPl": "Miska sałatki warzywnej"
+        }
+      },
+      "back": {
+        "de": "der Salat",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ich möchte einen Salat, bitte.",
+          "pl": "Poproszę sałatkę."
+        },
+        "forms": {
+          "plural": "die Salate"
+        }
+      }
+    },
+    {
+      "id": "tee",
+      "type": "flashcard",
+      "front": {
+        "pl": "herbata",
+        "image": {
+          "path": "media/tee.jpg",
+          "altPl": "Filiżanka herbaty"
+        }
+      },
+      "back": {
+        "de": "der Tee",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Einen Tee, bitte.",
+          "pl": "Poproszę herbatę."
+        },
+        "forms": {
+          "plural": "die Tees"
+        }
+      }
+    },
+    {
+      "id": "schnitzel",
+      "type": "flashcard",
+      "front": {
+        "pl": "Sznycel, proszę.",
+        "image": {
+          "path": "media/schnitzel.jpg",
+          "altPl": "Kelner podaje sznycel"
+        }
+      },
+      "back": {
+        "de": "Ein Schnitzel, bitte.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Guten Tag! Ein Schnitzel, bitte.",
+          "pl": "Dzień dobry! Poproszę sznycel."
+        }
+      }
+    },
+    {
+      "id": "einen-salat",
+      "type": "flashcard",
+      "front": {
+        "pl": "Sałatkę, proszę.",
+        "image": {
+          "path": "media/einen-salat.jpg",
+          "altPl": "Gość wskazuje w menu zdjęcie sałatki"
+        }
+      },
+      "back": {
+        "de": "Einen Salat, bitte.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Guten Tag! Einen Salat, bitte.",
+          "pl": "Dzień dobry! Poproszę sałatkę."
+        }
+      }
+    },
+    {
+      "id": "odroznij-sugestie-od-zamowienia",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Co gość faktycznie zamówił?",
+      "utterances": [
+        {
+          "role": "obsługa",
+          "textDe": "Was möchten Sie? Eine Suppe?",
+          "textPl": "Co podać? Zupę?"
+        },
+        {
+          "role": "gość",
+          "textDe": "Ich möchte ein Schnitzel, bitte.",
+          "textPl": "Poproszę sznycel."
+        }
+      ],
+      "choices": [
+        {
+          "id": "suppe",
+          "text": "Zupę",
+          "textDe": "Suppe"
+        },
+        {
+          "id": "schnitzel",
+          "text": "Sznycel",
+          "textDe": "Schnitzel"
+        },
+        {
+          "id": "beides",
+          "text": "Zupę i sznycel",
+          "textDe": "Suppe und Schnitzel"
+        }
+      ],
+      "correctChoiceId": "schnitzel",
+      "explanationPl": "Zwróć uwagę na wypowiedź gościa po Ich möchte."
+    },
+    {
+      "id": "rozpoznaj-dwa-produkty",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Jakie dwie rzeczy zamawia gość?",
+      "textDe": "Ich möchte eine Bratwurst und einen Tee, bitte.",
+      "textPl": "Poproszę kiełbasę i herbatę.",
+      "choices": [
+        {
+          "id": "wurst-suppe",
+          "text": "Kiełbasę i zupę",
+          "textDe": "Bratwurst und Suppe"
+        },
+        {
+          "id": "schnitzel-tee",
+          "text": "Sznycel i herbatę",
+          "textDe": "Schnitzel und Tee"
+        },
+        {
+          "id": "wurst-tee",
+          "text": "Kiełbasę i herbatę",
+          "textDe": "Bratwurst und Tee"
+        }
+      ],
+      "correctChoiceId": "wurst-tee",
+      "explanationPl": "Posłuchaj nazw po obu stronach słowa und."
+    },
+    {
+      "id": "zamow-salatke",
+      "type": "translation",
+      "promptPl": "Poproszę sałatkę. Zacznij od Ich möchte. Użyj rodzajnika nieokreślonego.",
+      "answersDe": [
+        "Ich möchte einen Salat, bitte.",
+        "Ich möchte einen Salat bitte.",
+        "Ich möchte einen Salat.",
+        "Ich möchte bitte einen Salat."
+      ],
+      "explanationPl": "Sprawdź, jaką formę ma rodzajnik nieokreślony rodzaju męskiego w bierniku."
+    },
+    {
+      "id": "zamow-kielbase",
+      "type": "translation",
+      "promptPl": "Poproszę kiełbasę (Bratwurst). Zacznij od Ich möchte. Użyj rodzajnika nieokreślonego.",
+      "answersDe": [
+        "Ich möchte eine Bratwurst, bitte.",
+        "Ich möchte eine Bratwurst bitte.",
+        "Ich möchte eine Bratwurst.",
+        "Ich möchte bitte eine Bratwurst."
+      ],
+      "explanationPl": "Bratwurst ma rodzaj żeński. W bierniku przy rodzaju żeńskim zostaje eine."
+    },
+    {
+      "id": "zamow-sznycel",
+      "type": "translation",
+      "promptPl": "Poproszę sznycel. Zacznij od Ich möchte. Użyj rodzajnika nieokreślonego.",
+      "answersDe": [
+        "Ich möchte ein Schnitzel, bitte.",
+        "Ich möchte ein Schnitzel bitte.",
+        "Ich möchte ein Schnitzel.",
+        "Ich möchte bitte ein Schnitzel."
+      ],
+      "explanationPl": "Schnitzel ma rodzaj nijaki. W bierniku przy rodzaju nijakim zostaje ein."
+    },
+    {
+      "id": "powiedz-zamowienie",
+      "type": "pronunciation",
+      "targetDe": "Ich möchte einen Tee, bitte."
+    },
+    {
+      "id": "zamow-zupe-i-herbate",
+      "type": "translation",
+      "promptPl": "Obsługa pyta „Was möchten Sie?”. Zamów zupę i herbatę w jednym zdaniu. Zacznij od Ich möchte i użyj rodzajnika nieokreślonego przy obu pozycjach.",
+      "answersDe": [
+        "Ich möchte eine Suppe und einen Tee, bitte.",
+        "Ich möchte eine Suppe und einen Tee bitte.",
+        "Ich möchte eine Suppe und einen Tee.",
+        "Ich möchte bitte eine Suppe und einen Tee.",
+        "Ich möchte einen Tee und eine Suppe, bitte.",
+        "Ich möchte einen Tee und eine Suppe bitte.",
+        "Ich möchte einen Tee und eine Suppe.",
+        "Ich möchte bitte einen Tee und eine Suppe."
+      ],
+      "explanationPl": "Połącz obie pozycje słowem und. Każda nazwa ma własny rodzajnik."
+    }
+  ]
+}
