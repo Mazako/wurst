@@ -41,24 +41,41 @@ class FlashcardGame(Screen):
             with VerticalScroll(id="slide-content"):
                 yield from flashcard_front(entry, card, self.app.kitty)
             yield Static(self.feedback, id="feedback", markup=False)
-            yield Input(placeholder="Wpisz hasło po niemiecku i naciśnij Enter", id="answer")
+            if card.back.forms and card.back.forms.plural:
+                yield Input(placeholder="Liczba pojedyncza", id="answer")
+                yield Input(placeholder="Liczba mnoga · zatwierdź Enterem", id="plural-answer")
+            else:
+                yield Input(placeholder="Wpisz hasło po niemiecku i naciśnij Enter", id="answer")
         else:
             yield Static("Wszystkie fiszki opanowane!", id="feedback")
             yield Button("Wróć do menu", id="finish", variant="success")
         yield Footer()
 
-    @on(Input.Submitted, "#answer")
-    async def answer(self, event: Input.Submitted) -> None:
-        if not event.value.strip():
+    @on(Input.Submitted)
+    async def answer(self) -> None:
+        entry, card = self.cards[0]
+        answer = self.query_one("#answer", Input)
+        if not answer.value.strip():
+            answer.focus()
             return
-        entry, card = self.cards.popleft()
-        value = _normalize_answer(event.value)
+        value = _normalize_answer(answer.value)
         correct = bool(value) and value == _normalize_answer(card.back.de)
+        expected = card.back.de
+        if card.back.forms and (plural := card.back.forms.plural):
+            plural_answer = self.query_one("#plural-answer", Input)
+            if not plural_answer.value.strip():
+                plural_answer.focus()
+                return
+            plural_value = _normalize_answer(plural_answer.value)
+            correct = correct and bool(plural_value) and plural_value == _normalize_answer(plural)
+            expected = f"{expected} → {plural}"
+
+        self.cards.popleft()
         if correct:
             self.feedback = "Dobrze!"
         else:
             self.cards.append((entry, card))
-            self.feedback = f"Poprawna odpowiedź: {card.back.de}. Fiszka wraca na koniec kolejki."
+            self.feedback = f"Poprawna odpowiedź: {expected}. Fiszka wraca na koniec kolejki."
         await self.recompose()
         self.query_one("#feedback", Static).set_class(not correct, "error")
         self.query_one("#answer" if self.cards else "#finish").focus()

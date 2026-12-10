@@ -15,7 +15,7 @@ from wurst.audio import Audio, Clip
 from wurst.lessons import Flashcard, Pronunciation, discover_lessons
 from wurst.progress import Progress
 from wurst.recognition import Recognition
-from wurst.screens import LessonItem, LessonScreen
+from wurst.screens import FlashcardGame, LessonItem, LessonScreen
 
 
 class FakeAudio:
@@ -320,7 +320,7 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
                 self.assertIsInstance(pilot.app.screen.query_one("#lessons"), ListView)
                 self.assertFalse((root / ".wurst" / "data.json").exists())
 
-    async def test_lesson_flashcard_shortcut_reviews_only_highlighted_lesson(self):
+    async def test_lesson_flashcard_shortcuts_use_only_highlighted_lesson(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
             path, document = create_lesson(root)
@@ -332,7 +332,7 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
             app = Wurst(root, audio=Mock(spec=Audio, wraps=audio), kitty=False)
             async with app.run_test() as pilot:
                 root_menu = app.screen.query_one("#lessons", ListView)
-                await pilot.press("down", "f")
+                await pilot.press("down", "f", "g")
                 self.assertIs(app.screen.query_one("#lessons", ListView), root_menu)
 
                 await pilot.press("up", "enter", "enter")
@@ -350,6 +350,23 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(len(audio.played), 1)
                 await pilot.press("right")
                 self.assertIs(app.screen.query_one("#lessons", ListView), menu)
+
+                await pilot.press("g")
+                game = app.screen
+                assert isinstance(game, FlashcardGame)
+                self.assertEqual([(entry.lesson.id, card.id) for entry, card in game.cards], [
+                    ("powtorka", "card"),
+                ])
+                game.query_one("#answer", Input).value = "un café"
+                await pilot.press("enter")
+                plural = game.query_one("#plural-answer", Input)
+                self.assertIs(game.focused, plural)
+                self.assertIn("0 / 1", str(game.query_one("#position", Static).render()))
+                plural.value = "des cafés"
+                await pilot.press("enter")
+                self.assertIn("1 / 1", str(game.query_one("#position", Static).render()))
+                await pilot.press("escape")
+                self.assertIs(app.screen.query_one("#lessons", ListView), menu)
                 self.assertFalse((root / ".wurst" / "data.json").exists())
 
     async def test_flashcard_game_retries_and_counts_only_mastered_cards(self):
@@ -362,24 +379,32 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
             card = document["slides"][1]
             card["front"]["pl"] = "herbata"
             card["back"]["de"] = "«un thé»"
+            del card["back"]["forms"]
             (other / "lesson.json").write_text(json.dumps(document | {"id": "herbata", "slides": [card]}))
             async with Wurst(root, kitty=False).run_test() as pilot:
                 with patch("wurst.screens.flashcard_game.shuffle", side_effect=list.reverse) as shuffle_deck:
                     await pilot.press("down", "down", "enter")
                     shuffle_deck.assert_called_once()
                 screen = pilot.app.screen
-                for prompt, progress, answer, incorrect in [
-                    ("herbata", "0 / 2", "unthé", True),
-                    ("kawa", "0 / 2", " «UN, CAFÉ!» ", False),
-                    ("herbata", "1 / 2", "un thé", False),
+                for prompt, progress, answer, plural, incorrect in [
+                    ("herbata", "0 / 2", "unthé", None, True),
+                    ("kawa", "0 / 2", "un café", "descafés", True),
+                    ("herbata", "0 / 2", "un thé", None, False),
+                    ("kawa", "1 / 2", " «UN, CAFÉ!» ", " «DES, CAFÉS!» ", False),
                 ]:
                     self.assertIn(prompt, str(screen.query_one(".slide-title", Static).render()))
                     self.assertIn(progress, str(screen.query_one("#position", Static).render()))
                     field = screen.focused
                     assert isinstance(field, Input)
                     field.value = answer
+                    if plural is None:
+                        self.assertFalse(screen.query("#plural-answer"))
+                    else:
+                        screen.query_one("#plural-answer", Input).value = plural
                     await pilot.press("enter")
                     self.assertEqual(screen.query_one("#feedback").has_class("error"), incorrect)
+                    if plural and incorrect:
+                        self.assertIn("des cafés", str(screen.query_one("#feedback", Static).render()))
                 self.assertIn("2 / 2", str(screen.query_one("#position", Static).render()))
                 await pilot.press("enter")
                 self.assertIsInstance(pilot.app.screen.query_one("#lessons"), ListView)
