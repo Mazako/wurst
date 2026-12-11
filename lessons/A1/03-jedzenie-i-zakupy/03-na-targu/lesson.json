@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "id": "na-targu",
+  "title": "Na targu",
+  "objectivePl": "Zamawiam jabłka i pomidory na sztuki lub na wagę, pytam o cenę, rozumiem kwotę i mówię, którego produktu nie potrzebuję.",
+  "slides": [
+    {
+      "id": "liczba-i-waga",
+      "type": "note",
+      "title": "Sztuki, kilogramy i gramy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Na targu możesz podać liczbę sztuk albo wagę. Najpierw mówisz, ile chcesz, potem podajesz nazwę produktu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Po niemiecku",
+            "Po polsku"
+          ],
+          "rows": [
+            [
+              "zwei Äpfel",
+              "dwa jabłka"
+            ],
+            [
+              "ein Kilo Tomaten",
+              "kilogram pomidorów"
+            ],
+            [
+              "fünfhundert Gramm Tomaten",
+              "pięćset gramów pomidorów"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Na tabliczkach kg oznacza kilogramy, a g gramy. W takich wyrażeniach po liczbie używasz form Kilo i Gramm, np. zwei Kilo — „dwa kilogramy” i fünfhundert Gramm — „pięćset gramów”."
+        },
+        {
+          "type": "text",
+          "text": "Zamówienie możesz zacząć od znanego Ich möchte …"
+        },
+        {
+          "type": "text",
+          "text": "Ich möchte zwei Kilo Äpfel, bitte. — Poproszę dwa kilogramy jabłek."
+        }
+      ]
+    },
+    {
+      "id": "przeczenie-z-kein",
+      "type": "note",
+      "title": "Przeczenie rzeczownika z kein",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ich brauche … oznacza „Potrzebuję…”. Po ich brauche nazwa potrzebnej rzeczy stoi w bierniku, tak jak nazwa zamawianej rzeczy po ich möchte."
+        },
+        {
+          "type": "text",
+          "text": "Gdy w zdaniu twierdzącym rzeczownik ma przed sobą ein, eine lub einen, w przeczeniu zmieniasz tę formę na kein, keine lub keinen. Gdy w twierdzeniu rzeczownik w liczbie mnogiej występuje bez rodzajnika, w przeczeniu dodajesz keine."
+        },
+        {
+          "type": "text",
+          "text": "Ich brauche Tomaten. — Potrzebuję pomidorów."
+        },
+        {
+          "type": "text",
+          "text": "Ich brauche keine Tomaten. — Nie potrzebuję pomidorów."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hasło",
+            "Gdy czegoś potrzebujesz",
+            "Gdy czegoś nie potrzebujesz"
+          ],
+          "rows": [
+            [
+              "der Apfel — jabłko",
+              "einen Apfel",
+              "keinen Apfel"
+            ],
+            [
+              "die Tomate — pomidor",
+              "eine Tomate",
+              "keine Tomate"
+            ],
+            [
+              "das Schnitzel — sznycel",
+              "ein Schnitzel",
+              "kein Schnitzel"
+            ],
+            [
+              "die Tomaten — pomidory",
+              "Tomaten",
+              "keine Tomaten"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pytanie-o-cene",
+      "type": "note",
+      "title": "Jak zapytać o cenę",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Pytanie o cenę możesz zacząć od Wie viel …? — „Ile…?”. W tych pytaniach użyj kostet przy jednej sztuce lub jednym kilogramie, a kosten przy kilku sztukach."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Wie viel kostet ein Apfel? — Ile kosztuje jedno jabłko?",
+            "Wie viel kostet ein Kilo Äpfel? — Ile kosztuje kilogram jabłek? Tutaj pytasz o cenę jednego kilograma.",
+            "Wie viel kosten zwei Äpfel? — Ile kosztują dwa jabłka?"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sprzedawca może odpowiedzieć samą kwotą. Drei Euro, bitte. — Trzy euro, proszę."
+        }
+      ]
+    },
+    {
+      "id": "pomidor",
+      "type": "flashcard",
+      "front": {
+        "pl": "pomidor",
+        "image": {
+          "path": "media/pomidor.jpg",
+          "altPl": "Czerwony pomidor na drewnianym blacie"
+        }
+      },
+      "back": {
+        "de": "die Tomate",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Eine Tomate, bitte.",
+          "pl": "Poproszę jednego pomidora."
+        },
+        "forms": {
+          "plural": "die Tomaten"
+        }
+      }
+    },
+    {
+      "id": "jablko",
+      "type": "flashcard",
+      "front": {
+        "pl": "jabłko",
+        "image": {
+          "path": "media/jablko.jpg",
+          "altPl": "Jabłko na drewnianym blacie"
+        }
+      },
+      "back": {
+        "de": "der Apfel",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Einen Apfel, bitte.",
+          "pl": "Poproszę jedno jabłko."
+        },
+        "forms": {
+          "plural": "die Äpfel"
+        }
+      }
+    },
+    {
+      "id": "kilo",
+      "type": "flashcard",
+      "front": {
+        "pl": "kilogram",
+        "image": {
+          "path": "media/kilo.jpg",
+          "altPl": "Jabłka i odważnik na wadze targowej"
+        }
+      },
+      "back": {
+        "de": "das Kilo",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Zwei Kilo Tomaten, bitte.",
+          "pl": "Poproszę dwa kilogramy pomidorów."
+        }
+      }
+    },
+    {
+      "id": "gram",
+      "type": "flashcard",
+      "front": {
+        "pl": "gram",
+        "image": {
+          "path": "media/gram.jpg",
+          "altPl": "Mały odważnik na szalce wagi"
+        }
+      },
+      "back": {
+        "de": "das Gramm",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Fünfhundert Gramm, bitte.",
+          "pl": "Poproszę pięćset gramów."
+        }
+      }
+    },
+    {
+      "id": "piecset",
+      "type": "flashcard",
+      "front": {
+        "pl": "pięćset",
+        "image": {
+          "path": "media/piecset.jpg",
+          "altPl": "Waga z pomidorami wskazuje pięćset gramów"
+        }
+      },
+      "back": {
+        "de": "fünfhundert",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Fünfhundert Gramm Tomaten, bitte.",
+          "pl": "Poproszę pięćset gramów pomidorów."
+        }
+      }
+    },
+    {
+      "id": "potrzebowac",
+      "type": "flashcard",
+      "front": {
+        "pl": "potrzebować",
+        "image": {
+          "path": "media/potrzebowac.jpg",
+          "altPl": "Osoba na zakupach trzyma koszyk i sprawdza listę"
+        }
+      },
+      "back": {
+        "de": "brauchen",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Ich brauche Äpfel.",
+          "pl": "Potrzebuję jabłek."
+        },
+        "forms": {
+          "exampleForm": "ich brauche"
+        }
+      }
+    },
+    {
+      "id": "kein",
+      "type": "flashcard",
+      "front": {
+        "pl": "przeczenie przy rzeczowniku — żaden, żadna",
+        "image": {
+          "path": "media/kein.jpg",
+          "altPl": "Pusta skrzynka na targu"
+        }
+      },
+      "back": {
+        "de": "kein",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Ich brauche keine Tomaten.",
+          "pl": "Nie potrzebuję pomidorów."
+        }
+      }
+    },
+    {
+      "id": "ile-jedna",
+      "type": "flashcard",
+      "front": {
+        "pl": "Ile kosztuje…?",
+        "image": {
+          "path": "media/ile-jedna.jpg",
+          "altPl": "Klient wskazuje jedno jabłko na blacie"
+        }
+      },
+      "back": {
+        "de": "Wie viel kostet …?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie viel kostet eine Tomate?",
+          "pl": "Ile kosztuje jeden pomidor?"
+        }
+      }
+    },
+    {
+      "id": "ile-wiele",
+      "type": "flashcard",
+      "front": {
+        "pl": "Ile kosztują…?",
+        "image": {
+          "path": "media/ile-wiele.jpg",
+          "altPl": "Klient wskazuje dwa pomidory na blacie"
+        }
+      },
+      "back": {
+        "de": "Wie viel kosten …?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie viel kosten zwei Tomaten?",
+          "pl": "Ile kosztują dwa pomidory?"
+        }
+      }
+    },
+    {
+      "id": "rozpoznaj-zamowienie",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Co zamawia kupujący? Zwróć uwagę na produkt i wagę.",
+      "textDe": "Ich möchte fünfhundert Gramm Äpfel, bitte.",
+      "textPl": "Poproszę pięćset gramów jabłek.",
+      "choices": [
+        {
+          "id": "kilogram-jablek",
+          "text": "1 kg jabłek",
+          "textDe": "Ein Kilo Äpfel"
+        },
+        {
+          "id": "piecset-pomidorow",
+          "text": "500 g pomidorów",
+          "textDe": "Fünfhundert Gramm Tomaten"
+        },
+        {
+          "id": "piecset-jablek",
+          "text": "500 g jabłek",
+          "textDe": "Fünfhundert Gramm Äpfel"
+        }
+      ],
+      "correctChoiceId": "piecset-jablek",
+      "explanationPl": "Posłuchaj najpierw liczby i jednostki, a potem nazwy produktu."
+    },
+    {
+      "id": "uslysz-cene",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Ile sprzedawca chce za jabłka? Wpisz kwotę w euro.",
+      "utterances": [
+        {
+          "role": "kupujący",
+          "textDe": "Guten Tag! Wie viel kosten drei Äpfel?",
+          "textPl": "Dzień dobry! Ile kosztują trzy jabłka?"
+        },
+        {
+          "role": "sprzedawca",
+          "textDe": "Zwei Euro.",
+          "textPl": "Dwa euro."
+        }
+      ],
+      "answers": [
+        "2",
+        "2 euro",
+        "2 €",
+        "2€",
+        "dwa",
+        "dwa euro",
+        "zwei",
+        "zwei Euro",
+        "2,00",
+        "2,00 €",
+        "2,00€",
+        "2,00 euro"
+      ],
+      "explanationPl": "Kupujący podaje liczbę jabłek. Cenę podaje sprzedawca w drugiej wypowiedzi."
+    },
+    {
+      "id": "zamow-kilogram-jablek",
+      "type": "translation",
+      "promptPl": "Poproszę kilogram jabłek. Zacznij od Ich möchte i użyj słowa Kilo.",
+      "answersDe": [
+        "Ich möchte ein Kilo Äpfel, bitte.",
+        "Ich möchte ein Kilo Äpfel.",
+        "Ich möchte bitte ein Kilo Äpfel.",
+        "Ich möchte 1 Kilo Äpfel, bitte.",
+        "Ich möchte 1 Kilo Äpfel.",
+        "Ich möchte bitte 1 Kilo Äpfel.",
+        "Ich möchte ein Kilo Äpfel bitte.",
+        "Ich möchte 1 Kilo Äpfel bitte."
+      ],
+      "explanationPl": "W zamówieniu najpierw podaj ilość, a potem nazwę produktu w liczbie mnogiej."
+    },
+    {
+      "id": "bez-jablek",
+      "type": "translation",
+      "promptPl": "Nie potrzebuję jabłek. Użyj czasownika brauchen.",
+      "answersDe": [
+        "Ich brauche keine Äpfel."
+      ],
+      "explanationPl": "W liczbie mnogiej wstaw keine bezpośrednio przed nazwą produktu."
+    },
+    {
+      "id": "zapytaj-o-cene-pomidorow",
+      "type": "translation",
+      "promptPl": "Ile kosztuje kilogram pomidorów? Użyj słowa Kilo lub skrótu kg.",
+      "answersDe": [
+        "Wie viel kostet ein Kilo Tomaten?",
+        "Was kostet ein Kilo Tomaten?",
+        "Wie viel kostet 1 Kilo Tomaten?",
+        "Was kostet 1 Kilo Tomaten?",
+        "Wie viel kostet 1 kg Tomaten?",
+        "Was kostet 1 kg Tomaten?"
+      ],
+      "explanationPl": "W tym pytaniu chodzi o cenę jednego kilograma. Użyj kostet, jak w pytaniu o jedną sztukę."
+    },
+    {
+      "id": "powiedz-zamowienie",
+      "type": "pronunciation",
+      "targetDe": "Ich möchte ein Kilo Äpfel und zwei Tomaten, bitte.",
+      "acceptedTranscripts": [
+        "Ich möchte 1 Kilo Äpfel und zwei Tomaten, bitte.",
+        "Ich möchte ein Kilo Äpfel und 2 Tomaten, bitte.",
+        "Ich möchte 1 Kilo Äpfel und 2 Tomaten, bitte."
+      ]
+    }
+  ]
+}
