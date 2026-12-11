@@ -27,7 +27,7 @@ class MenuScreen(Screen):
     app = getters.app(CourseApp)
     BINDINGS: ClassVar[list[BindingType]] = [
         Binding("f", "lesson_flashcards", "Wyświetl fiszki"),
-        Binding("g", "lesson_flashcard_game", "Gra w fiszki"),
+        Binding("g", "flashcard_game", "Gra w fiszki"),
         Binding("r", "reload_lessons", "Odśwież lekcje"),
         Binding("escape,left", "back", "Wstecz"),
         Binding("right", "open_highlighted", "Otwórz", show=False),
@@ -121,13 +121,15 @@ class MenuScreen(Screen):
             self.app.push_screen(LoadingScreen(StudySession(title, objective, list(cards))))
 
     @on(ListView.Highlighted, "#lessons")
-    def refresh_lesson_bindings(self) -> None:
+    def refresh_menu_bindings(self) -> None:
         self.refresh_bindings()
 
     def check_action(self, action: str, parameters: tuple[object, ...]) -> bool | None:
         if action == "back":
             return bool(self.folders)
-        if action in {"lesson_flashcards", "lesson_flashcard_game"}:
+        if action == "flashcard_game":
+            return bool(self.highlighted_game_cards())
+        if action == "lesson_flashcards":
             item = self.query_one("#lessons", ListView).highlighted_child
             return isinstance(item, LessonItem) and bool(course_flashcards([item.entry]))
         return super().check_action(action, parameters)
@@ -137,9 +139,17 @@ class MenuScreen(Screen):
         if isinstance(item, LessonItem):
             self.open_flashcards(item.entry.lesson.title, "Powtórz fiszki z tej lekcji.", course_flashcards([item.entry]))
 
-    def action_lesson_flashcard_game(self) -> None:
+    def highlighted_game_cards(self) -> list[tuple[CourseEntry, Flashcard]]:
         item = self.query_one("#lessons", ListView).highlighted_child
-        if isinstance(item, LessonItem) and (cards := course_flashcards([item.entry])):
+        if isinstance(item, LessonItem):
+            return course_flashcards([item.entry])
+        if len(self.folders) == 1 and isinstance(item, FolderItem):
+            module = (*self.folders, item.folder)
+            return course_flashcards([entry for entry in self.app.entries if entry.folders == module])
+        return []
+
+    def action_flashcard_game(self) -> None:
+        if cards := self.highlighted_game_cards():
             self.app.push_screen(FlashcardGame(cards))
 
     def action_open_highlighted(self) -> None:

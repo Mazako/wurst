@@ -369,6 +369,42 @@ class CourseTests(unittest.IsolatedAsyncioTestCase):
                 self.assertIs(app.screen.query_one("#lessons", ListView), menu)
                 self.assertFalse((root / ".wurst" / "data.json").exists())
 
+    async def test_module_flashcard_game_uses_all_cards_from_only_that_module(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            path, document = create_lesson(root)
+            other = path.parent.with_name("02-powtorka")
+            other.mkdir()
+            (other / "cup.png").write_bytes((path.parent / "cup.png").read_bytes())
+            (other / "lesson.json").write_text(json.dumps(document | {"id": "powtorka"}))
+            for course_path, lesson_id in [("A1/02-rozmowy", "rozmowa"), ("A2/01-wymowa", "wymowa")]:
+                outside_path, outside_lesson = create_lesson(root, course_path=course_path)
+                outside_path.write_text(json.dumps(outside_lesson | {"id": lesson_id, "slides": outside_lesson["slides"][1:2]}))
+
+            app = Wurst(root, kitty=False)
+            async with app.run_test() as pilot:
+                self.assertFalse(app.errors)
+                await pilot.press("enter")
+                menu = pilot.app.screen.query_one("#lessons", ListView)
+                await pilot.press("g")
+                game = pilot.app.screen
+                assert isinstance(game, FlashcardGame)
+                self.assertEqual(game.total, 2)
+                self.assertCountEqual(
+                    [(entry.lesson.id, card.id) for entry, card in game.cards],
+                    [("proba", "card"), ("powtorka", "card")],
+                )
+                await pilot.press("escape")
+                self.assertIs(pilot.app.screen.query_one("#lessons", ListView), menu)
+
+                await pilot.press("down", "g")
+                game = pilot.app.screen
+                assert isinstance(game, FlashcardGame)
+                self.assertEqual([(entry.lesson.id, card.id) for entry, card in game.cards], [("rozmowa", "card")])
+                await pilot.press("escape", "up", "enter")
+                lesson_menu = pilot.app.screen.query_one("#lessons", ListView)
+                self.assertEqual(list(lesson_menu.children), list(lesson_menu.query(LessonItem)))
+
     async def test_flashcard_game_retries_and_counts_only_mastered_cards(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
