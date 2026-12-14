@@ -1,0 +1,747 @@
+{
+  "version": 1,
+  "id": "prosze-o-rachunek",
+  "title": "Proszę o rachunek",
+  "objectivePl": "Proszę o rachunek, rozumiem kwotę w euro i centach oraz mówię, czy płacę gotówką, czy kartą.",
+  "slides": [
+    {
+      "id": "prosba",
+      "type": "note",
+      "title": "Jak poprosić o rachunek?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Po posiłku możesz poprosić kelnera o rachunek na dwa sposoby."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Po niemiecku",
+            "Po polsku"
+          ],
+          "rows": [
+            [
+              "Die Rechnung, bitte.",
+              "Poproszę rachunek."
+            ],
+            [
+              "Ich möchte zahlen.",
+              "Chciałbym zapłacić. / Chciałabym zapłacić."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Znasz już konstrukcję ich möchte z zamawiania jedzenia. Możesz jej również użyć, aby powiedzieć, co chcesz zrobić."
+        },
+        {
+          "type": "text",
+          "text": "Zasada · Gdy po möchte mówisz, jaką czynność chcesz wykonać, drugi czasownik stawiasz w bezokoliczniku na końcu zdania."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Zdanie",
+            "Znaczenie"
+          ],
+          "rows": [
+            [
+              "Ich möchte eine Suppe.",
+              "Chciałbym zupę."
+            ],
+            [
+              "Ich möchte zahlen.",
+              "Chciałbym zapłacić."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W drugim zdaniu zahlen oznacza „płacić”. Czasownik pozostaje w bezokoliczniku."
+        }
+      ]
+    },
+    {
+      "id": "rachunek",
+      "type": "flashcard",
+      "front": {
+        "pl": "rachunek",
+        "image": {
+          "path": "media/rachunek.png",
+          "altPl": "Rachunek na tacy"
+        }
+      },
+      "back": {
+        "de": "die Rechnung",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Die Rechnung, bitte.",
+          "pl": "Poproszę rachunek."
+        },
+        "forms": {
+          "plural": "die Rechnungen"
+        }
+      }
+    },
+    {
+      "id": "prosze",
+      "type": "flashcard",
+      "front": {
+        "pl": "Poproszę rachunek.",
+        "image": {
+          "path": "media/prosze.png",
+          "altPl": "Dymek z rachunkiem"
+        }
+      },
+      "back": {
+        "de": "Die Rechnung, bitte.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Die Rechnung, bitte. Ich möchte zahlen.",
+          "pl": "Poproszę rachunek. Chciałbym zapłacić."
+        }
+      }
+    },
+    {
+      "id": "placic",
+      "type": "flashcard",
+      "front": {
+        "pl": "płacić",
+        "image": {
+          "path": "media/placic.png",
+          "altPl": "Moneta przy rachunku"
+        }
+      },
+      "back": {
+        "de": "zahlen",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Ich zahle.",
+          "pl": "Ja płacę."
+        },
+        "forms": {
+          "exampleForm": "ich zahle"
+        }
+      }
+    },
+    {
+      "id": "chce",
+      "type": "flashcard",
+      "front": {
+        "pl": "Chciałbym zapłacić.",
+        "image": {
+          "path": "media/chce.png",
+          "altPl": "Dymek z monetą"
+        }
+      },
+      "back": {
+        "de": "Ich möchte zahlen.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Ich möchte bitte zahlen.",
+          "pl": "Chciałbym zapłacić."
+        }
+      }
+    },
+    {
+      "id": "popros",
+      "type": "pronunciation",
+      "targetDe": "Die Rechnung, bitte."
+    },
+    {
+      "id": "cent",
+      "type": "flashcard",
+      "front": {
+        "pl": "cent",
+        "image": {
+          "path": "media/cent.png",
+          "altPl": "Miedziana moneta o nominale jednego centa"
+        }
+      },
+      "back": {
+        "de": "der Cent",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ein Apfel kostet fünfzig Cent.",
+          "pl": "Jabłko kosztuje pięćdziesiąt centów."
+        },
+        "forms": {
+          "plural": "die Cent"
+        }
+      }
+    },
+    {
+      "id": "dziesiec",
+      "type": "flashcard",
+      "front": {
+        "pl": "dziesięć",
+        "image": {
+          "path": "media/dziesiec.png",
+          "altPl": "Liczba 10"
+        }
+      },
+      "back": {
+        "de": "zehn",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Das Schnitzel kostet zehn Euro.",
+          "pl": "Sznycel kosztuje dziesięć euro."
+        }
+      }
+    },
+    {
+      "id": "piecdziesiat",
+      "type": "flashcard",
+      "front": {
+        "pl": "pięćdziesiąt",
+        "image": {
+          "path": "media/piecdziesiat.png",
+          "altPl": "Liczba 50"
+        }
+      },
+      "back": {
+        "de": "fünfzig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Ich habe fünfzig Cent.",
+          "pl": "Mam pięćdziesiąt centów."
+        }
+      }
+    },
+    {
+      "id": "ceny",
+      "type": "note",
+      "title": "Jak Niemcy podają ceny?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cena może składać się z dwóch części. Pierwsza określa liczbę euro, druga liczbę centów."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kwota",
+            "Po niemiecku"
+          ],
+          "rows": [
+            [
+              "8,00 €",
+              "acht Euro"
+            ],
+            [
+              "8,05 €",
+              "acht Euro fünf Cent"
+            ],
+            [
+              "8,10 €",
+              "acht Euro zehn Cent"
+            ],
+            [
+              "8,50 €",
+              "acht Euro fünfzig Cent"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Jak brzmi cena w codziennej rozmowie?"
+        },
+        {
+          "type": "text",
+          "text": "W rozmowie Niemcy często pomijają słowo Cent, a czasem również Euro. Wszystkie poniższe wypowiedzi mogą oznaczać tę samą cenę."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Usłyszysz",
+            "Zapłacisz"
+          ],
+          "rows": [
+            [
+              "Acht Euro fünfzig Cent.",
+              "8,50 €"
+            ],
+            [
+              "Acht Euro fünfzig.",
+              "8,50 €"
+            ],
+            [
+              "Acht fünfzig.",
+              "8,50 €"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Gdy słyszysz dwie liczby w cenie, pierwsza oznacza euro, a druga centy."
+        },
+        {
+          "type": "text",
+          "text": "Uważaj na podobne kwoty."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Acht Euro fünf Cent. — 8,05 €",
+            "Acht Euro fünfzig Cent. — 8,50 €"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Po przecinku zapisuj centy dwiema cyframi. Przy pięciu centach wpisz 05, a przy pięćdziesięciu wpisz 50."
+        }
+      ]
+    },
+    {
+      "id": "pelna",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Ile wynosi rachunek? Wpisz kwotę cyframi w euro i centach.",
+      "answers": [
+        "6,05",
+        "6,05 EUR",
+        "6,05 euro",
+        "6,05 €",
+        "6,05€",
+        "6.05",
+        "6.05 EUR",
+        "6.05 euro",
+        "6.05 €",
+        "6.05€"
+      ],
+      "explanationPl": "Przed przecinkiem wpisz euro, a po nim dwie cyfry oznaczające centy.",
+      "textDe": "Sechs Euro fünf Cent, bitte.",
+      "textPl": "Sześć euro i pięć centów, proszę."
+    },
+    {
+      "id": "krotka",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Ile wynosi rachunek? Wpisz kwotę cyframi w euro i centach.",
+      "answers": [
+        "10,50",
+        "10,5",
+        "10,5 EUR",
+        "10,5 euro",
+        "10,5 €",
+        "10,50 EUR",
+        "10,50 euro",
+        "10,50 €",
+        "10,50€",
+        "10,5€",
+        "10.5",
+        "10.5 EUR",
+        "10.5 euro",
+        "10.5 €",
+        "10.50",
+        "10.50 EUR",
+        "10.50 euro",
+        "10.50 €",
+        "10.50€",
+        "10.5€"
+      ],
+      "explanationPl": "Przed przecinkiem wpisz euro, a po nim dwie cyfry oznaczające centy.",
+      "textDe": "Zehn fünfzig, bitte.",
+      "textPl": "Dziesięć euro i pięćdziesiąt centów, proszę."
+    },
+    {
+      "id": "sposob",
+      "type": "note",
+      "title": "Gotówką czy kartą?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Przy płaceniu kelner może zapytać o sposób płatności."
+        },
+        {
+          "type": "text",
+          "text": "Bar oder mit Karte? — Gotówką czy kartą?"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Po niemiecku",
+            "Po polsku"
+          ],
+          "rows": [
+            [
+              "bar",
+              "gotówką"
+            ],
+            [
+              "oder",
+              "lub, albo, czy"
+            ],
+            [
+              "die Karte",
+              "karta"
+            ],
+            [
+              "mit Karte",
+              "kartą"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Słowo mit oznacza między innymi „z”. W wyrażeniu mit Karte po polsku mówimy po prostu „kartą”."
+        },
+        {
+          "type": "text",
+          "text": "Jak odpowiedzieć?"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Po niemiecku",
+            "Po polsku"
+          ],
+          "rows": [
+            [
+              "Bar, bitte.",
+              "Gotówką, proszę."
+            ],
+            [
+              "Mit Karte, bitte.",
+              "Kartą, proszę."
+            ],
+            [
+              "Ich möchte bar zahlen.",
+              "Chciałbym zapłacić gotówką."
+            ],
+            [
+              "Ich möchte mit Karte zahlen.",
+              "Chciałbym zapłacić kartą."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W dwóch ostatnich zdaniach czasownik zahlen nadal znajduje się na końcu. Informację o sposobie płatności umieszczasz przed nim."
+        }
+      ]
+    },
+    {
+      "id": "gotowka",
+      "type": "flashcard",
+      "front": {
+        "pl": "gotówką",
+        "image": {
+          "path": "media/gotowka.png",
+          "altPl": "Banknot i moneta"
+        }
+      },
+      "back": {
+        "de": "bar",
+        "partOfSpeech": "adverb",
+        "example": {
+          "de": "Ich zahle bar.",
+          "pl": "Płacę gotówką."
+        }
+      }
+    },
+    {
+      "id": "lub",
+      "type": "flashcard",
+      "front": {
+        "pl": "lub, albo, czy",
+        "image": {
+          "path": "media/lub.png",
+          "altPl": "Wybór między filiżanką a ciastem"
+        }
+      },
+      "back": {
+        "de": "oder",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Tee oder Apfelkuchen?",
+          "pl": "Herbata czy szarlotka?"
+        }
+      }
+    },
+    {
+      "id": "karta",
+      "type": "flashcard",
+      "front": {
+        "pl": "karta płatnicza",
+        "image": {
+          "path": "media/karta.png",
+          "altPl": "Karta płatnicza z chipem"
+        }
+      },
+      "back": {
+        "de": "die Karte",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ich habe eine Karte.",
+          "pl": "Mam kartę."
+        },
+        "forms": {
+          "plural": "die Karten"
+        }
+      }
+    },
+    {
+      "id": "z",
+      "type": "flashcard",
+      "front": {
+        "pl": "z, za pomocą",
+        "image": {
+          "path": "media/z.png",
+          "altPl": "Dwa połączone ogniwa"
+        }
+      },
+      "back": {
+        "de": "mit",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Ich zahle mit Karte.",
+          "pl": "Płacę kartą."
+        }
+      }
+    },
+    {
+      "id": "karta-platnosc",
+      "type": "flashcard",
+      "front": {
+        "pl": "kartą",
+        "image": {
+          "path": "media/karta-platnosc.png",
+          "altPl": "Karta nad terminalem"
+        }
+      },
+      "back": {
+        "de": "mit Karte",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Ich möchte mit Karte zahlen.",
+          "pl": "Chciałbym zapłacić kartą."
+        }
+      }
+    },
+    {
+      "id": "pytanie",
+      "type": "flashcard",
+      "front": {
+        "pl": "Gotówką czy kartą?",
+        "image": {
+          "path": "media/pytanie.png",
+          "altPl": "Banknot i karta rozdzielone ukośną linią"
+        }
+      },
+      "back": {
+        "de": "Bar oder mit Karte?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Zehn Euro, bitte. Bar oder mit Karte?",
+          "pl": "Dziesięć euro, proszę. Gotówką czy kartą?"
+        }
+      }
+    },
+    {
+      "id": "reakcja",
+      "type": "listening",
+      "mode": "respond",
+      "promptPl": "Która odpowiedź pasuje do pytania obsługi?",
+      "choices": [
+        {
+          "id": "zupa",
+          "text": "Eine Suppe, bitte.",
+          "textPl": "Poproszę zupę."
+        },
+        {
+          "id": "karta",
+          "text": "Mit Karte, bitte.",
+          "textPl": "Kartą, proszę."
+        },
+        {
+          "id": "rachunek",
+          "text": "Die Rechnung, bitte.",
+          "textPl": "Poproszę rachunek."
+        }
+      ],
+      "correctChoiceId": "karta",
+      "textDe": "Möchten Sie bar oder mit Karte zahlen?",
+      "textPl": "Woli Pan/Pani zapłacić gotówką czy kartą?"
+    },
+    {
+      "id": "prosze-gotowka",
+      "type": "flashcard",
+      "front": {
+        "pl": "Gotówką, proszę.",
+        "image": {
+          "path": "media/prosze-gotowka.png",
+          "altPl": "Dymek z banknotem"
+        }
+      },
+      "back": {
+        "de": "Bar, bitte.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Bar, bitte. Ich habe keine Karte.",
+          "pl": "Gotówką, proszę. Nie mam karty."
+        }
+      }
+    },
+    {
+      "id": "prosze-karta",
+      "type": "flashcard",
+      "front": {
+        "pl": "Kartą, proszę.",
+        "image": {
+          "path": "media/prosze-karta.png",
+          "altPl": "Dymek z kartą płatniczą"
+        }
+      },
+      "back": {
+        "de": "Mit Karte, bitte.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Mit Karte, bitte. Zehn Euro?",
+          "pl": "Kartą, proszę. Dziesięć euro?"
+        }
+      }
+    },
+    {
+      "id": "wybor",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Jak gość chce zapłacić?",
+      "choices": [
+        {
+          "id": "karta",
+          "text": "Kartą",
+          "textDe": "Ich zahle mit Karte."
+        },
+        {
+          "id": "gotowka",
+          "text": "Gotówką",
+          "textDe": "Ich zahle bar."
+        }
+      ],
+      "correctChoiceId": "gotowka",
+      "utterances": [
+        {
+          "role": "obsługa",
+          "textDe": "Zahlen Sie bar oder mit Karte?",
+          "textPl": "Płaci Pan/Pani gotówką czy kartą?"
+        },
+        {
+          "role": "gość",
+          "textDe": "Ich möchte bar zahlen, bitte.",
+          "textPl": "Chciałbym zapłacić gotówką."
+        }
+      ]
+    },
+    {
+      "id": "przetlumacz",
+      "type": "translation",
+      "promptPl": "Chciałbym zapłacić gotówką. Użyj ich möchte i czasownika zahlen.",
+      "answersDe": [
+        "Ich möchte bar zahlen.",
+        "Ich möchte bitte bar zahlen.",
+        "Ich möchte bar zahlen, bitte.",
+        "Ich möchte bar zahlen bitte."
+      ],
+      "explanationPl": "Wstaw bar przed bezokolicznikiem na końcu zdania."
+    },
+    {
+      "id": "powiedz",
+      "type": "pronunciation",
+      "targetDe": "Ich möchte mit Karte zahlen."
+    },
+    {
+      "id": "zamow",
+      "type": "translation",
+      "promptPl": "Poproszę zupę i herbatę. Wymień je w tej kolejności, użyj rodzajników i połącz produkty słowem und.",
+      "answersDe": [
+        "Eine Suppe und einen Tee, bitte.",
+        "Eine Suppe und einen Tee bitte.",
+        "Ich möchte eine Suppe und einen Tee.",
+        "Ich möchte eine Suppe und einen Tee, bitte.",
+        "Ich möchte eine Suppe und einen Tee bitte.",
+        "Ich möchte bitte eine Suppe und einen Tee."
+      ],
+      "explanationPl": "W zamówieniu die Suppe przyjmuje formę eine Suppe, a der Tee zmienia się w einen Tee."
+    },
+    {
+      "id": "popros-sam",
+      "type": "translation",
+      "promptPl": "Poproszę rachunek. Użyj rzeczownika „rachunek” i słowa „proszę”.",
+      "answersDe": [
+        "Die Rechnung, bitte.",
+        "Die Rechnung bitte.",
+        "Bitte die Rechnung.",
+        "Bitte, die Rechnung.",
+        "Ich möchte bitte die Rechnung.",
+        "Ich möchte die Rechnung, bitte.",
+        "Ich möchte die Rechnung bitte.",
+        "Rechnung, bitte.",
+        "Rechnung bitte."
+      ],
+      "explanationPl": "W krótkiej prośbie wystarczy rodzajnik, rzeczownik i bitte."
+    },
+    {
+      "id": "final-kwota",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Ile wynosi rachunek? Wpisz kwotę cyframi w euro i centach.",
+      "answers": [
+        "9,10",
+        "9,1",
+        "9,1 EUR",
+        "9,1 euro",
+        "9,1 €",
+        "9,10 EUR",
+        "9,10 euro",
+        "9,10 €",
+        "9,10€",
+        "9,1€",
+        "9.1",
+        "9.1 EUR",
+        "9.1 euro",
+        "9.1 €",
+        "9.10",
+        "9.10 EUR",
+        "9.10 euro",
+        "9.10 €",
+        "9.10€",
+        "9.1€"
+      ],
+      "explanationPl": "Przed przecinkiem wpisz euro, a po nim dwie cyfry oznaczające centy.",
+      "utterances": [
+        {
+          "role": "gość",
+          "textDe": "Die Rechnung, bitte.",
+          "textPl": "Poproszę rachunek."
+        },
+        {
+          "role": "obsługa",
+          "textDe": "Neun Euro zehn, bitte.",
+          "textPl": "Dziewięć euro i dziesięć centów, proszę."
+        }
+      ]
+    },
+    {
+      "id": "final-wybor",
+      "type": "listening",
+      "mode": "respond",
+      "promptPl": "Chcesz zapłacić gotówką. Posłuchaj obsługi i odpowiedz na jej pytanie.",
+      "choices": [
+        {
+          "id": "tak",
+          "text": "Ja.",
+          "textPl": "Tak."
+        },
+        {
+          "id": "nie",
+          "text": "Nein.",
+          "textPl": "Nie."
+        }
+      ],
+      "correctChoiceId": "nie",
+      "textDe": "Möchten Sie mit Karte zahlen?",
+      "textPl": "Czy chce Pan/Pani zapłacić kartą?"
+    }
+  ]
+}
