@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "id": "slownictwo-napoje",
+  "title": "Napoje",
+  "objectivePl": "Rozpoznaję nazwy napojów i wiem, jak poprosić o napój w bistro.",
+  "slides": [
+    {
+      "id": "tee",
+      "type": "flashcard",
+      "front": {
+        "pl": "herbata",
+        "image": {
+          "path": "media/tee.png",
+          "altPl": "Herbata"
+        }
+      },
+      "back": {
+        "de": "der Tee",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Tee, bitte.",
+          "pl": "Poproszę herbatę."
+        },
+        "forms": {
+          "plural": "die Tees"
+        }
+      }
+    },
+    {
+      "id": "eistee",
+      "type": "flashcard",
+      "front": {
+        "pl": "herbata mrożona",
+        "image": {
+          "path": "media/eistee.png",
+          "altPl": "Herbata mrożona"
+        }
+      },
+      "back": {
+        "de": "der Eistee",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Eistee, bitte.",
+          "pl": "Poproszę mrożoną herbatę."
+        },
+        "forms": {
+          "plural": "die Eistees"
+        }
+      }
+    },
+    {
+      "id": "kaffee",
+      "type": "flashcard",
+      "front": {
+        "pl": "kawa",
+        "image": {
+          "path": "media/kaffee.png",
+          "altPl": "Kawa"
+        }
+      },
+      "back": {
+        "de": "der Kaffee",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Kaffee, bitte.",
+          "pl": "Poproszę kawę."
+        },
+        "forms": {
+          "plural": "die Kaffees"
+        }
+      }
+    },
+    {
+      "id": "milch",
+      "type": "flashcard",
+      "front": {
+        "pl": "mleko",
+        "image": {
+          "path": "media/milch.png",
+          "altPl": "Mleko"
+        }
+      },
+      "back": {
+        "de": "die Milch",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Milch, bitte.",
+          "pl": "Poproszę mleko."
+        }
+      }
+    },
+    {
+      "id": "milchkaffee",
+      "type": "flashcard",
+      "front": {
+        "pl": "kawa z mlekiem",
+        "image": {
+          "path": "media/milchkaffee.png",
+          "altPl": "Kawa z mlekiem"
+        }
+      },
+      "back": {
+        "de": "der Milchkaffee",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Milchkaffee, bitte.",
+          "pl": "Poproszę kawę z mlekiem."
+        },
+        "forms": {
+          "plural": "die Milchkaffees"
+        }
+      }
+    },
+    {
+      "id": "espresso",
+      "type": "flashcard",
+      "front": {
+        "pl": "espresso",
+        "image": {
+          "path": "media/espresso.png",
+          "altPl": "Espresso"
+        }
+      },
+      "back": {
+        "de": "der Espresso",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Espresso, bitte.",
+          "pl": "Poproszę espresso."
+        },
+        "forms": {
+          "plural": "die Espressi"
+        }
+      }
+    },
+    {
+      "id": "cappuccino",
+      "type": "flashcard",
+      "front": {
+        "pl": "cappuccino",
+        "image": {
+          "path": "media/cappuccino.png",
+          "altPl": "Cappuccino"
+        }
+      },
+      "back": {
+        "de": "der Cappuccino",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Cappuccino, bitte.",
+          "pl": "Poproszę cappuccino."
+        },
+        "forms": {
+          "plural": "die Cappuccinos"
+        }
+      }
+    },
+    {
+      "id": "kakao",
+      "type": "flashcard",
+      "front": {
+        "pl": "kakao",
+        "image": {
+          "path": "media/kakao.png",
+          "altPl": "Kakao"
+        }
+      },
+      "back": {
+        "de": "der Kakao",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Kakao, bitte.",
+          "pl": "Poproszę kakao."
+        }
+      }
+    },
+    {
+      "id": "wasser",
+      "type": "flashcard",
+      "front": {
+        "pl": "woda",
+        "image": {
+          "path": "media/wasser.png",
+          "altPl": "Woda"
+        }
+      },
+      "back": {
+        "de": "das Wasser",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Wasser, bitte.",
+          "pl": "Poproszę wodę."
+        }
+      }
+    },
+    {
+      "id": "mineralwasser",
+      "type": "flashcard",
+      "front": {
+        "pl": "woda mineralna",
+        "image": {
+          "path": "media/mineralwasser.png",
+          "altPl": "Woda mineralna"
+        }
+      },
+      "back": {
+        "de": "das Mineralwasser",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Mineralwasser, bitte.",
+          "pl": "Poproszę wodę mineralną."
+        }
+      }
+    },
+    {
+      "id": "saft",
+      "type": "flashcard",
+      "front": {
+        "pl": "sok",
+        "image": {
+          "path": "media/saft.png",
+          "altPl": "Sok"
+        }
+      },
+      "back": {
+        "de": "der Saft",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Saft, bitte.",
+          "pl": "Poproszę sok."
+        },
+        "forms": {
+          "plural": "die Säfte"
+        }
+      }
+    },
+    {
+      "id": "apfelsaft",
+      "type": "flashcard",
+      "front": {
+        "pl": "sok jabłkowy",
+        "image": {
+          "path": "media/apfelsaft.png",
+          "altPl": "Sok jabłkowy"
+        }
+      },
+      "back": {
+        "de": "der Apfelsaft",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Apfelsaft, bitte.",
+          "pl": "Poproszę sok jabłkowy."
+        },
+        "forms": {
+          "plural": "die Apfelsäfte"
+        }
+      }
+    },
+    {
+      "id": "orangensaft",
+      "type": "flashcard",
+      "front": {
+        "pl": "sok pomarańczowy",
+        "image": {
+          "path": "media/orangensaft.png",
+          "altPl": "Sok pomarańczowy"
+        }
+      },
+      "back": {
+        "de": "der Orangensaft",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Orangensaft, bitte.",
+          "pl": "Poproszę sok pomarańczowy."
+        },
+        "forms": {
+          "plural": "die Orangensäfte"
+        }
+      }
+    },
+    {
+      "id": "apfelschorle",
+      "type": "flashcard",
+      "front": {
+        "pl": "sok jabłkowy z wodą gazowaną",
+        "image": {
+          "path": "media/apfelschorle.png",
+          "altPl": "Sok jabłkowy z wodą gazowaną"
+        }
+      },
+      "back": {
+        "de": "die Apfelschorle",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Eine Apfelschorle, bitte.",
+          "pl": "Poproszę sok jabłkowy z wodą gazowaną."
+        },
+        "forms": {
+          "plural": "die Apfelschorlen"
+        }
+      }
+    },
+    {
+      "id": "limonade",
+      "type": "flashcard",
+      "front": {
+        "pl": "lemoniada",
+        "image": {
+          "path": "media/limonade.png",
+          "altPl": "Lemoniada"
+        }
+      },
+      "back": {
+        "de": "die Limonade",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Eine Limonade, bitte.",
+          "pl": "Poproszę lemoniadę."
+        },
+        "forms": {
+          "plural": "die Limonaden"
+        }
+      }
+    },
+    {
+      "id": "cola",
+      "type": "flashcard",
+      "front": {
+        "pl": "cola",
+        "image": {
+          "path": "media/cola.png",
+          "altPl": "Cola"
+        }
+      },
+      "back": {
+        "de": "die Cola",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Eine Cola, bitte.",
+          "pl": "Poproszę colę."
+        },
+        "forms": {
+          "plural": "die Colas"
+        }
+      }
+    }
+  ]
+}

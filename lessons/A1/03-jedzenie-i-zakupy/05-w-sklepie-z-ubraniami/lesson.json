@@ -1,0 +1,707 @@
+{
+  "version": 1,
+  "id": "w-sklepie-z-ubraniami",
+  "title": "W sklepie z ubraniami",
+  "objectivePl": "Mówię, jakiego ubrania szukam, pytam o rozmiar i cenę oraz mówię, że ubranie nie pasuje.",
+  "slides": [
+    {
+      "id": "biernik",
+      "type": "note",
+      "title": "Jak powiedzieć, czego szukasz?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Kiedy wchodzisz do sklepu, możesz powiedzieć sprzedawcy, czego szukasz. Użyj czasownika suchen (szukać)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ich suche einen Mantel. — Szukam płaszcza.",
+            "Ich suche eine Jacke. — Szukam kurtki.",
+            "Ich suche ein Hemd. — Szukam koszuli."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Po polsku pytamy „szukam kogo? czego?”. Po niemiecku czasownik suchen wymaga biernika (Akkusativ)."
+        },
+        {
+          "type": "text",
+          "text": "Znasz już biernik z zamawiania jedzenia. Obowiązuje tutaj ta sama zasada."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Rodzaj",
+            "Mianownik",
+            "Biernik"
+          ],
+          "rows": [
+            [
+              "Męski",
+              "ein Mantel",
+              "einen Mantel"
+            ],
+            [
+              "Żeński",
+              "eine Jacke",
+              "eine Jacke"
+            ],
+            [
+              "Nijaki",
+              "ein Hemd",
+              "ein Hemd"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W liczbie pojedynczej tylko w rodzaju męskim rodzajnik nieokreślony zmienia formę z ein na einen."
+        },
+        {
+          "type": "text",
+          "text": "Zwróć uwagę, że niemiecki rodzaj rzeczownika może różnić się od polskiego. Koszula jest po polsku rodzaju żeńskiego, a po niemiecku rodzaju nijakiego — das Hemd."
+        }
+      ]
+    },
+    {
+      "id": "plaszcz",
+      "type": "flashcard",
+      "front": {
+        "pl": "płaszcz",
+        "image": {
+          "path": "media/plaszcz.png",
+          "altPl": "Długi płaszcz z klapami i kieszeniami",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "der Mantel",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ich möchte einen Mantel.",
+          "pl": "Chcę płaszcz."
+        },
+        "forms": {
+          "plural": "die Mäntel"
+        }
+      }
+    },
+    {
+      "id": "kurtka",
+      "type": "flashcard",
+      "front": {
+        "pl": "kurtka",
+        "image": {
+          "path": "media/kurtka.png",
+          "altPl": "Krótka kurtka na suwak",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "die Jacke",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Was kostet die Jacke?",
+          "pl": "Ile kosztuje ta kurtka?"
+        },
+        "forms": {
+          "plural": "die Jacken"
+        }
+      }
+    },
+    {
+      "id": "koszula",
+      "type": "flashcard",
+      "front": {
+        "pl": "koszula",
+        "image": {
+          "path": "media/koszula.png",
+          "altPl": "Koszula z kołnierzykiem i guzikami",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "das Hemd",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ich möchte ein Hemd.",
+          "pl": "Chcę koszulę."
+        },
+        "forms": {
+          "plural": "die Hemden"
+        }
+      }
+    },
+    {
+      "id": "szukac",
+      "type": "flashcard",
+      "front": {
+        "pl": "szukać",
+        "image": {
+          "path": "media/szukac.png",
+          "altPl": "Lupa nad ubraniami",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "suchen",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Ich suche eine Jacke.",
+          "pl": "Szukam kurtki."
+        },
+        "forms": {
+          "exampleForm": "ich suche"
+        }
+      }
+    },
+    {
+      "id": "wybor",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Czego szuka klient?",
+      "textDe": "Guten Tag! Ich suche ein Hemd.",
+      "textPl": "Dzień dobry! Szukam koszuli.",
+      "choices": [
+        {
+          "id": "k",
+          "text": "Kurtki",
+          "textDe": "Eine Jacke."
+        },
+        {
+          "id": "h",
+          "text": "Koszuli",
+          "textDe": "Ein Hemd."
+        },
+        {
+          "id": "m",
+          "text": "Płaszcza",
+          "textDe": "Einen Mantel."
+        }
+      ],
+      "correctChoiceId": "h",
+      "explanationPl": "Ein Hemd oznacza koszulę."
+    },
+    {
+      "id": "szukam-plaszcza",
+      "type": "translation",
+      "promptPl": "Szukam płaszcza.",
+      "answersDe": [
+        "Ich suche einen Mantel."
+      ],
+      "explanationPl": "Po suchen użyj biernika. Ein Mantel zmienia się w einen Mantel."
+    },
+    {
+      "id": "rodzajnik",
+      "type": "note",
+      "title": "Jak zapytać o rozmiar i cenę?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gdy spodoba Ci się konkretne ubranie, możesz zapytać sprzedawcę, czy ma je w Twoim rozmiarze."
+        },
+        {
+          "type": "text",
+          "text": "Haben Sie die Jacke in Größe M? — Czy mają Państwo tę kurtkę w rozmiarze M?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "die Größe — rozmiar",
+            "in Größe M — w rozmiarze M",
+            "in Größe L — w rozmiarze L"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Litery M i L wymawiasz podobnie jak po polsku — „em” i „el”."
+        },
+        {
+          "type": "text",
+          "text": "Rodzajnik określony w bierniku"
+        },
+        {
+          "type": "text",
+          "text": "Gdy mówisz o konkretnym ubraniu, które już widzisz, używasz rodzajnika określonego."
+        },
+        {
+          "type": "text",
+          "text": "Po czasowniku haben rzeczownik oznaczający to, co ktoś ma, występuje w bierniku."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Rodzaj",
+            "Mianownik",
+            "Biernik"
+          ],
+          "rows": [
+            [
+              "Męski",
+              "der Mantel",
+              "den Mantel"
+            ],
+            [
+              "Żeński",
+              "die Jacke",
+              "die Jacke"
+            ],
+            [
+              "Nijaki",
+              "das Hemd",
+              "das Hemd"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tak jak w przypadku rodzajnika nieokreślonego, zmiana dotyczy tylko rodzaju męskiego w liczbie pojedynczej."
+        },
+        {
+          "type": "list",
+          "items": [
+            "ein → einen",
+            "der → den"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Porównaj dwa zdania."
+        },
+        {
+          "type": "text",
+          "text": "Haben Sie den Mantel in Größe M? — Czy mają Państwo ten płaszcz w rozmiarze M?"
+        },
+        {
+          "type": "text",
+          "text": "Was kostet der Mantel? — Ile kosztuje ten płaszcz?"
+        },
+        {
+          "type": "text",
+          "text": "W pierwszym zdaniu pytasz, co sprzedawca ma. Dlatego używasz biernika — den Mantel."
+        },
+        {
+          "type": "text",
+          "text": "W drugim zdaniu to płaszcz kosztuje określoną kwotę. Jest podmiotem zdania, dlatego używasz mianownika — der Mantel."
+        },
+        {
+          "type": "text",
+          "text": "Dwa sposoby pytania o cenę"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Wie viel kostet die Jacke? — Ile kosztuje ta kurtka?",
+            "Was kostet die Jacke? — Ile kosztuje ta kurtka?"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Oba pytania znaczą tutaj to samo."
+        }
+      ]
+    },
+    {
+      "id": "rozmiar",
+      "type": "flashcard",
+      "front": {
+        "pl": "rozmiar",
+        "image": {
+          "path": "media/rozmiar.png",
+          "altPl": "Miarka i metki różnej wielkości",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "die Größe",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Größe M oder L?",
+          "pl": "Rozmiar M czy L?"
+        },
+        "forms": {
+          "plural": "die Größen"
+        }
+      }
+    },
+    {
+      "id": "rozmiar-m",
+      "type": "flashcard",
+      "front": {
+        "pl": "w rozmiarze M",
+        "image": {
+          "path": "media/rozmiar-m.png",
+          "altPl": "Zaznaczona środkowa metka",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "in Größe M",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Ich suche ein Hemd in Größe M.",
+          "pl": "Szukam koszuli w rozmiarze M."
+        }
+      }
+    },
+    {
+      "id": "dostepnosc",
+      "type": "flashcard",
+      "front": {
+        "pl": "Czy mają Państwo tę kurtkę w rozmiarze M?",
+        "image": {
+          "path": "media/dostepnosc.png",
+          "altPl": "Kurtka z metką i znakiem zapytania",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "Haben Sie die Jacke in Größe M?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Haben Sie die Jacke in Größe M? — Ja.",
+          "pl": "Czy mają Państwo tę kurtkę w rozmiarze M? — Tak."
+        }
+      }
+    },
+    {
+      "id": "cena",
+      "type": "flashcard",
+      "front": {
+        "pl": "Ile kosztuje ta kurtka?",
+        "image": {
+          "path": "media/cena.png",
+          "altPl": "Kurtka z zawieszką cenową i monetą",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "Was kostet die Jacke?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Was kostet die Jacke? — Fünfzig Euro.",
+          "pl": "Ile kosztuje ta kurtka? — Pięćdziesiąt euro."
+        }
+      }
+    },
+    {
+      "id": "kwota",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Ile euro kosztuje koszula? Wpisz kwotę.",
+      "utterances": [
+        {
+          "role": "klient",
+          "textDe": "Haben Sie das Hemd in Größe L?",
+          "textPl": "Czy mają Państwo tę koszulę w rozmiarze L?"
+        },
+        {
+          "role": "obsługa",
+          "textDe": "Ja.",
+          "textPl": "Tak."
+        },
+        {
+          "role": "klient",
+          "textDe": "Wie viel kostet das Hemd?",
+          "textPl": "Ile kosztuje ta koszula?"
+        },
+        {
+          "role": "obsługa",
+          "textDe": "Das Hemd kostet dreißig Euro.",
+          "textPl": "Ta koszula kosztuje trzydzieści euro."
+        }
+      ],
+      "answers": [
+        "30",
+        "30 Euro",
+        "30 €",
+        "30€",
+        "30,00",
+        "30,00 Euro",
+        "30,00 €",
+        "30,00€",
+        "30.00",
+        "30.00 Euro",
+        "30.00 €",
+        "30.00€",
+        "dreißig",
+        "dreißig Euro",
+        "dreißig €",
+        "dreißig€"
+      ],
+      "explanationPl": "Dreißig Euro to 30 euro."
+    },
+    {
+      "id": "rozmiar-plaszcza",
+      "type": "translation",
+      "promptPl": "Czy mają Państwo ten płaszcz w rozmiarze M? (Użyj Sie.)",
+      "answersDe": [
+        "Haben Sie den Mantel in Größe M?",
+        "Haben Sie den Mantel in der Größe M?",
+        "Haben Sie den Mantel in M?",
+        "Haben Sie diesen Mantel in Größe M?",
+        "Haben Sie diesen Mantel in der Größe M?",
+        "Haben Sie diesen Mantel in M?"
+      ],
+      "explanationPl": "Po haben użyj biernika. Der Mantel zmienia się w den Mantel."
+    },
+    {
+      "id": "cena-plaszcza",
+      "type": "pronunciation",
+      "targetDe": "Was kostet der Mantel?"
+    },
+    {
+      "id": "przymierzalnia",
+      "type": "note",
+      "title": "Co powiedzieć po przymierzeniu?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Po przymierzeniu ubrania sprzedawca może zapytać, czy ubranie pasuje."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Po niemiecku",
+            "Po polsku"
+          ],
+          "rows": [
+            [
+              "Passt das?",
+              "Czy to pasuje?"
+            ],
+            [
+              "Ja, das passt.",
+              "Tak, pasuje."
+            ],
+            [
+              "Nein, das passt nicht.",
+              "Nie, to nie pasuje."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Czasownik passen oznacza tutaj „pasować”, na przykład pod względem rozmiaru."
+        },
+        {
+          "type": "text",
+          "text": "Jak zaprzeczać za pomocą nicht?"
+        },
+        {
+          "type": "text",
+          "text": "Słowo nicht oznacza „nie”. Możesz nim zaprzeczyć temu, co wyraża czasownik."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Das passt. — To pasuje.",
+            "Das passt nicht. — To nie pasuje."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W tym prostym zdaniu wystarczy dodać nicht na końcu."
+        },
+        {
+          "type": "text",
+          "text": "Kein czy nicht?"
+        },
+        {
+          "type": "text",
+          "text": "Z poprzednich lekcji znasz już przeczenie kein. Porównaj dwa przykłady."
+        },
+        {
+          "type": "text",
+          "text": "Ich möchte keinen Mantel. — Nie chcę płaszcza."
+        },
+        {
+          "type": "text",
+          "text": "Zaprzeczasz rzeczownikowi. Zamiast einen Mantel używasz keinen Mantel."
+        },
+        {
+          "type": "text",
+          "text": "Das passt nicht. — To nie pasuje."
+        },
+        {
+          "type": "text",
+          "text": "Zaprzeczasz temu, że ubranie pasuje. Używasz nicht."
+        }
+      ]
+    },
+    {
+      "id": "pasowac",
+      "type": "flashcard",
+      "front": {
+        "pl": "pasować (o ubraniu)",
+        "image": {
+          "path": "media/pasowac.png",
+          "altPl": "Kurtka między dwiema strzałkami",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "passen",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Die Jacke passt.",
+          "pl": "Kurtka pasuje."
+        },
+        "forms": {
+          "exampleForm": "passt"
+        }
+      }
+    },
+    {
+      "id": "nie",
+      "type": "flashcard",
+      "front": {
+        "pl": "nie (przeczenie w zdaniu)",
+        "image": {
+          "path": "media/nie.png",
+          "altPl": "Czerwone przekreślone koło",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "nicht",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Das Hemd passt nicht.",
+          "pl": "Koszula nie pasuje."
+        }
+      }
+    },
+    {
+      "id": "czy-pasuje",
+      "type": "flashcard",
+      "front": {
+        "pl": "Czy to pasuje?",
+        "image": {
+          "path": "media/czy-pasuje.png",
+          "altPl": "Koszula ze znakiem zapytania",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "Passt das?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Passt das? — Ja.",
+          "pl": "Czy to pasuje? — Tak."
+        }
+      }
+    },
+    {
+      "id": "pasuje",
+      "type": "flashcard",
+      "front": {
+        "pl": "To pasuje.",
+        "image": {
+          "path": "media/pasuje.png",
+          "altPl": "Koszula z zielonym znakiem potwierdzenia",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "Das passt.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Ja, das passt.",
+          "pl": "Tak, to pasuje."
+        }
+      }
+    },
+    {
+      "id": "nie-pasuje",
+      "type": "flashcard",
+      "front": {
+        "pl": "To nie pasuje.",
+        "image": {
+          "path": "media/nie-pasuje.png",
+          "altPl": "Koszula z czerwonym krzyżykiem",
+          "credit": "Autorska ilustracja do lekcji Wurst 3.5."
+        }
+      },
+      "back": {
+        "de": "Das passt nicht.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Das passt nicht. Haben Sie das Hemd in Größe L?",
+          "pl": "To nie pasuje. Czy mają Państwo tę koszulę w rozmiarze L?"
+        }
+      }
+    },
+    {
+      "id": "reakcja",
+      "type": "listening",
+      "mode": "respond",
+      "promptPl": "Posłuchaj sprzedawcy i wybierz odpowiedź na jego pytanie.",
+      "textDe": "Passt die Jacke?",
+      "textPl": "Czy kurtka pasuje?",
+      "choices": [
+        {
+          "id": "m",
+          "text": "In Größe M, bitte.",
+          "textPl": "W rozmiarze M, proszę."
+        },
+        {
+          "id": "k",
+          "text": "Mit Karte, bitte.",
+          "textPl": "Kartą, proszę."
+        },
+        {
+          "id": "n",
+          "text": "Nein, das passt nicht.",
+          "textPl": "Nie, to nie pasuje."
+        }
+      ],
+      "correctChoiceId": "n",
+      "explanationPl": "Passt die Jacke? to pytanie o to, czy kurtka pasuje."
+    },
+    {
+      "id": "odmowa",
+      "type": "pronunciation",
+      "targetDe": "Nein, das passt nicht.",
+      "acceptedTranscripts": [
+        "Nein das passt nicht."
+      ]
+    },
+    {
+      "id": "szukam-koszuli",
+      "type": "translation",
+      "promptPl": "Wchodzisz do sklepu. Powiedz po niemiecku „Szukam koszuli”.",
+      "answersDe": [
+        "Ich suche ein Hemd."
+      ],
+      "explanationPl": "Hemd jest rodzaju nijakiego. W bierniku pozostaje ein Hemd."
+    },
+    {
+      "id": "rozmiar-koszuli",
+      "type": "translation",
+      "promptPl": "Czy mają Państwo tę koszulę w rozmiarze L? (Użyj Sie.)",
+      "answersDe": [
+        "Haben Sie das Hemd in Größe L?",
+        "Haben Sie das Hemd in der Größe L?",
+        "Haben Sie das Hemd in L?",
+        "Haben Sie dieses Hemd in Größe L?",
+        "Haben Sie dieses Hemd in der Größe L?",
+        "Haben Sie dieses Hemd in L?"
+      ],
+      "explanationPl": "Po haben użyj biernika. Das Hemd zachowuje formę das Hemd."
+    },
+    {
+      "id": "cena-koszuli",
+      "type": "translation",
+      "promptPl": "Ile kosztuje ta koszula?",
+      "answersDe": [
+        "Was kostet das Hemd?",
+        "Wie viel kostet das Hemd?",
+        "Was kostet dieses Hemd?",
+        "Wie viel kostet dieses Hemd?"
+      ],
+      "explanationPl": "O cenę możesz zapytać zarówno za pomocą was, jak i wie viel."
+    }
+  ]
+}

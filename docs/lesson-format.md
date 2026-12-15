@@ -16,6 +16,8 @@ Każdy slajd ma obowiązkowe pola `id` i `type`. Identyfikator slajdu jest unika
 
 Typy mogą się powtarzać w dowolnej kolejności. Lekcja może zawierać kilka notatek i fiszek przeplatanych ćwiczeniami. Każdy slajd ma własne `id`, także gdy jego `type` się powtarza.
 
+W module [Słownictwo](vocabulary.md) wszystkie elementy `slides` mają typ `flashcard`. Obowiązują te same pola, w tym obraz, przykład i tłumaczenie. Dla rzeczowników dodajemy używaną w danym znaczeniu liczbę mnogą, np. `die Erdbeere` → `die Erdbeeren`. Przy nazwach substancji takich jak `die Butter` pomijamy liczbę mnogą. Zalecany moment nauki zapisujemy w sylabusie.
+
 ## Typy slajdów
 
 ### `note` — notatka teoretyczna

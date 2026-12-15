@@ -5,6 +5,7 @@ Format lekcji v1
 Wurst to aplikacja terminalowa w Pythonie do nauki niemieckiego od zera do A1. Uczeń otwiera lekcję z menu, przechodzi przez jej slajdy i zalicza wszystkie ćwiczenia. Codex przygotowuje treść lekcji za pomocą skilla, a Wurst odczytuje zatwierdzone pliki.
 
 - [Syllabus](syllabus.md) określa kolejność, cele i zakres lekcji.
+- [Słownictwo A1](vocabulary.md) określa zakres opcjonalnych zestawów fiszek i ich powiązania z kursem głównym.
 - [Format lekcji JSON](lesson-format.md) definiuje pola wszystkich typów slajdów.
 - [Sprawdziany po kursie](evaluation.md) zawierają zewnętrzne materiały do oceny postępów.
 
@@ -17,6 +18,14 @@ Wurst to aplikacja terminalowa w Pythonie do nauki niemieckiego od zera do A1. U
 5. **Zapis po akceptacji.** Codex zapisuje zaakceptowany JSON wraz z obrazami w katalogu danej lekcji. Po zmianach merytorycznych skontrolowanych w review użytkownik akceptuje aktualną wersję przed zapisem.
 
 Układ katalogów to `lessons/<poziom>/<moduł>/<lekcja>/lesson.json`, np. `lessons/A1/01-pierwsze-rozmowy/01-w-bistro/lesson.json`. Obrazy w `media/` są obok pliku lekcji. Numery katalogów ustalają kolejność modułów i lekcji, a stałe `id` z JSON-a identyfikują lekcję w postępach. Lekcje ze starszego układu bez katalogu poziomu są wczytywane jako A1.
+
+## Opcjonalny moduł Słownictwo · plan
+
+Zestawy trafią do osobnego modułu na końcu listy A1, np. S10 do `lessons/A1/09-slownictwo/10-owoce/lesson.json` z ID `slownictwo-owoce`. Numer katalogu ustala miejsce na liście. Uczeń może wybrać dowolny zestaw od początku A1. Na odwrocie fiszki uczeń ma móc odsłuchać hasło i zdanie przykładowe. Klawisz `g` ma uruchamiać grę dla wskazanego zestawu lub całego modułu.
+
+Przy przygotowaniu zestawu stosujemy te same etapy recenzji i akceptacji. W planie podajemy cel, lekcję odniesienia, nowe hasła z tłumaczeniami oraz osobno hasła znane. Wybieramy zwykle 15–25 kart. Krótszy zestaw wystarczy, gdy kolejne słowa byłyby rzadkie lub wykraczały poza temat. Przykłady wykorzystują konstrukcje znane po wskazanej lekcji i słowa z kursu głównego lub bieżącego zestawu. Uczeń może pominąć dowolną paczkę, więc kolejne lekcje główne wprowadzają potrzebne im słowa samodzielnie.
+
+W obrębie zestawu każde znaczenie występuje raz. Dla pełnego obrazu tematu można powtórzyć kartę z kursu głównego, np. *der Apfel* z 3.3 w S10. Zachowujemy zgodność tłumaczenia i form. Zaliczenie zestawu zapisujemy pod jego własnym ID. [Rejestr](lesson-progress.md) liczy opublikowane zestawy osobno od lekcji głównych. Wspólne śledzenie znajomości hasła w różnych lekcjach pozostaje pomysłem na dalszy rozwój.
 
 ## Aplikacja i nawigacja
 
