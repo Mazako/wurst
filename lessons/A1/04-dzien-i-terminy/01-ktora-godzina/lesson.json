@@ -1,0 +1,1434 @@
+{
+  "version": 1,
+  "id": "ktora-godzina",
+  "title": "Która godzina?",
+  "objectivePl": "Pytam o aktualną godzinę, podaję ją, rozumiem ze słuchu i określam porę dnia.",
+  "slides": [
+    {
+      "id": "pytanie-o-godzine",
+      "type": "note",
+      "title": "Jak zapytać o godzinę?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W języku niemieckim możesz zapytać o aktualną godzinę na dwa sposoby."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Wie spät ist es?",
+              "Która godzina?"
+            ],
+            [
+              "Wie viel Uhr ist es?",
+              "Która godzina?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Odpowiedź rozpoczynamy od Es ist, a następnie podajemy liczbę i słowo Uhr. Es pełni tutaj funkcję bezosobową, której po polsku w tym zdaniu nie tłumaczymy."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Es ist ein Uhr.",
+              "Jest pierwsza."
+            ],
+            [
+              "Es ist zwei Uhr.",
+              "Jest druga."
+            ],
+            [
+              "Es ist sieben Uhr.",
+              "Jest siódma."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Przy podawaniu pierwszej godziny używamy formy ein Uhr. Przed słowem Uhr pomijamy końcowe „s” z eins."
+        },
+        {
+          "type": "text",
+          "text": "Słowo Uhr przy podawaniu godziny pozostaje w liczbie pojedynczej."
+        }
+      ]
+    },
+    {
+      "id": "uhr",
+      "type": "flashcard",
+      "front": {
+        "pl": "zegar, zegarek",
+        "image": {
+          "path": "media/uhr.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "die Uhr",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Das ist eine Uhr.",
+          "pl": "To jest zegar."
+        },
+        "forms": {
+          "plural": "die Uhren"
+        }
+      }
+    },
+    {
+      "id": "spaet",
+      "type": "flashcard",
+      "front": {
+        "pl": "późno",
+        "image": {
+          "path": "media/spaet.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "spät",
+        "partOfSpeech": "adverb",
+        "example": {
+          "de": "Es ist spät.",
+          "pl": "Jest późno."
+        }
+      }
+    },
+    {
+      "id": "es",
+      "type": "flashcard",
+      "front": {
+        "pl": "zaimek bezosobowy używany w określeniu godziny",
+        "image": {
+          "path": "media/es.png",
+          "altPl": "Pusty wyświetlacz godziny",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "es",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist drei Uhr.",
+          "pl": "Jest trzecia."
+        }
+      }
+    },
+    {
+      "id": "wie-viel",
+      "type": "flashcard",
+      "front": {
+        "pl": "ile?",
+        "image": {
+          "path": "media/wie-viel.png",
+          "altPl": "Monety i znak zapytania",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "wie viel?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie viel kostet eine Suppe?",
+          "pl": "Ile kosztuje zupa?"
+        }
+      }
+    },
+    {
+      "id": "wie-spaet",
+      "type": "flashcard",
+      "front": {
+        "pl": "Która godzina? (z użyciem słowa „późno”)",
+        "image": {
+          "path": "media/wie-spaet.png",
+          "altPl": "Zegar i znak zapytania",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "Wie spät ist es?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie spät ist es? Es ist vier Uhr.",
+          "pl": "Która godzina? Jest czwarta."
+        }
+      }
+    },
+    {
+      "id": "wie-viel-uhr",
+      "type": "flashcard",
+      "front": {
+        "pl": "Która godzina? (z użyciem słowa „zegar”)",
+        "image": {
+          "path": "media/wie-viel-uhr.png",
+          "altPl": "Zegar i znak zapytania",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "Wie viel Uhr ist es?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wie viel Uhr ist es? Es ist fünf Uhr.",
+          "pl": "Która godzina? Jest piąta."
+        }
+      }
+    },
+    {
+      "id": "ein-uhr",
+      "type": "flashcard",
+      "front": {
+        "pl": "pierwsza godzina",
+        "image": {
+          "path": "media/ein-uhr.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "ein Uhr",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist ein Uhr.",
+          "pl": "Jest pierwsza."
+        }
+      }
+    },
+    {
+      "id": "es-ist-uhr",
+      "type": "flashcard",
+      "front": {
+        "pl": "Jest godzina… (wzór zdania)",
+        "image": {
+          "path": "media/es-ist-uhr.png",
+          "altPl": "Pusty wyświetlacz godziny",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "Es ist ... Uhr.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist sechs Uhr.",
+          "pl": "Jest szósta."
+        }
+      }
+    },
+    {
+      "id": "elf",
+      "type": "flashcard",
+      "front": {
+        "pl": "jedenaście",
+        "image": {
+          "path": "media/elf.png",
+          "altPl": "Liczba 11",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "elf",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist elf Uhr.",
+          "pl": "Jest jedenasta."
+        }
+      }
+    },
+    {
+      "id": "zwoelf",
+      "type": "flashcard",
+      "front": {
+        "pl": "dwanaście",
+        "image": {
+          "path": "media/zwoelf.png",
+          "altPl": "Liczba 12",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "zwölf",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist zwölf Uhr.",
+          "pl": "Jest dwunasta."
+        }
+      }
+    },
+    {
+      "id": "pelna-godzina",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Es ist neun Uhr.",
+      "textPl": "Jest dziewiąta.",
+      "promptPl": "Wpisz numer usłyszanej godziny (1–12).",
+      "answers": [
+        "9",
+        "09",
+        "9:00",
+        "09:00"
+      ]
+    },
+    {
+      "id": "przetlumacz-pytanie",
+      "type": "translation",
+      "promptPl": "Która godzina?",
+      "answersDe": [
+        "Wie spät ist es?",
+        "Wie viel Uhr ist es?"
+      ]
+    },
+    {
+      "id": "powiedz-pierwsza",
+      "type": "pronunciation",
+      "targetDe": "Es ist ein Uhr.",
+      "acceptedTranscripts": [
+        "Es ist 1 Uhr.",
+        "Es ist 1:00 Uhr."
+      ]
+    },
+    {
+      "id": "liczby",
+      "type": "note",
+      "title": "Liczby powyżej dwunastu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Do podawania godzin i minut potrzebujesz również większych liczb. Liczby od 13 do 19 tworzymy zazwyczaj przez dodanie zehn do liczby oznaczającej jedności."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Liczba",
+            "Niemiecki"
+          ],
+          "rows": [
+            [
+              "13",
+              "dreizehn"
+            ],
+            [
+              "14",
+              "vierzehn"
+            ],
+            [
+              "15",
+              "fünfzehn"
+            ],
+            [
+              "16",
+              "sechzehn"
+            ],
+            [
+              "17",
+              "siebzehn"
+            ],
+            [
+              "18",
+              "achtzehn"
+            ],
+            [
+              "19",
+              "neunzehn"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Zapamiętaj skrócone formy sechzehn i siebzehn."
+        },
+        {
+          "type": "text",
+          "text": "W liczbach od 21 do 59, które mają jedności, najpierw wypowiadamy jedności, następnie und, a na końcu dziesiątki. Dla jedności 1 używamy ein."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Liczba",
+            "Niemiecki"
+          ],
+          "rows": [
+            [
+              "20",
+              "zwanzig"
+            ],
+            [
+              "21",
+              "einundzwanzig"
+            ],
+            [
+              "22",
+              "zweiundzwanzig"
+            ],
+            [
+              "23",
+              "dreiundzwanzig"
+            ],
+            [
+              "24",
+              "vierundzwanzig"
+            ],
+            [
+              "30",
+              "dreißig"
+            ],
+            [
+              "40",
+              "vierzig"
+            ],
+            [
+              "45",
+              "fünfundvierzig"
+            ],
+            [
+              "50",
+              "fünfzig"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Fünfundvierzig dosłownie oznacza „pięć i czterdzieści”."
+        }
+      ]
+    },
+    {
+      "id": "liczba-13",
+      "type": "flashcard",
+      "front": {
+        "pl": "trzynaście",
+        "image": {
+          "path": "media/liczba-13.png",
+          "altPl": "Liczba 13",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "dreizehn",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist dreizehn Uhr.",
+          "pl": "Jest 13:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-14",
+      "type": "flashcard",
+      "front": {
+        "pl": "czternaście",
+        "image": {
+          "path": "media/liczba-14.png",
+          "altPl": "Liczba 14",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "vierzehn",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist vierzehn Uhr.",
+          "pl": "Jest 14:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-15",
+      "type": "flashcard",
+      "front": {
+        "pl": "piętnaście",
+        "image": {
+          "path": "media/liczba-15.png",
+          "altPl": "Liczba 15",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "fünfzehn",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist fünfzehn Uhr.",
+          "pl": "Jest 15:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-16",
+      "type": "flashcard",
+      "front": {
+        "pl": "szesnaście",
+        "image": {
+          "path": "media/liczba-16.png",
+          "altPl": "Liczba 16",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "sechzehn",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist sechzehn Uhr.",
+          "pl": "Jest 16:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-17",
+      "type": "flashcard",
+      "front": {
+        "pl": "siedemnaście",
+        "image": {
+          "path": "media/liczba-17.png",
+          "altPl": "Liczba 17",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "siebzehn",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist siebzehn Uhr.",
+          "pl": "Jest 17:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-18",
+      "type": "flashcard",
+      "front": {
+        "pl": "osiemnaście",
+        "image": {
+          "path": "media/liczba-18.png",
+          "altPl": "Liczba 18",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "achtzehn",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist achtzehn Uhr.",
+          "pl": "Jest 18:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-19",
+      "type": "flashcard",
+      "front": {
+        "pl": "dziewiętnaście",
+        "image": {
+          "path": "media/liczba-19.png",
+          "altPl": "Liczba 19",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "neunzehn",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist neunzehn Uhr.",
+          "pl": "Jest 19:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-21",
+      "type": "flashcard",
+      "front": {
+        "pl": "dwadzieścia jeden",
+        "image": {
+          "path": "media/liczba-21.png",
+          "altPl": "Liczba 21",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "einundzwanzig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist einundzwanzig Uhr.",
+          "pl": "Jest 21:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-22",
+      "type": "flashcard",
+      "front": {
+        "pl": "dwadzieścia dwa",
+        "image": {
+          "path": "media/liczba-22.png",
+          "altPl": "Liczba 22",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "zweiundzwanzig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist zweiundzwanzig Uhr.",
+          "pl": "Jest 22:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-23",
+      "type": "flashcard",
+      "front": {
+        "pl": "dwadzieścia trzy",
+        "image": {
+          "path": "media/liczba-23.png",
+          "altPl": "Liczba 23",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "dreiundzwanzig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist dreiundzwanzig Uhr.",
+          "pl": "Jest 23:00."
+        }
+      }
+    },
+    {
+      "id": "liczba-24",
+      "type": "flashcard",
+      "front": {
+        "pl": "dwadzieścia cztery",
+        "image": {
+          "path": "media/liczba-24.png",
+          "altPl": "Liczba 24",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "vierundzwanzig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist acht Uhr vierundzwanzig.",
+          "pl": "Jest 8:24."
+        }
+      }
+    },
+    {
+      "id": "liczba-40",
+      "type": "flashcard",
+      "front": {
+        "pl": "czterdzieści",
+        "image": {
+          "path": "media/liczba-40.png",
+          "altPl": "Liczba 40",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "vierzig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist acht Uhr vierzig.",
+          "pl": "Jest 8:40."
+        }
+      }
+    },
+    {
+      "id": "liczba-45",
+      "type": "flashcard",
+      "front": {
+        "pl": "czterdzieści pięć",
+        "image": {
+          "path": "media/liczba-45.png",
+          "altPl": "Liczba 45",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "fünfundvierzig",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist acht Uhr fünfundvierzig.",
+          "pl": "Jest 8:45."
+        }
+      }
+    },
+    {
+      "id": "und",
+      "type": "flashcard",
+      "front": {
+        "pl": "i",
+        "image": {
+          "path": "media/und.png",
+          "altPl": "Ilustracja symbolu +",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "und",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Ein Tee und ein Salat, bitte.",
+          "pl": "Poproszę herbatę i sałatkę."
+        }
+      }
+    },
+    {
+      "id": "rozpoznaj-liczbe",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Sechzehn Euro.",
+      "textPl": "Szesnaście euro.",
+      "promptPl": "Ile euro słyszysz? Zapisz liczbę cyframi.",
+      "answers": [
+        "16"
+      ]
+    },
+    {
+      "id": "godziny-minuty",
+      "type": "note",
+      "title": "Godziny i minuty",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W rozkładach jazdy, programach telewizyjnych i oficjalnych informacjach często stosujemy zegar 24-godzinny. W codziennych rozmowach spotkasz także zegar 12-godzinny."
+        },
+        {
+          "type": "text",
+          "text": "Najpierw podajemy godzinę, następnie Uhr, a potem liczbę minut."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Godzina",
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "08:05",
+              "Es ist acht Uhr fünf.",
+              "Jest ósma pięć."
+            ],
+            [
+              "08:15",
+              "Es ist acht Uhr fünfzehn.",
+              "Jest ósma piętnaście."
+            ],
+            [
+              "08:30",
+              "Es ist acht Uhr dreißig.",
+              "Jest ósma trzydzieści."
+            ],
+            [
+              "08:45",
+              "Es ist acht Uhr fünfundvierzig.",
+              "Jest ósma czterdzieści pięć."
+            ],
+            [
+              "14:00",
+              "Es ist vierzehn Uhr.",
+              "Jest czternasta."
+            ],
+            [
+              "22:00",
+              "Es ist zweiundzwanzig Uhr.",
+              "Jest dwudziesta druga."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Przy podawaniu pięciu minut wystarczy powiedzieć fünf. Północ możemy określić jako null Uhr (00:00). Godzina 24:00 oznacza koniec danego dnia."
+        }
+      ]
+    },
+    {
+      "id": "godzina-pietnascie",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Es ist vierzehn Uhr fünfzehn.",
+      "textPl": "Jest 14:15.",
+      "promptPl": "Wpisz godzinę w formacie GG:MM.",
+      "answers": [
+        "14:15"
+      ],
+      "explanationPl": "Fünfzehn znaczy 15, pięćdziesiąt to fünfzig."
+    },
+    {
+      "id": "godzina-wieczor",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Es ist zweiundzwanzig Uhr fünf.",
+      "textPl": "Jest 22:05.",
+      "promptPl": "Wpisz godzinę w formacie GG:MM.",
+      "answers": [
+        "22:05",
+        "22:5"
+      ]
+    },
+    {
+      "id": "godzina-trzydziesci",
+      "type": "translation",
+      "promptPl": "Jest 8:30. Użyj pełnego zapisu z Uhr. Liczby zapisz słownie.",
+      "answersDe": [
+        "Es ist acht Uhr dreißig."
+      ]
+    },
+    {
+      "id": "potoczna-godzina",
+      "type": "note",
+      "title": "Wpół do dziewiątej i za kwadrans dziewiąta",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W rozmowach często określamy godzinę za pomocą połowy godziny lub kwadransa."
+        },
+        {
+          "type": "text",
+          "text": "Słowo halb oznacza połowę. W wyrażeniu halb neun chodzi o połowę drogi do dziewiątej godziny, czyli 8:30."
+        },
+        {
+          "type": "text",
+          "text": "Słowo nach oznacza tutaj „po”, a vor oznacza „przed”."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Godzina",
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "8:15",
+              "Viertel nach acht",
+              "Kwadrans po ósmej"
+            ],
+            [
+              "8:30",
+              "halb neun",
+              "Wpół do dziewiątej"
+            ],
+            [
+              "8:45",
+              "Viertel vor neun",
+              "Za kwadrans dziewiąta"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W różnych regionach niemieckojęzycznych możesz spotkać również inne sposoby określania kwadransów."
+        }
+      ]
+    },
+    {
+      "id": "halb",
+      "type": "flashcard",
+      "front": {
+        "pl": "pół (w określeniach godziny)",
+        "image": {
+          "path": "media/halb.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "halb",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist halb sechs.",
+          "pl": "Jest wpół do szóstej."
+        }
+      }
+    },
+    {
+      "id": "viertel",
+      "type": "flashcard",
+      "front": {
+        "pl": "ćwierć, kwadrans",
+        "image": {
+          "path": "media/viertel.png",
+          "altPl": "Ilustracja symbolu ¼",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "das Viertel",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Es ist Viertel nach acht.",
+          "pl": "Jest kwadrans po ósmej."
+        },
+        "forms": {
+          "plural": "die Viertel"
+        }
+      }
+    },
+    {
+      "id": "nach",
+      "type": "flashcard",
+      "front": {
+        "pl": "po (w określeniach godziny)",
+        "image": {
+          "path": "media/nach.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "nach",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist Viertel nach sieben.",
+          "pl": "Jest kwadrans po siódmej."
+        }
+      }
+    },
+    {
+      "id": "vor",
+      "type": "flashcard",
+      "front": {
+        "pl": "przed (w określeniach godziny)",
+        "image": {
+          "path": "media/vor.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "vor",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist Viertel vor sieben.",
+          "pl": "Jest za kwadrans siódma."
+        }
+      }
+    },
+    {
+      "id": "halb-neun",
+      "type": "flashcard",
+      "front": {
+        "pl": "wpół do dziewiątej",
+        "image": {
+          "path": "media/halb-neun.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "halb neun",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist halb neun.",
+          "pl": "Jest wpół do dziewiątej."
+        }
+      }
+    },
+    {
+      "id": "viertel-nach-acht",
+      "type": "flashcard",
+      "front": {
+        "pl": "kwadrans po ósmej",
+        "image": {
+          "path": "media/viertel-nach-acht.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "Viertel nach acht",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist Viertel nach acht.",
+          "pl": "Jest kwadrans po ósmej."
+        }
+      }
+    },
+    {
+      "id": "viertel-vor-neun",
+      "type": "flashcard",
+      "front": {
+        "pl": "za kwadrans dziewiąta",
+        "image": {
+          "path": "media/viertel-vor-neun.png",
+          "altPl": "Zegar ze wskazówkami pokazującymi godzinę",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "Viertel vor neun",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist Viertel vor neun.",
+          "pl": "Jest za kwadrans dziewiąta."
+        }
+      }
+    },
+    {
+      "id": "sluch-halb",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Es ist halb zehn.",
+      "textPl": "Jest wpół do dziesiątej.",
+      "promptPl": "Wpisz godzinę na zegarze 12-godzinnym (bez określania pory dnia).",
+      "answers": [
+        "9:30",
+        "09:30"
+      ],
+      "explanationPl": "Halb zehn oznacza połowę godziny przed dziesiątą."
+    },
+    {
+      "id": "sluch-nach",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Es ist Viertel nach drei.",
+      "textPl": "Jest kwadrans po trzeciej.",
+      "promptPl": "Wpisz godzinę na zegarze 12-godzinnym (bez określania pory dnia).",
+      "answers": [
+        "3:15",
+        "03:15"
+      ],
+      "explanationPl": "Nach oznacza tutaj po."
+    },
+    {
+      "id": "sluch-vor",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Es ist Viertel vor elf.",
+      "textPl": "Jest za kwadrans jedenasta.",
+      "promptPl": "Wpisz godzinę na zegarze 12-godzinnym (bez określania pory dnia).",
+      "answers": [
+        "10:45"
+      ],
+      "explanationPl": "Vor oznacza tutaj przed."
+    },
+    {
+      "id": "powiedz-kwadrans",
+      "type": "translation",
+      "promptPl": "Jest za kwadrans siódma. Użyj wyrażenia z Viertel.",
+      "answersDe": [
+        "Es ist Viertel vor sieben.",
+        "Es ist ein Viertel vor sieben.",
+        "Es ist Viertel vor 7.",
+        "Es ist ein Viertel vor 7."
+      ]
+    },
+    {
+      "id": "pory-dnia",
+      "type": "note",
+      "title": "Pory dnia",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Aby sprecyzować godzinę, możesz dodatkowo określić porę dnia."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "der Morgen",
+              "poranek"
+            ],
+            [
+              "der Vormittag",
+              "przedpołudnie"
+            ],
+            [
+              "der Mittag",
+              "południe"
+            ],
+            [
+              "der Nachmittag",
+              "popołudnie"
+            ],
+            [
+              "der Abend",
+              "wieczór"
+            ],
+            [
+              "die Nacht",
+              "noc"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Do określania pory dnia wykorzystujemy następujące zwroty. Przed większością nazw pór dnia używamy am. Na określenie pory nocnej używamy in der Nacht."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "am Morgen",
+              "rano"
+            ],
+            [
+              "am Vormittag",
+              "przed południem"
+            ],
+            [
+              "am Mittag",
+              "w południe"
+            ],
+            [
+              "am Nachmittag",
+              "po południu"
+            ],
+            [
+              "am Abend",
+              "wieczorem"
+            ],
+            [
+              "in der Nacht",
+              "w nocy"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Es ist sieben Uhr am Morgen. — Jest siódma rano."
+        },
+        {
+          "type": "text",
+          "text": "Es ist sieben Uhr am Abend. — Jest siódma wieczorem."
+        }
+      ]
+    },
+    {
+      "id": "morgen",
+      "type": "flashcard",
+      "front": {
+        "pl": "poranek",
+        "image": {
+          "path": "media/morgen.png",
+          "altPl": "Krajobraz o porze dnia, godzina 6",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "der Morgen",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Es ist sechs Uhr am Morgen.",
+          "pl": "Jest 6:00 (rano)."
+        },
+        "forms": {
+          "plural": "die Morgen"
+        }
+      }
+    },
+    {
+      "id": "vormittag",
+      "type": "flashcard",
+      "front": {
+        "pl": "przedpołudnie",
+        "image": {
+          "path": "media/vormittag.png",
+          "altPl": "Krajobraz o porze dnia, godzina 10",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "der Vormittag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Es ist zehn Uhr am Vormittag.",
+          "pl": "Jest 10:00 (przed południem)."
+        },
+        "forms": {
+          "plural": "die Vormittage"
+        }
+      }
+    },
+    {
+      "id": "mittag",
+      "type": "flashcard",
+      "front": {
+        "pl": "południe",
+        "image": {
+          "path": "media/mittag.png",
+          "altPl": "Krajobraz o porze dnia, godzina 12",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "der Mittag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Es ist zwölf Uhr am Mittag.",
+          "pl": "Jest 12:00 (w południe)."
+        },
+        "forms": {
+          "plural": "die Mittage"
+        }
+      }
+    },
+    {
+      "id": "nachmittag",
+      "type": "flashcard",
+      "front": {
+        "pl": "popołudnie",
+        "image": {
+          "path": "media/nachmittag.png",
+          "altPl": "Krajobraz o porze dnia, godzina 15",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "der Nachmittag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Es ist drei Uhr am Nachmittag.",
+          "pl": "Jest 15:00 (po południu)."
+        },
+        "forms": {
+          "plural": "die Nachmittage"
+        }
+      }
+    },
+    {
+      "id": "abend",
+      "type": "flashcard",
+      "front": {
+        "pl": "wieczór",
+        "image": {
+          "path": "media/abend.png",
+          "altPl": "Krajobraz o porze dnia, godzina 19",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "der Abend",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Es ist sieben Uhr am Abend.",
+          "pl": "Jest 19:00 (wieczorem)."
+        },
+        "forms": {
+          "plural": "die Abende"
+        }
+      }
+    },
+    {
+      "id": "nacht",
+      "type": "flashcard",
+      "front": {
+        "pl": "noc",
+        "image": {
+          "path": "media/nacht.png",
+          "altPl": "Krajobraz o porze dnia, godzina 23",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "die Nacht",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Es ist elf Uhr in der Nacht.",
+          "pl": "Jest 23:00 (w nocy)."
+        },
+        "forms": {
+          "plural": "die Nächte"
+        }
+      }
+    },
+    {
+      "id": "am",
+      "type": "flashcard",
+      "front": {
+        "pl": "przy określaniu pory dnia (np. rano, wieczorem)",
+        "image": {
+          "path": "media/am.png",
+          "altPl": "Rysunek słońca",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "am",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Es ist sieben Uhr am Morgen.",
+          "pl": "Jest siódma rano."
+        }
+      }
+    },
+    {
+      "id": "pora-morgen",
+      "type": "flashcard",
+      "front": {
+        "pl": "rano",
+        "image": {
+          "path": "media/pora-morgen.png",
+          "altPl": "Krajobraz o porze dnia, godzina 6",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "am Morgen",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist sechs Uhr am Morgen.",
+          "pl": "Jest 6:00 (rano)."
+        }
+      }
+    },
+    {
+      "id": "pora-vormittag",
+      "type": "flashcard",
+      "front": {
+        "pl": "przed południem",
+        "image": {
+          "path": "media/pora-vormittag.png",
+          "altPl": "Krajobraz o porze dnia, godzina 10",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "am Vormittag",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist zehn Uhr am Vormittag.",
+          "pl": "Jest 10:00 (przed południem)."
+        }
+      }
+    },
+    {
+      "id": "pora-mittag",
+      "type": "flashcard",
+      "front": {
+        "pl": "w południe",
+        "image": {
+          "path": "media/pora-mittag.png",
+          "altPl": "Krajobraz o porze dnia, godzina 12",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "am Mittag",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist zwölf Uhr am Mittag.",
+          "pl": "Jest 12:00 (w południe)."
+        }
+      }
+    },
+    {
+      "id": "pora-nachmittag",
+      "type": "flashcard",
+      "front": {
+        "pl": "po południu",
+        "image": {
+          "path": "media/pora-nachmittag.png",
+          "altPl": "Krajobraz o porze dnia, godzina 15",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "am Nachmittag",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist drei Uhr am Nachmittag.",
+          "pl": "Jest 15:00 (po południu)."
+        }
+      }
+    },
+    {
+      "id": "pora-abend",
+      "type": "flashcard",
+      "front": {
+        "pl": "wieczorem",
+        "image": {
+          "path": "media/pora-abend.png",
+          "altPl": "Krajobraz o porze dnia, godzina 19",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "am Abend",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist sieben Uhr am Abend.",
+          "pl": "Jest 19:00 (wieczorem)."
+        }
+      }
+    },
+    {
+      "id": "pora-nacht",
+      "type": "flashcard",
+      "front": {
+        "pl": "w nocy",
+        "image": {
+          "path": "media/pora-nacht.png",
+          "altPl": "Krajobraz o porze dnia, godzina 23",
+          "credit": "Autorska ilustracja Wurst 4.1."
+        }
+      },
+      "back": {
+        "de": "in der Nacht",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Es ist elf Uhr in der Nacht.",
+          "pl": "Jest 23:00 (w nocy)."
+        }
+      }
+    },
+    {
+      "id": "final-wieczor",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Es ist neun Uhr am Abend.",
+      "textPl": "Jest dziewiąta wieczorem.",
+      "promptPl": "Wpisz godzinę na zegarze 24-godzinnym (GG:MM).",
+      "answers": [
+        "21:00"
+      ]
+    },
+    {
+      "id": "final-poranek",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Es ist Viertel vor neun am Morgen.",
+      "textPl": "Jest za kwadrans dziewiąta rano.",
+      "promptPl": "Wpisz godzinę na zegarze 24-godzinnym (GG:MM).",
+      "answers": [
+        "08:45",
+        "8:45"
+      ]
+    },
+    {
+      "id": "final-pytanie",
+      "type": "pronunciation",
+      "targetDe": "Wie spät ist es?"
+    },
+    {
+      "id": "final-odpowiedz",
+      "type": "pronunciation",
+      "targetDe": "Es ist halb vier.",
+      "acceptedTranscripts": [
+        "Es ist halb 4."
+      ]
+    }
+  ]
+}
