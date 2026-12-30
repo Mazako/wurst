@@ -1,0 +1,926 @@
+{
+  "version": 1,
+  "id": "kiedy-masz-czas",
+  "title": "Kiedy masz czas?",
+  "objectivePl": "Pytam, kiedy ktoś ma czas, podaję dzień, datę i godzinę i rozumiem odpowiedź ze słuchu.",
+  "slides": [
+    {
+      "id": "masz-czas",
+      "type": "note",
+      "title": "Masz czas?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Die Zeit to „czas”. O wolnym czasie mówimy z haben, tak jak po polsku „mam czas”."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Ich habe Zeit.",
+              "Mam czas."
+            ],
+            [
+              "Du hast Zeit.",
+              "Masz czas."
+            ],
+            [
+              "Haben Sie Zeit?",
+              "Ma pan / pani czas?"
+            ],
+            [
+              "Wann hast du Zeit?",
+              "Kiedy masz czas?"
+            ],
+            [
+              "Ich habe keine Zeit.",
+              "Nie mam czasu."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Zapamiętaj formę du hast. Zeit ma rodzajnik die, dlatego mówimy keine Zeit, tak jak keine Tomate."
+        }
+      ]
+    },
+    {
+      "id": "zeit",
+      "type": "flashcard",
+      "front": {
+        "pl": "czas",
+        "image": {
+          "path": "media/zeit.jpg",
+          "altPl": "Klepsydra z przesypującym się piaskiem",
+          "credit": "Ron Lach, Pexels, zdjęcie nr 7954867. Licencja Pexels. https://www.pexels.com/photo/7954867/"
+        }
+      },
+      "back": {
+        "de": "die Zeit",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Ich habe Zeit.",
+          "pl": "Mam czas."
+        }
+      }
+    },
+    {
+      "id": "keine-zeit",
+      "type": "flashcard",
+      "front": {
+        "pl": "Nie mam czasu.",
+        "image": {
+          "path": "media/keine-zeit.jpg",
+          "altPl": "Osoba z wysokim stosem segregatorów",
+          "credit": "Pexels, zdjęcie nr 8468116. Licencja Pexels. https://www.pexels.com/photo/8468116/"
+        }
+      },
+      "back": {
+        "de": "Ich habe keine Zeit.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Am Morgen habe ich keine Zeit.",
+          "pl": "Rano nie mam czasu."
+        }
+      }
+    },
+    {
+      "id": "wann-zeit",
+      "type": "flashcard",
+      "front": {
+        "pl": "Kiedy masz czas?",
+        "image": {
+          "path": "media/wann.jpg",
+          "altPl": "Dłonie piszące wiadomość w telefonie",
+          "credit": "Pexels, zdjęcie nr 4921398. Licencja Pexels. https://www.pexels.com/photo/4921398/"
+        }
+      },
+      "back": {
+        "de": "Wann hast du Zeit?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wann hast du Zeit? – Um zehn Uhr.",
+          "pl": "Kiedy masz czas? – O dziesiątej."
+        }
+      }
+    },
+    {
+      "id": "dni",
+      "type": "note",
+      "title": "Dni tygodnia",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "der Montag",
+              "poniedziałek"
+            ],
+            [
+              "der Dienstag",
+              "wtorek"
+            ],
+            [
+              "der Mittwoch",
+              "środa"
+            ],
+            [
+              "der Donnerstag",
+              "czwartek"
+            ],
+            [
+              "der Freitag",
+              "piątek"
+            ],
+            [
+              "der Samstag",
+              "sobota"
+            ],
+            [
+              "der Sonntag",
+              "niedziela"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nazwy dni piszemy wielką literą i wszystkie mają rodzajnik der."
+        },
+        {
+          "type": "text",
+          "text": "Wszystkie oprócz Mittwoch kończą się na -tag, czyli „dzień”. Mittwoch to dosłownie „środek tygodnia”. Uważaj na podobne Dienstag i Donnerstag."
+        },
+        {
+          "type": "text",
+          "text": "„W poniedziałek” to am Montag. Więcej o am za chwilę."
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "type": "flashcard",
+      "front": {
+        "pl": "dzień",
+        "image": {
+          "path": "media/tag.jpg",
+          "altPl": "Słońce nad łąką i drzewami",
+          "credit": "Pexels, zdjęcie nr 8357433. Licencja Pexels. https://www.pexels.com/photo/8357433/"
+        }
+      },
+      "back": {
+        "de": "der Tag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Guten Tag!",
+          "pl": "Dzień dobry!"
+        },
+        "forms": {
+          "plural": "die Tage"
+        }
+      }
+    },
+    {
+      "id": "montag",
+      "type": "flashcard",
+      "front": {
+        "pl": "poniedziałek",
+        "image": {
+          "path": "media/montag.jpg",
+          "altPl": "Dłonie z budzikiem wystające spod kołdry",
+          "credit": "Pexels, zdjęcie nr 8345986. Licencja Pexels. https://www.pexels.com/photo/8345986/"
+        }
+      },
+      "back": {
+        "de": "der Montag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am Montag stehe ich um sechs Uhr auf.",
+          "pl": "W poniedziałek wstaję o szóstej."
+        },
+        "forms": {
+          "plural": "die Montage"
+        }
+      }
+    },
+    {
+      "id": "dienstag",
+      "type": "flashcard",
+      "front": {
+        "pl": "wtorek",
+        "image": {
+          "path": "media/dienstag.jpg",
+          "altPl": "Czerwony koszyk z warzywami",
+          "credit": "Pexels, zdjęcie nr 8805182. Licencja Pexels. https://www.pexels.com/photo/8805182/"
+        }
+      },
+      "back": {
+        "de": "der Dienstag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am Dienstag kaufe ich ein.",
+          "pl": "We wtorek robię zakupy."
+        },
+        "forms": {
+          "plural": "die Dienstage"
+        }
+      }
+    },
+    {
+      "id": "mittwoch",
+      "type": "flashcard",
+      "front": {
+        "pl": "środa",
+        "image": {
+          "path": "media/mittwoch.jpg",
+          "altPl": "Żółty słownik niemiecki Duden",
+          "credit": "Kalligraf, Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Duden,_Band_1,_27._Auflage,_Berlin_2017.jpg · https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      "back": {
+        "de": "der Mittwoch",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am Mittwoch spreche ich Deutsch.",
+          "pl": "W środę mówię po niemiecku."
+        },
+        "forms": {
+          "plural": "die Mittwoche"
+        }
+      }
+    },
+    {
+      "id": "donnerstag",
+      "type": "flashcard",
+      "front": {
+        "pl": "czwartek",
+        "image": {
+          "path": "media/donnerstag.jpg",
+          "altPl": "Zmęczona osoba z teczkami",
+          "credit": "Pexels, zdjęcie nr 3808818. Licencja Pexels. https://www.pexels.com/photo/3808818/"
+        }
+      },
+      "back": {
+        "de": "der Donnerstag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am Donnerstag habe ich keine Zeit.",
+          "pl": "W czwartek nie mam czasu."
+        },
+        "forms": {
+          "plural": "die Donnerstage"
+        }
+      }
+    },
+    {
+      "id": "freitag",
+      "type": "flashcard",
+      "front": {
+        "pl": "piątek",
+        "image": {
+          "path": "media/freitag.jpg",
+          "altPl": "Restauracja ze światełkami wieczorem",
+          "credit": "Pexels, zdjęcie nr 16827465. Licencja Pexels. https://www.pexels.com/photo/16827465/"
+        }
+      },
+      "back": {
+        "de": "der Freitag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am Freitag habe ich am Abend Zeit.",
+          "pl": "W piątek mam czas wieczorem."
+        },
+        "forms": {
+          "plural": "die Freitage"
+        }
+      }
+    },
+    {
+      "id": "samstag",
+      "type": "flashcard",
+      "front": {
+        "pl": "sobota",
+        "image": {
+          "path": "media/samstag.jpg",
+          "altPl": "Śniadanie na stole",
+          "credit": "Pexels, zdjęcie nr 22598227. Licencja Pexels. https://www.pexels.com/photo/22598227/"
+        }
+      },
+      "back": {
+        "de": "der Samstag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am Samstag frühstücke ich um zehn Uhr.",
+          "pl": "W sobotę jem śniadanie o dziesiątej."
+        },
+        "forms": {
+          "plural": "die Samstage"
+        }
+      }
+    },
+    {
+      "id": "sonntag",
+      "type": "flashcard",
+      "front": {
+        "pl": "niedziela",
+        "image": {
+          "path": "media/sonntag.jpg",
+          "altPl": "Hamak między drzewami",
+          "credit": "Pexels, zdjęcie nr 1229753. Licencja Pexels. https://www.pexels.com/photo/1229753/"
+        }
+      },
+      "back": {
+        "de": "der Sonntag",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am Sonntag habe ich Zeit.",
+          "pl": "W niedzielę mam czas."
+        },
+        "forms": {
+          "plural": "die Sonntage"
+        }
+      }
+    },
+    {
+      "id": "sluch-dzien",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Którego dnia rozmówca ma czas?",
+      "textDe": "Ich habe am Donnerstag Zeit.",
+      "textPl": "Mam czas w czwartek.",
+      "choices": [
+        {
+          "id": "wtorek",
+          "text": "wtorek",
+          "textDe": "Dienstag"
+        },
+        {
+          "id": "czwartek",
+          "text": "czwartek",
+          "textDe": "Donnerstag"
+        },
+        {
+          "id": "sobota",
+          "text": "sobota",
+          "textDe": "Samstag"
+        }
+      ],
+      "correctChoiceId": "czwartek"
+    },
+    {
+      "id": "am-um",
+      "type": "note",
+      "title": "Am czy um?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Am stawiamy przed dniem, datą i większością pór dnia, a um przed godziną. Wyjątek już znasz: in der Nacht, „w nocy”."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "am Montag",
+              "w poniedziałek"
+            ],
+            [
+              "am Abend",
+              "wieczorem"
+            ],
+            [
+              "um neun Uhr",
+              "o dziewiątej"
+            ],
+            [
+              "am Montag um neun Uhr",
+              "w poniedziałek o dziewiątej"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Najpierw podajemy dzień, potem godzinę. Zeit stoi na końcu. Gdy zaczynasz od dnia, czasownik zostaje na drugim miejscu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Ich habe am Montag um neun Uhr Zeit.",
+              "Mam czas w poniedziałek o dziewiątej."
+            ],
+            [
+              "Am Montag habe ich Zeit.",
+              "W poniedziałek mam czas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "am-montag",
+      "type": "flashcard",
+      "front": {
+        "pl": "w poniedziałek",
+        "image": {
+          "path": "media/am-montag.jpg",
+          "altPl": "Kartka planera na poniedziałek",
+          "credit": "Dimenshtein Olga, Pexels, zdjęcie nr 7428859. Licencja Pexels. https://www.pexels.com/photo/7428859/"
+        }
+      },
+      "back": {
+        "de": "am Montag",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Am Montag um neun Uhr habe ich Zeit.",
+          "pl": "W poniedziałek o dziewiątej mam czas."
+        }
+      }
+    },
+    {
+      "id": "piatek",
+      "type": "translation",
+      "promptPl": "W piątek mam czas. Zacznij od dnia.",
+      "answersDe": [
+        "Am Freitag habe ich Zeit."
+      ]
+    },
+    {
+      "id": "sroda-dziewiata",
+      "type": "translation",
+      "promptPl": "Mam czas w środę o dziewiątej. Zacznij od Ich.",
+      "answersDe": [
+        "Ich habe am Mittwoch um neun Uhr Zeit.",
+        "Ich habe am Mittwoch um neun Zeit.",
+        "Ich habe am Mittwoch um 9 Uhr Zeit.",
+        "Ich habe am Mittwoch um 9 Zeit.",
+        "Ich habe am Mittwoch um 9:00 Uhr Zeit.",
+        "Ich habe am Mittwoch um 09:00 Uhr Zeit.",
+        "Ich habe am Mittwoch um 9:00 Zeit.",
+        "Ich habe am Mittwoch um 09:00 Zeit.",
+        "Ich habe am Mittwoch um 9.00 Uhr Zeit.",
+        "Ich habe am Mittwoch um 09.00 Uhr Zeit."
+      ]
+    },
+    {
+      "id": "wochenende",
+      "type": "flashcard",
+      "front": {
+        "pl": "weekend",
+        "image": {
+          "path": "media/wochenende.jpg",
+          "altPl": "Piknik w słonecznym parku",
+          "credit": "Andrii Solok, Unsplash. Licencja Unsplash. https://unsplash.com/photos/9JPeuyoINMA"
+        }
+      },
+      "back": {
+        "de": "das Wochenende",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am Samstag und am Sonntag ist Wochenende.",
+          "pl": "W sobotę i w niedzielę jest weekend."
+        },
+        "forms": {
+          "plural": "die Wochenenden"
+        }
+      }
+    },
+    {
+      "id": "am-wochenende",
+      "type": "flashcard",
+      "front": {
+        "pl": "w weekend",
+        "image": {
+          "path": "media/am-wochenende.jpg",
+          "altPl": "Trzy osoby odpoczywające na kocu",
+          "credit": "Pexels, zdjęcie nr 8530192. Licencja Pexels. https://www.pexels.com/photo/8530192/"
+        }
+      },
+      "back": {
+        "de": "am Wochenende",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Am Wochenende habe ich Zeit.",
+          "pl": "W weekend mam czas."
+        }
+      }
+    },
+    {
+      "id": "wymowa-pytanie",
+      "type": "pronunciation",
+      "targetDe": "Wann hast du Zeit?"
+    },
+    {
+      "id": "daty",
+      "type": "note",
+      "title": "Jaka data?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Po polsku mówimy „trzeciego maja”, a nie „trzy maja”. Po niemiecku jest podobnie. Po am do liczb do 19 dodajemy -ten, a od 20 -sten."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Zapis",
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "am 1. Mai",
+              "am ersten Mai",
+              "pierwszego maja"
+            ],
+            [
+              "am 2. Mai",
+              "am zweiten Mai",
+              "drugiego maja"
+            ],
+            [
+              "am 3. Mai",
+              "am dritten Mai",
+              "trzeciego maja"
+            ],
+            [
+              "am 7. Mai",
+              "am siebten Mai",
+              "siódmego maja"
+            ],
+            [
+              "am 8. Mai",
+              "am achten Mai",
+              "ósmego maja"
+            ],
+            [
+              "am 10. Mai",
+              "am zehnten Mai",
+              "dziesiątego maja"
+            ],
+            [
+              "am 20. Mai",
+              "am zwanzigsten Mai",
+              "dwudziestego maja"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Formy ersten, dritten, siebten i achten zapamiętaj osobno. Po cyfrze stawiamy kropkę."
+        },
+        {
+          "type": "text",
+          "text": "1 maja to w Niemczech święto i większość sklepów jest zamknięta."
+        }
+      ]
+    },
+    {
+      "id": "datum",
+      "type": "flashcard",
+      "front": {
+        "pl": "data",
+        "image": {
+          "path": "media/datum.jpg",
+          "altPl": "Zbliżenie kalendarza",
+          "credit": "Pexels, zdjęcie nr 273153. Licencja Pexels. https://www.pexels.com/photo/273153/"
+        }
+      },
+      "back": {
+        "de": "das Datum",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Das Datum, bitte.",
+          "pl": "Poproszę datę."
+        }
+      }
+    },
+    {
+      "id": "mai",
+      "type": "flashcard",
+      "front": {
+        "pl": "maj",
+        "image": {
+          "path": "media/mai.jpg",
+          "altPl": "Kwitnąca konwalia",
+          "credit": "Ivar Leidus, Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg · https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      },
+      "back": {
+        "de": "der Mai",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am dritten Mai habe ich Zeit.",
+          "pl": "Trzeciego maja mam czas."
+        }
+      }
+    },
+    {
+      "id": "juni",
+      "type": "flashcard",
+      "front": {
+        "pl": "czerwiec",
+        "image": {
+          "path": "media/juni.jpg",
+          "altPl": "Truskawki na talerzyku",
+          "credit": "Pexels, zdjęcie nr 1191403. Licencja Pexels. https://www.pexels.com/photo/1191403/"
+        }
+      },
+      "back": {
+        "de": "der Juni",
+        "partOfSpeech": "noun",
+        "example": {
+          "de": "Am zehnten Juni habe ich Zeit.",
+          "pl": "Dziesiątego czerwca mam czas."
+        }
+      }
+    },
+    {
+      "id": "ersten-mai",
+      "type": "flashcard",
+      "front": {
+        "pl": "pierwszego maja",
+        "image": {
+          "path": "media/data-01.jpg",
+          "altPl": "Kalendarz z zaznaczonym dniem 1",
+          "credit": "Pexels, zdjęcie nr 9810172. Licencja Pexels. https://www.pexels.com/photo/9810172/ Przeróbka: kadr i zaznaczona data."
+        }
+      },
+      "back": {
+        "de": "am ersten Mai",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Am ersten Mai frühstücke ich um zehn Uhr.",
+          "pl": "Pierwszego maja jem śniadanie o dziesiątej."
+        }
+      }
+    },
+    {
+      "id": "zweiten-juni",
+      "type": "flashcard",
+      "front": {
+        "pl": "drugiego czerwca",
+        "image": {
+          "path": "media/data-02.jpg",
+          "altPl": "Kalendarz z zaznaczonym dniem 2",
+          "credit": "Pexels, zdjęcie nr 9810172. Licencja Pexels. https://www.pexels.com/photo/9810172/ Przeróbka: kadr i zaznaczona data."
+        }
+      },
+      "back": {
+        "de": "am zweiten Juni",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Hast du am zweiten Juni Zeit?",
+          "pl": "Masz czas drugiego czerwca?"
+        }
+      }
+    },
+    {
+      "id": "dritten-mai",
+      "type": "flashcard",
+      "front": {
+        "pl": "trzeciego maja",
+        "image": {
+          "path": "media/data-03.jpg",
+          "altPl": "Kalendarz z zaznaczonym dniem 3",
+          "credit": "Pexels, zdjęcie nr 9810172. Licencja Pexels. https://www.pexels.com/photo/9810172/ Przeróbka: kadr i zaznaczona data."
+        }
+      },
+      "back": {
+        "de": "am dritten Mai",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Hast du am dritten Mai Zeit?",
+          "pl": "Masz czas trzeciego maja?"
+        }
+      }
+    },
+    {
+      "id": "siebten-juni",
+      "type": "flashcard",
+      "front": {
+        "pl": "siódmego czerwca",
+        "image": {
+          "path": "media/data-07.jpg",
+          "altPl": "Kalendarz z zaznaczonym dniem 7",
+          "credit": "Pexels, zdjęcie nr 9810172. Licencja Pexels. https://www.pexels.com/photo/9810172/ Przeróbka: kadr i zaznaczona data."
+        }
+      },
+      "back": {
+        "de": "am siebten Juni",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Am siebten Juni habe ich Zeit.",
+          "pl": "Siódmego czerwca mam czas."
+        }
+      }
+    },
+    {
+      "id": "zwanzigsten-juni",
+      "type": "flashcard",
+      "front": {
+        "pl": "dwudziestego czerwca",
+        "image": {
+          "path": "media/data-20.jpg",
+          "altPl": "Kalendarz z zaznaczonym dniem 20",
+          "credit": "Pexels, zdjęcie nr 273153. Licencja Pexels. https://www.pexels.com/photo/273153/ Przeróbka: kadr i zaznaczona data."
+        }
+      },
+      "back": {
+        "de": "am zwanzigsten Juni",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Am zwanzigsten Juni stehe ich um acht Uhr auf.",
+          "pl": "Dwudziestego czerwca wstaję o ósmej."
+        }
+      }
+    },
+    {
+      "id": "sluch-data",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "Kiedy rozmówca ma czas? Wpisz datę w formacie DD.MM.",
+      "textDe": "Am zweiten Juni habe ich keine Zeit. Ich habe am dritten Juni Zeit.",
+      "textPl": "Drugiego czerwca nie mam czasu. Mam czas trzeciego czerwca.",
+      "answers": [
+        "03.06",
+        "3.6",
+        "3.06",
+        "03.6",
+        "3. Juni",
+        "3 Juni",
+        "am 3. Juni",
+        "am 3 Juni",
+        "am 3.6",
+        "am 03.06",
+        "3. czerwca",
+        "am dritten Juni",
+        "dritten Juni",
+        "3 czerwca",
+        "trzeciego czerwca"
+      ],
+      "explanationPl": "Am zweiten Juni to termin, w którym rozmówca nie ma czasu."
+    },
+    {
+      "id": "wymowa-data",
+      "type": "pronunciation",
+      "targetDe": "Am siebten Mai.",
+      "acceptedTranscripts": [
+        "Am 7. Mai.",
+        "Am 7 Mai."
+      ]
+    },
+    {
+      "id": "dwudziestego",
+      "type": "translation",
+      "promptPl": "Mam czas dwudziestego czerwca. Zacznij od Ich.",
+      "answersDe": [
+        "Ich habe am zwanzigsten Juni Zeit.",
+        "Ich habe am 20. Juni Zeit.",
+        "Ich habe am 20.6. Zeit.",
+        "Ich habe am 20.06. Zeit."
+      ]
+    },
+    {
+      "id": "spotkanie-dzien",
+      "type": "listening",
+      "mode": "recognize",
+      "promptPl": "Którego dnia Anna i Jan się spotkają?",
+      "utterances": [
+        {
+          "role": "Anna",
+          "textDe": "Hast du am Montag um neun Uhr Zeit?",
+          "textPl": "Masz czas w poniedziałek o dziewiątej?"
+        },
+        {
+          "role": "Jan",
+          "textDe": "Am Montag habe ich keine Zeit. Ich habe am Dienstag um elf Uhr Zeit.",
+          "textPl": "W poniedziałek nie mam czasu. Mam czas we wtorek o jedenastej."
+        },
+        {
+          "role": "Anna",
+          "textDe": "Ja, am Dienstag um elf Uhr habe ich Zeit.",
+          "textPl": "Tak, we wtorek o jedenastej mam czas."
+        }
+      ],
+      "choices": [
+        {
+          "id": "poniedzialek",
+          "text": "w poniedziałek",
+          "textDe": "Am Montag."
+        },
+        {
+          "id": "wtorek",
+          "text": "we wtorek",
+          "textDe": "Am Dienstag."
+        },
+        {
+          "id": "czwartek",
+          "text": "w czwartek",
+          "textDe": "Am Donnerstag."
+        }
+      ],
+      "correctChoiceId": "wtorek"
+    },
+    {
+      "id": "spotkanie-godzina",
+      "type": "listening",
+      "mode": "extract",
+      "promptPl": "O której spotkają się Anna i Jan? Wpisz godzinę w formacie GG:MM.",
+      "utterances": [
+        {
+          "role": "Anna",
+          "textDe": "Hast du am Freitag um zehn Uhr Zeit?",
+          "textPl": "Masz czas w piątek o dziesiątej?"
+        },
+        {
+          "role": "Jan",
+          "textDe": "Um zehn Uhr habe ich keine Zeit. Ich habe am Freitag um vierzehn Uhr Zeit.",
+          "textPl": "O dziesiątej nie mam czasu. Mam czas w piątek o czternastej."
+        },
+        {
+          "role": "Anna",
+          "textDe": "Ja, um vierzehn Uhr habe ich Zeit.",
+          "textPl": "Tak, o czternastej mam czas."
+        }
+      ],
+      "answers": [
+        "14:00",
+        "14.00",
+        "14",
+        "14 Uhr",
+        "14:00 Uhr",
+        "14.00 Uhr",
+        "vierzehn",
+        "vierzehn Uhr",
+        "um vierzehn Uhr",
+        "um 14 Uhr",
+        "um 14:00 Uhr",
+        "o 14",
+        "o 14:00",
+        "o czternastej",
+        "czternasta"
+      ],
+      "explanationPl": "Um zehn Uhr to godzina, o której Jan nie ma czasu."
+    },
+    {
+      "id": "reakcja",
+      "type": "listening",
+      "mode": "respond",
+      "promptPl": "Wybierz odpowiedź na usłyszane pytanie.",
+      "textDe": "Wann hast du am Samstag Zeit?",
+      "textPl": "Kiedy masz czas w sobotę?",
+      "choices": [
+        {
+          "id": "jest",
+          "text": "Es ist elf Uhr.",
+          "textPl": "Jest jedenasta."
+        },
+        {
+          "id": "o",
+          "text": "Um elf Uhr.",
+          "textPl": "O jedenastej."
+        },
+        {
+          "id": "dzien",
+          "text": "Am Montag.",
+          "textPl": "W poniedziałek."
+        }
+      ],
+      "correctChoiceId": "o",
+      "explanationPl": "Dzień już znamy z pytania, więc podajemy godzinę z um."
+    },
+    {
+      "id": "weekend-pytanie",
+      "type": "translation",
+      "promptPl": "Kiedy masz czas w weekend? Zwróć się do kolegi.",
+      "answersDe": [
+        "Wann hast du am Wochenende Zeit?"
+      ]
+    },
+    {
+      "id": "pierwszego-maja",
+      "type": "translation",
+      "promptPl": "Pierwszego maja nie mam czasu. Zacznij od daty.",
+      "answersDe": [
+        "Am ersten Mai habe ich keine Zeit.",
+        "Am 1. Mai habe ich keine Zeit.",
+        "Am 1.5. habe ich keine Zeit.",
+        "Am 01.05. habe ich keine Zeit."
+      ]
+    }
+  ]
+}

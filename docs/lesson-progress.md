@@ -1,6 +1,6 @@
 # Rejestr lekcji Wurst
 
-Zapisano 14 z 36 lekcji ujętych w [planie A1](syllabus.md). Rejestr opisuje materiały dostępne w repozytorium. Indywidualny postęp ucznia zapisuje aplikacja w `.wurst/data.json`.
+Zapisano 16 z 36 lekcji ujętych w [planie A1](syllabus.md). Rejestr opisuje materiały dostępne w repozytorium. Indywidualny postęp ucznia zapisuje aplikacja w `.wurst/data.json`.
 
 ## Kurs główny
 
@@ -20,6 +20,8 @@ Zapisano 14 z 36 lekcji ujętych w [planie A1](syllabus.md). Rejestr opisuje mat
 | 3.4 | Jedzenie i zakupy | [Proszę o rachunek](../lessons/A1/03-jedzenie-i-zakupy/04-prosze-o-rachunek/lesson.json) | `prosze-o-rachunek` |
 | 3.5 | Jedzenie i zakupy | [W sklepie z ubraniami](../lessons/A1/03-jedzenie-i-zakupy/05-w-sklepie-z-ubraniami/lesson.json) | `w-sklepie-z-ubraniami` |
 | 4.1 | Dzień i terminy | [Która godzina?](../lessons/A1/04-dzien-i-terminy/01-ktora-godzina/lesson.json) | `ktora-godzina` |
+| 4.2 | Dzień i terminy | [Mój dzień](../lessons/A1/04-dzien-i-terminy/02-moj-dzien/lesson.json) | `moj-dzien` |
+| 4.3 | Dzień i terminy | [Kiedy masz czas?](../lessons/A1/04-dzien-i-terminy/03-kiedy-masz-czas/lesson.json) | `kiedy-masz-czas` |
 
 ## Słownictwo · 1 z 40 zestawów
 

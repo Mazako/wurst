@@ -1,0 +1,721 @@
+{
+  "version": 1,
+  "id": "moj-dzien",
+  "title": "Mój dzień",
+  "objectivePl": "Opowiadam o swoim dniu, pytam o pory codziennych czynności i rozumiem odpowiedzi ze słuchu.",
+  "slides": [
+    {
+      "id": "godzina",
+      "type": "note",
+      "title": "Jest siódma czy o siódmej?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W poprzedniej lekcji nauczyłeś się podawać aktualną godzinę. Teraz nauczysz się mówić, o której godzinie coś robisz."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Es ist sieben Uhr.",
+              "Jest siódma."
+            ],
+            [
+              "um sieben Uhr",
+              "o siódmej"
+            ],
+            [
+              "um acht Uhr",
+              "o ósmej"
+            ],
+            [
+              "um halb neun",
+              "o wpół do dziewiątej"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Przed godziną, o której coś się wydarza, stawiamy um."
+        }
+      ]
+    },
+    {
+      "id": "um",
+      "type": "flashcard",
+      "front": {
+        "pl": "o (przy podawaniu godziny)",
+        "image": {
+          "path": "media/0.png",
+          "altPl": "Zegar i zaznaczona chwila"
+        }
+      },
+      "back": {
+        "de": "um",
+        "partOfSpeech": "other",
+        "example": {
+          "de": "Um acht Uhr.",
+          "pl": "O ósmej."
+        }
+      }
+    },
+    {
+      "id": "sieben",
+      "type": "flashcard",
+      "front": {
+        "pl": "o siódmej",
+        "image": {
+          "path": "media/1.png",
+          "altPl": "Zegar wskazujący siódmą"
+        }
+      },
+      "back": {
+        "de": "um sieben Uhr",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Um sieben Uhr am Morgen.",
+          "pl": "O siódmej rano."
+        }
+      }
+    },
+    {
+      "id": "fruehstuecken",
+      "type": "flashcard",
+      "front": {
+        "pl": "jeść śniadanie",
+        "image": {
+          "path": "media/2.png",
+          "altPl": "Talerz z jajkiem i kubek"
+        }
+      },
+      "back": {
+        "de": "frühstücken",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Ich frühstücke um acht Uhr.",
+          "pl": "Jem śniadanie o ósmej."
+        },
+        "forms": {
+          "exampleForm": "frühstücke"
+        }
+      }
+    },
+    {
+      "id": "odmiana",
+      "type": "note",
+      "title": "Jak powiedzieć, że jem śniadanie?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Niemiecki czasownik frühstücken oznacza „jeść śniadanie”."
+        },
+        {
+          "type": "text",
+          "text": "Podobnie jak w języku polskim, forma czasownika zależy od tego, kto wykonuje czynność."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "ich frühstücke",
+              "jem śniadanie"
+            ],
+            [
+              "du frühstückst",
+              "jesz śniadanie"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Do zdania możemy teraz dodać godzinę."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Ich frühstücke um acht Uhr.",
+              "Jem śniadanie o ósmej."
+            ],
+            [
+              "Du frühstückst um neun Uhr.",
+              "Jesz śniadanie o dziewiątej."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Zwróć uwagę na końcówki -e przy ich oraz -st przy du. Spotkasz je w wielu niemieckich czasownikach."
+        }
+      ]
+    },
+    {
+      "id": "sniadanie",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Ich frühstücke um halb acht.",
+      "textPl": "Jem śniadanie o wpół do ósmej.",
+      "promptPl": "O której rano rozmówca je śniadanie? Wpisz godzinę cyframi w formacie GG:MM.",
+      "answers": [
+        "07:30",
+        "7:30",
+        "07.30",
+        "7.30",
+        "halb acht",
+        "sieben Uhr dreißig"
+      ]
+    },
+    {
+      "id": "podzial",
+      "type": "note",
+      "title": "Dlaczego czasownik się rozdziela?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "W języku niemieckim istnieją czasowniki rozdzielnie złożone. Jednym z nich jest aufstehen, czyli „wstawać”."
+        },
+        {
+          "type": "text",
+          "text": "Składa się on z dwóch części. W prostym zdaniu oznajmującym pierwsza część, auf, wędruje na koniec zdania. Pozostałą część odmieniamy przez osoby."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "aufstehen",
+              "wstawać"
+            ],
+            [
+              "Ich stehe auf.",
+              "Wstaję."
+            ],
+            [
+              "Du stehst auf.",
+              "Wstajesz."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Jeśli zaczynasz od ich lub du, godzinę wstawiasz między obie części czasownika."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Ich stehe um sieben Uhr auf.",
+              "Wstaję o siódmej."
+            ],
+            [
+              "Du stehst um acht Uhr auf.",
+              "Wstajesz o ósmej."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Kiedy słuchasz takiego zdania, poczekaj na jego zakończenie. Ostatnie słowo może być częścią czasownika i zmieniać jego znaczenie."
+        }
+      ]
+    },
+    {
+      "id": "aufstehen",
+      "type": "flashcard",
+      "front": {
+        "pl": "wstawać",
+        "image": {
+          "path": "media/3.png",
+          "altPl": "Łóżko i wschodzące słońce"
+        }
+      },
+      "back": {
+        "de": "aufstehen",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Ich stehe um sieben Uhr auf.",
+          "pl": "Wstaję o siódmej."
+        },
+        "forms": {
+          "exampleForm": "stehe … auf"
+        }
+      }
+    },
+    {
+      "id": "wstaje",
+      "type": "flashcard",
+      "front": {
+        "pl": "Wstaję.",
+        "image": {
+          "path": "media/3.png",
+          "altPl": "Łóżko i wschodzące słońce"
+        }
+      },
+      "back": {
+        "de": "Ich stehe auf.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Ich stehe um halb sieben auf.",
+          "pl": "Wstaję o wpół do siódmej."
+        }
+      }
+    },
+    {
+      "id": "wymowa",
+      "type": "pronunciation",
+      "targetDe": "Ich stehe um sieben Uhr auf.",
+      "acceptedTranscripts": [
+        "Ich stehe um 7 Uhr auf.",
+        "Ich stehe um 07:00 Uhr auf.",
+        "Ich stehe um 7:00 Uhr auf."
+      ]
+    },
+    {
+      "id": "szyk",
+      "type": "note",
+      "title": "Czasownik na drugim miejscu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Po polsku możemy powiedzieć zarówno „Wstaję o siódmej”, jak i „O siódmej wstaję”. Po niemiecku również możemy rozpocząć zdanie od godziny."
+        },
+        {
+          "type": "text",
+          "text": "W prostym niemieckim zdaniu oznajmującym odmieniona część czasownika zajmuje drugą pozycję."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pierwsza pozycja",
+            "Druga pozycja",
+            "Dalsza część",
+            "Koniec"
+          ],
+          "rows": [
+            [
+              "Ich",
+              "stehe",
+              "um sieben Uhr",
+              "auf."
+            ],
+            [
+              "Um sieben Uhr",
+              "stehe",
+              "ich",
+              "auf."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Całe wyrażenie um sieben Uhr zajmuje jedną pozycję, chociaż składa się z trzech słów."
+        },
+        {
+          "type": "text",
+          "text": "Jeżeli zaczynasz zdanie od godziny, za czasownikiem pojawia się ich. Część auf pozostaje na końcu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Ich stehe um sieben Uhr auf.",
+              "Wstaję o siódmej."
+            ],
+            [
+              "Um sieben Uhr stehe ich auf.",
+              "O siódmej wstaję."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ta sama zasada działa również przy zwykłych czasownikach."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Ich frühstücke um acht Uhr.",
+              "Jem śniadanie o ósmej."
+            ],
+            [
+              "Um acht Uhr frühstücke ich.",
+              "O ósmej jem śniadanie."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osma",
+      "type": "translation",
+      "promptPl": "O ósmej jem śniadanie. Zacznij od godziny.",
+      "answersDe": [
+        "Um acht Uhr frühstücke ich.",
+        "Um acht frühstücke ich.",
+        "Um 8 Uhr frühstücke ich.",
+        "Um 08:00 Uhr frühstücke ich.",
+        "Um 8:00 Uhr frühstücke ich.",
+        "Um 8 frühstücke ich.",
+        "Um 08:00 frühstücke ich.",
+        "Um 8:00 frühstücke ich."
+      ]
+    },
+    {
+      "id": "szosta",
+      "type": "translation",
+      "promptPl": "O szóstej wstaję. Zacznij od godziny.",
+      "answersDe": [
+        "Um sechs Uhr stehe ich auf.",
+        "Um sechs stehe ich auf.",
+        "Um 6 Uhr stehe ich auf.",
+        "Um 06:00 Uhr stehe ich auf.",
+        "Um 6:00 Uhr stehe ich auf.",
+        "Um 6 stehe ich auf.",
+        "Um 06:00 stehe ich auf.",
+        "Um 6:00 stehe ich auf."
+      ]
+    },
+    {
+      "id": "einkaufen",
+      "type": "flashcard",
+      "front": {
+        "pl": "robić zakupy",
+        "image": {
+          "path": "media/4.png",
+          "altPl": "Koszyk z owocami"
+        }
+      },
+      "back": {
+        "de": "einkaufen",
+        "partOfSpeech": "verb",
+        "example": {
+          "de": "Ich kaufe um siebzehn Uhr ein.",
+          "pl": "Robię zakupy o siedemnastej."
+        },
+        "forms": {
+          "exampleForm": "kaufe … ein"
+        }
+      }
+    },
+    {
+      "id": "zakupy",
+      "type": "note",
+      "title": "Jeszcze jeden rozdzielany czasownik",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Czasownik einkaufen oznacza „robić zakupy”. Zachowuje się podobnie jak poznany wcześniej czasownik aufstehen."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Bezokolicznik",
+            "Zdanie",
+            "Tłumaczenie"
+          ],
+          "rows": [
+            [
+              "aufstehen",
+              "Ich stehe auf.",
+              "Wstaję."
+            ],
+            [
+              "einkaufen",
+              "Ich kaufe ein.",
+              "Robię zakupy."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Również tutaj możemy dodać godzinę i zmienić początek zdania."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Ich kaufe um siebzehn Uhr ein.",
+              "Robię zakupy o siedemnastej."
+            ],
+            [
+              "Um siebzehn Uhr kaufe ich ein.",
+              "O siedemnastej robię zakupy."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "W obu zdaniach ein pozostaje na końcu."
+        }
+      ]
+    },
+    {
+      "id": "kupuje",
+      "type": "flashcard",
+      "front": {
+        "pl": "Robię zakupy.",
+        "image": {
+          "path": "media/4.png",
+          "altPl": "Koszyk z owocami"
+        }
+      },
+      "back": {
+        "de": "Ich kaufe ein.",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Ich kaufe am Nachmittag ein.",
+          "pl": "Robię zakupy po południu."
+        }
+      }
+    },
+    {
+      "id": "wann",
+      "type": "flashcard",
+      "front": {
+        "pl": "kiedy",
+        "image": {
+          "path": "media/5.png",
+          "altPl": "Zegar ze znakiem zapytania"
+        }
+      },
+      "back": {
+        "de": "wann",
+        "partOfSpeech": "adverb",
+        "example": {
+          "de": "Wann frühstückst du?",
+          "pl": "Kiedy jesz śniadanie?"
+        }
+      }
+    },
+    {
+      "id": "pytania",
+      "type": "note",
+      "title": "Kiedy wstajesz?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Żeby zapytać, kiedy ktoś coś robi, użyj słowa wann, czyli „kiedy”."
+        },
+        {
+          "type": "text",
+          "text": "Po słowie pytającym stawiamy odmieniony czasownik, a następnie osobę wykonującą czynność."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Wann frühstückst du?",
+              "Kiedy jesz śniadanie?"
+            ],
+            [
+              "Wann stehst du auf?",
+              "Kiedy wstajesz?"
+            ],
+            [
+              "Wann kaufst du ein?",
+              "Kiedy robisz zakupy?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Przy czasownikach rozdzielnie złożonych przedrostek nadal znajduje się na końcu pytania."
+        },
+        {
+          "type": "text",
+          "text": "Na takie pytanie możesz odpowiedzieć pełnym zdaniem lub podać samą godzinę."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Niemiecki",
+            "Polski"
+          ],
+          "rows": [
+            [
+              "Wann stehst du auf?",
+              "Kiedy wstajesz?"
+            ],
+            [
+              "Ich stehe um sieben Uhr auf.",
+              "Wstaję o siódmej."
+            ],
+            [
+              "Um sieben Uhr.",
+              "O siódmej."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wann-3",
+      "type": "flashcard",
+      "front": {
+        "pl": "Kiedy wstajesz?",
+        "image": {
+          "path": "media/13.png",
+          "altPl": "Łóżko i wschodzące słońce i znak zapytania"
+        }
+      },
+      "back": {
+        "de": "Wann stehst du auf?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wann stehst du auf? – Um sechs Uhr.",
+          "pl": "Kiedy wstajesz? – O szóstej."
+        }
+      }
+    },
+    {
+      "id": "wann-2",
+      "type": "flashcard",
+      "front": {
+        "pl": "Kiedy jesz śniadanie?",
+        "image": {
+          "path": "media/12.png",
+          "altPl": "Talerz z jajkiem i kubek i znak zapytania"
+        }
+      },
+      "back": {
+        "de": "Wann frühstückst du?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wann frühstückst du? – Um halb neun.",
+          "pl": "Kiedy jesz śniadanie? – O wpół do dziewiątej."
+        }
+      }
+    },
+    {
+      "id": "wann-4",
+      "type": "flashcard",
+      "front": {
+        "pl": "Kiedy robisz zakupy?",
+        "image": {
+          "path": "media/14.png",
+          "altPl": "Koszyk z owocami i znak zapytania"
+        }
+      },
+      "back": {
+        "de": "Wann kaufst du ein?",
+        "partOfSpeech": "expression",
+        "example": {
+          "de": "Wann kaufst du ein? – Am Nachmittag.",
+          "pl": "Kiedy robisz zakupy? – Po południu."
+        }
+      }
+    },
+    {
+      "id": "reakcja",
+      "type": "listening",
+      "mode": "respond",
+      "promptPl": "Wybierz odpowiedź na usłyszane pytanie.",
+      "textDe": "Wann stehst du am Morgen auf?",
+      "textPl": "Kiedy rano wstajesz?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ich frühstücke um acht Uhr.",
+          "textPl": "Jem śniadanie o ósmej."
+        },
+        {
+          "id": "b",
+          "text": "Ich kaufe um neun Uhr ein.",
+          "textPl": "Robię zakupy o dziewiątej."
+        },
+        {
+          "id": "c",
+          "text": "Ich stehe um sieben Uhr auf.",
+          "textPl": "Wstaję o siódmej."
+        }
+      ],
+      "correctChoiceId": "c"
+    },
+    {
+      "id": "plan",
+      "type": "listening",
+      "mode": "extract",
+      "textDe": "Ich stehe um sechs Uhr auf. Um sieben Uhr frühstücke ich. Um sechzehn Uhr kaufe ich ein.",
+      "textPl": "Wstaję o szóstej. O siódmej jem śniadanie. O szesnastej robię zakupy.",
+      "promptPl": "O której rozmówca robi zakupy? Wpisz godzinę cyframi w formacie GG:MM.",
+      "answers": [
+        "16:00",
+        "16.00",
+        "16",
+        "16 Uhr",
+        "sechzehn Uhr",
+        "sechzehn"
+      ]
+    },
+    {
+      "id": "rano",
+      "type": "translation",
+      "promptPl": "Wstaję o wpół do ósmej. Zacznij od Ich.",
+      "answersDe": [
+        "Ich stehe um halb acht auf.",
+        "Ich stehe um halb 8 auf.",
+        "Ich stehe um sieben Uhr dreißig auf.",
+        "Ich stehe um 7 Uhr 30 auf.",
+        "Ich stehe um 7:30 Uhr auf.",
+        "Ich stehe um 07:30 Uhr auf.",
+        "Ich stehe um 7:30 auf.",
+        "Ich stehe um 07:30 auf."
+      ]
+    },
+    {
+      "id": "wieczor",
+      "type": "translation",
+      "promptPl": "O osiemnastej robię zakupy. Zacznij od godziny.",
+      "answersDe": [
+        "Um achtzehn Uhr kaufe ich ein.",
+        "Um 18 Uhr kaufe ich ein.",
+        "Um 18:00 Uhr kaufe ich ein.",
+        "Um 18:00 kaufe ich ein.",
+        "Um sechs Uhr abends kaufe ich ein.",
+        "Um sechs Uhr am Abend kaufe ich ein.",
+        "Um sechs am Abend kaufe ich ein.",
+        "Um sechs abends kaufe ich ein.",
+        "Um 6 abends kaufe ich ein.",
+        "Um 6 Uhr abends kaufe ich ein.",
+        "Um 6 am Abend kaufe ich ein.",
+        "Um 6 Uhr am Abend kaufe ich ein."
+      ]
+    }
+  ]
+}
